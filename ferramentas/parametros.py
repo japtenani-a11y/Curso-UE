@@ -372,9 +372,11 @@ def verificar_yaml(ctx, P):
         if dt.date.fromisoformat(c[rot]).weekday() != dia:
             ctx.ruim("yaml", "parametros.yaml", 0, "", f"ciclo.{rot} não cai em {e['dia']}", "mesmo dia da semana", classe="ATIVO")
     soma = sum(e["formato_min"].values())
-    if soma != e["duracao_min"]:
-        ctx.ruim("yaml", "parametros.yaml", 0, "", f"o formato soma {soma} min", f"duração {e['duracao_min']} min",
-                 classe="aviso", nota="sobram minutos sem destino no formato 20/15/10/5/5; confirmar")
+    folga = e["folga_atrasos_min"]
+    ctx.soma = (soma, folga, e["duracao_min"])
+    if soma + folga != e["duracao_min"]:
+        ctx.ruim("yaml", "parametros.yaml", 0, "", f"blocos {soma} + folga {folga} = {soma + folga} min",
+                 f"duração {e['duracao_min']} min", classe="ATIVO")
 
 
 def verificar_sql53(ctx, P):
@@ -522,6 +524,9 @@ def imprimir(ctx, P, total_lidos):
             print(f"  OK  {com + sem} valores, {com} com fonte; {ctx.fontes_citadas} fontes citadas, "
                   f"{len(ctx.bons.get('yaml_fontes', []))} conferidas (arquivo e linha existem)")
             print(f"  OK  {len(ctx.excecoes)} exceção(ões) registrada(s) conferem com o arquivo citado")
+            s, f, d = ctx.soma
+            if s + f == d:
+                print(f"  OK  soma do encontro: blocos {s} + folga para atrasos {f} = {d} min")
         elif chave == "sql53":
             print(f"  OK  {len(bons)} contagens batem com o YAML ({ctx.faixa53}): " + ", ".join(x.split(':', 1)[1] for x in bons))
         elif chave == "calendario":

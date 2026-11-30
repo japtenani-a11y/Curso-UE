@@ -29,6 +29,8 @@ encontro:
   plataforma: "Google Meet"   # fonte: docs/calendario_aulas_2027_2028.md:3
   duracao_min: 60   # fonte: docs/decisoes_vigentes.md:41
   formato_min: {aula: 20, caso: 15, votacao: 10, sintese: 5, fechamento: 5}   # fonte: docs/decisoes_vigentes.md:41
+  # folga_atrasos_min: decisão de 30/11/2026; a linha 41 de docs/decisoes_vigentes.md traz os blocos e os 60 min, mas não cita a folga
+  folga_atrasos_min: 5   # fonte: docs/decisoes_vigentes.md:41
 
 ciclo:
   inicio: "2027-03-04"   # fonte: 48_agenda_aulas_v1.0.sql:113

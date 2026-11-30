@@ -29,7 +29,8 @@ export const PARAMETROS = {
       "votacao": 10,
       "sintese": 5,
       "fechamento": 5
-    }
+    },
+    "folga_atrasos_min": 5
   },
   "ciclo": {
     "inicio": "2027-03-04",
