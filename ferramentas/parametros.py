@@ -26,8 +26,10 @@ except ImportError:
 
 REPO = Path(__file__).resolve().parents[1]
 ARQ_YAML = REPO / "parametros.yaml"
-# arquivos do próprio projeto de parâmetros: não entram na busca (falam dos valores antigos de propósito)
-ESTES = {"parametros.yaml", "ferramentas/parametros.py", "110_regenerar_parametros_v1.0.sh"}
+# arquivos do próprio projeto de parâmetros e os gerados a partir dele: não entram na busca
+# (o YAML e os gerados citam os nomes antigos de propósito, para que o verificador os reconheça)
+ESTES = {"parametros.yaml", "ferramentas/parametros.py", "110_regenerar_parametros_v1.0.sh",
+         "parametros.env", "parametros.ts", "parametros_banco.sql"}
 # fora da busca: código gerado, dados enormes e arquivos que não são texto
 EXCLUIR_PREFIXOS = ("programa-cut/", "fontes/")
 EXCLUIR_PADROES = [r"^3[1367]_(importar|banco|carga)", r"^33_carga", r"\.svg$", r"package-lock\.json$",
@@ -36,6 +38,7 @@ EXCLUIR_PADROES = [r"^3[1367]_(importar|banco|carga)", r"^33_carga", r"\.svg$", 
 # documentos históricos (datados): divergências neles são listadas, mas marcadas como "histórico"
 HISTORICOS = [r"^docs/atualizacao_v2[a-z]\.md$", r"^docs/T001_atualizacao_", r"^docs/BUSCAS_PUBMED_150_temas\.txt$",
               r"^docs/fila_producao_150\.md$", r"2026-11-(0\d|1\d)", r"^conteudo/[^/]+/v\d+/"]
+CABECALHO = "ARQUIVO GERADO por 110_regenerar_parametros_v1.0.sh a partir de parametros.yaml. Não edite à mão."
 DIAS = {"segunda": 0, "terça": 1, "terca": 1, "quarta": 2, "quinta": 3, "sexta": 4, "sábado": 5, "sabado": 5, "domingo": 6}
 ORDEM_CLASSE = {"ATIVO": 0, "histórico": 1, "aviso": 2, "exceção registrada": 3}
 
@@ -612,7 +615,7 @@ def sem_meta(P):
 
 
 def texto_env(P):
-    linhas = ["# GERADO por 110_regenerar_parametros_v1.0.sh a partir de parametros.yaml. Não edite à mão.",
+    linhas = ["# " + CABECALHO,
               "# Uso em scripts:  . ./parametros.env"]
     pares = []
     achatar("CUT", sem_meta(P), pares)
@@ -625,7 +628,7 @@ def texto_env(P):
 
 
 def texto_ts(P):
-    cab = ["// GERADO por 110_regenerar_parametros_v1.0.sh a partir de parametros.yaml. Não edite à mão.",
+    cab = ["// " + CABECALHO,
            "// Os textos e números do aplicativo que dependem do curso devem vir daqui."]
     return "\n".join(cab) + "\nexport const PARAMETROS = " + json.dumps(sem_meta(P), ensure_ascii=False, indent=2) + " as const;\n"
 
