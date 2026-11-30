@@ -56,3 +56,8 @@ prazos:
 presenca:
   minima_pct: 50   # fonte: 66_mural_presenca_v1.0.sql:21
   horas_por_tema: 4   # fonte: 66_mural_presenca_v1.0.sql:20
+
+# Ocorrências que o --verificar mostra como "exceção registrada" (não contam como divergência).
+# Cada uma precisa conferir com o arquivo citado: o --verificar acusa a exceção que deixar de valer.
+excecoes:
+  - {arquivo: "docs/padrao_sintese_evidencia_v1.1.md", linha: 29, valor: 147, motivo: "nome de um arquivo externo do Drive (TEMPLATE_PRODUCAO_TEMA_147_temas.txt), não é a contagem de temas"}   # fonte: docs/padrao_sintese_evidencia_v1.1.md:29

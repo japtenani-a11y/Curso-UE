@@ -37,7 +37,7 @@ EXCLUIR_PADROES = [r"^3[1367]_(importar|banco|carga)", r"^33_carga", r"\.svg$", 
 HISTORICOS = [r"^docs/atualizacao_v2[a-z]\.md$", r"^docs/T001_atualizacao_", r"^docs/BUSCAS_PUBMED_150_temas\.txt$",
               r"^docs/fila_producao_150\.md$", r"2026-11-(0\d|1\d)", r"^conteudo/[^/]+/v\d+/"]
 DIAS = {"segunda": 0, "terça": 1, "terca": 1, "quarta": 2, "quinta": 3, "sexta": 4, "sábado": 5, "sabado": 5, "domingo": 6}
-ORDEM_CLASSE = {"ATIVO": 0, "histórico": 1, "aviso": 2}
+ORDEM_CLASSE = {"ATIVO": 0, "histórico": 1, "aviso": 2, "exceção registrada": 3}
 
 
 # ---------------------------------------------------------------- utilidades
@@ -62,12 +62,19 @@ class Ctx:
         self.lidos = 0
         self.v_ini = {}   # arquivo -> dias de abertura declarados na variável v_ini (SQL 54)
         self.data_bloco = None   # data do comentário que abriu o bloco atual (para linhas de continuação)
+        self.excecoes = {}   # (arquivo, linha) -> exceção registrada em parametros.yaml
+        self.excecoes_usadas = set()
 
     def bom(self, chave, cam, n):
         self.bons.setdefault(chave, []).append(f"{cam}:{n}")
 
     def ruim(self, chave, cam, n, lin, achado, esperado, classe=None, nota=""):
         c = classe or classificar(cam, lin, self.data_bloco)
+        ex = self.excecoes.get((cam, n))
+        if classe is None and ex is not None and str(ex["valor"]) == str(achado):
+            c = "exceção registrada"
+            nota = ex["motivo"]
+            self.excecoes_usadas.add((cam, n))
         self.ruins.append((chave, c, cam, n, str(achado), str(esperado), lin.strip()[:110], nota))
 
 
@@ -329,6 +336,21 @@ def verificar_yaml(ctx, P):
     ctx.fontes_citadas = citadas
     ctx.valores = (com, sem)
 
+    # exceções registradas: ocorrências que não contam como divergência (cada uma precisa conferir com o arquivo)
+    for i, ex in enumerate(P.get("excecoes") or [], 1):
+        faltam = [k for k in ("arquivo", "linha", "valor", "motivo") if k not in ex]
+        if faltam:
+            ctx.ruim("yaml", "parametros.yaml", 0, "", f"exceção {i} sem os campos {faltam}", "campos completos", classe="ATIVO")
+            continue
+        linhas_ex = ler_linhas(ex["arquivo"])
+        n_ex = int(ex["linha"])
+        if linhas_ex is None or n_ex > len(linhas_ex) or str(ex["valor"]) not in linhas_ex[n_ex - 1]:
+            ctx.ruim("yaml", "parametros.yaml", 0, "", f"exceção {i} não confere com {ex['arquivo']}:{n_ex}",
+                     "valor presente na linha citada", classe="ATIVO")
+            continue
+        ctx.excecoes[(ex["arquivo"], n_ex)] = ex
+        ctx.bons.setdefault("yaml_excecoes", []).append(f"{ex['arquivo']}:{n_ex}")
+
     # coerência interna
     t, o, pz, e, c = P["programa"], P["ondas"], P["prazos"], P["encontro"], P["ciclo"]
     if t["principais"] + t["eletivos"] + t["complementares"] != t["total_temas"]:
@@ -496,6 +518,7 @@ def imprimir(ctx, P, total_lidos):
             com, sem = ctx.valores
             print(f"  OK  {com + sem} valores, {com} com fonte; {ctx.fontes_citadas} fontes citadas, "
                   f"{len(ctx.bons.get('yaml_fontes', []))} conferidas (arquivo e linha existem)")
+            print(f"  OK  {len(ctx.excecoes)} exceção(ões) registrada(s) conferem com o arquivo citado")
         elif chave == "sql53":
             print(f"  OK  {len(bons)} contagens batem com o YAML ({ctx.faixa53}): " + ", ".join(x.split(':', 1)[1] for x in bons))
         elif chave == "calendario":
@@ -510,12 +533,17 @@ def imprimir(ctx, P, total_lidos):
             loc = f"{cam}:{n}" if n else cam
             extra = f" | {nota}" if nota else ""
             texto = f' | "{trecho}"' if trecho else ""
-            print(f"  DIVERGE [{classe}] {loc}: achado {achado}, esperado {esperado}{extra}{texto}")
+            if classe == "exceção registrada":
+                print(f"  EXCEÇÃO REGISTRADA {loc}: achado {achado} (não conta como divergência){extra}{texto}")
+            else:
+                print(f"  DIVERGE [{classe}] {loc}: achado {achado}, esperado {esperado}{extra}{texto}")
         print()
     cont = Counter(r[1] for r in ctx.ruins)
     print("=== RESUMO ===")
-    print(f"Divergências ATIVAS: {cont['ATIVO']} | em documentos históricos: {cont['histórico']} | avisos: {cont['aviso']}")
-    print("ATIVO = vale conferir/corrigir; histórico = documento ou comentário datado (não se reescreve); aviso = informativo.")
+    print(f"Divergências ATIVAS: {cont['ATIVO']} | em documentos históricos: {cont['histórico']} | avisos: {cont['aviso']} "
+          f"| exceções registradas: {cont['exceção registrada']}")
+    print("ATIVO = vale conferir/corrigir; histórico = documento ou comentário datado (não se reescreve); aviso = informativo;")
+    print("exceção registrada = ocorrência justificada em parametros.yaml (seção excecoes), que não conta como divergência.")
     return 1 if cont["ATIVO"] else 0
 
 
@@ -547,7 +575,7 @@ def verificar():
                     ctx.data_bloco = None
             else:
                 ctx.data_bloco = None
-            mv =re.search(r"v_ini\s*:=\s*greatest\(now\(\),\s*\(v_dia\s*([+-])\s*(\d+)\)", lin)
+            mv = re.search(r"v_ini\s*:=\s*greatest\(now\(\),\s*\(v_dia\s*([+-])\s*(\d+)\)", lin)
             if mv:
                 ctx.v_ini[cam] = -int(mv.group(2)) if mv.group(1) == "-" else int(mv.group(2))
             for chave, rx, fun in R:
@@ -556,6 +584,10 @@ def verificar():
                     if chave == "ondas_codigo":
                         vistos.setdefault(cam, set()).add(m.group(1))
     verificar_codigos_das_ondas(ctx, P, vistos)
+    for chave_ex, ex in sorted(ctx.excecoes.items()):
+        if chave_ex not in ctx.excecoes_usadas:
+            ctx.ruim("yaml", ex["arquivo"], int(ex["linha"]), "", "exceção registrada sem ocorrência correspondente",
+                     "ocorrência a justificar", classe="ATIVO")
     return imprimir(ctx, P, ctx.lidos)
 
 
@@ -574,11 +606,16 @@ def achatar(prefixo, v, saida):
         saida.append((prefixo, v))
 
 
+def sem_meta(P):
+    """Parâmetros que vão para os arquivos gerados: tudo, menos a seção de exceções (que é só do verificador)."""
+    return {k: v for k, v in P.items() if k != "excecoes"}
+
+
 def texto_env(P):
     linhas = ["# GERADO por 110_regenerar_parametros_v1.0.sh a partir de parametros.yaml. Não edite à mão.",
               "# Uso em scripts:  . ./parametros.env"]
     pares = []
-    achatar("CUT", P, pares)
+    achatar("CUT", sem_meta(P), pares)
     for k, v in pares:
         if isinstance(v, (int, float)) and not isinstance(v, bool):
             linhas.append(f"{k}={v}")
@@ -590,7 +627,7 @@ def texto_env(P):
 def texto_ts(P):
     cab = ["// GERADO por 110_regenerar_parametros_v1.0.sh a partir de parametros.yaml. Não edite à mão.",
            "// Os textos e números do aplicativo que dependem do curso devem vir daqui."]
-    return "\n".join(cab) + "\nexport const PARAMETROS = " + json.dumps(P, ensure_ascii=False, indent=2) + " as const;\n"
+    return "\n".join(cab) + "\nexport const PARAMETROS = " + json.dumps(sem_meta(P), ensure_ascii=False, indent=2) + " as const;\n"
 
 
 def gerar(pasta):
