@@ -4,7 +4,7 @@
 - Existem duas cópias que divergem: ~/Curso-UE (sem git) e ~/Curso-UE-1 (git, remoto GitHub japtenani-a11y/Curso-UE). Ainda não se decidiu qual é a verdadeira. Não copie arquivos de uma para a outra sem meu OK.
 - Segredos ficam em ~/.config/curso-ue/ (servidor.env, producao.env, email.env, push.env, backup.env, revisores.csv). Nunca leia, imprima nem inclua em commit.
 - Banco PostgreSQL "programa" (sudo -u postgres psql programa; não existe role japt7). Trate como se contivesse dados reais de residentes: só consultas de leitura, e nunca mostre nomes, e-mails ou respostas individuais.
-- Programa vigente: 147 temas em 32 módulos (citado como 150 após a renumeração de 19/11/2026). Pergunte qual contagem vale antes de gerar qualquer derivado. Nenhum derivado é escrito antes de a base de fontes estar auditada (FONTES.md com arquivo de origem e valor extraído do PDF).
+- Programa vigente: 150 temas em 32 módulos (decisão de 30/11/2026; valores em parametros.yaml). Nenhum derivado é escrito antes de a base de fontes estar auditada (FONTES.md com arquivo de origem e valor extraído do PDF).
 - Temas 1 e 4 vêm primeiro (bloqueiam 44 e 28 temas). Coletor próprio em coletor/coletor.html (não usar Google Forms).
 - Hoje exposto por ngrok (scripts 50_ e 96_). Migração para hospedagem fixa planejada antes de 2027. O script 96_producao_v1.0.sh já prevê Caddy, Cloudflare e systemd.
 - api/test/unit e api/test/integration estão vazias: "npm test passou" não prova nada neste projeto.
