@@ -1,0 +1,164 @@
+/* ============================================================
+   tema.css — identidade visual do CUT
+   Curso de Cirurgia Geral, Urgência e Trauma
+   Versão 1.1 / 15-11-2026 (sem modo escuro automático e sem estilos globais: a base fica no estilo.css)
+   Fonte única de cores, fontes, espaços e cantos da plataforma.
+   Para mudar uma cor, mude AQUI; as telas usam só estas variáveis.
+   ============================================================ */
+
+:root,
+[data-theme="light"] {
+  /* cores — tema claro */
+  --surface: #FFFFFF;
+  --surface-sunken: #F4F5F7;
+  --surface-raised: #FFFFFF;
+  --text: #0E1726;
+  --text-muted: #5B6473;
+  --line: #DDE1E7;
+  --line-strong: #7C8594;
+  --brand: #0E1726;
+  --incision: #D7263D;
+  --action: #0E1726;
+  --on-action: #FFFFFF;
+  --correct: #174A85;
+  --correct-bg: #E8F1FB;
+  --incorrect: #B4440E;
+  --incorrect-bg: #FDEEE4;
+  --focus: #174A85;
+  color-scheme: light;
+}
+
+/* Tema escuro: só quando a página pedir com data-theme="dark". O app é sempre claro por decisão de projeto. */
+[data-theme="dark"] {
+  --surface: #0E1726;
+  --surface-sunken: #0A111C;
+  --surface-raised: #1C2333;
+  --text: #F3F5F8;
+  --text-muted: #A9B2C0;
+  --line: #2A3343;
+  --line-strong: #6B7588;
+  --incision: #F25C6B;
+  --action: #F3F5F8;
+  --on-action: #0E1726;
+  --correct: #7AB8F5;
+  --correct-bg: #16273D;
+  --incorrect: #FFB27A;
+  --incorrect-bg: #33231A;
+  --focus: #7AB8F5;
+  color-scheme: dark;
+}
+
+:root {
+  /* tipografia */
+  --font-sans: Inter, "Helvetica Neue", Arial, sans-serif;
+
+  /* espaço (escala de 4) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* cantos */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-icon: 22%;
+  --radius-pill: 999px;
+
+  /* tamanhos */
+  --tap-min: 44px;
+  --content-max: 720px;
+
+  /* nomes antigos (telas geradas antes do CUT) apontando para os novos */
+  --cor-primaria: var(--brand);
+  --cor-primaria-clara: var(--line-strong);
+  --cor-primaria-escura: var(--brand);
+  --cor-acento: var(--incision);
+  --cor-sucesso: var(--correct);
+  --cor-erro: var(--incorrect);
+  --cor-alerta: var(--incorrect);
+  --cor-info: var(--correct);
+  --cor-neutro-100: var(--surface);
+  --cor-neutro-200: var(--surface-sunken);
+  --cor-neutro-700: var(--text-muted);
+  --cor-neutro-900: var(--text);
+}
+
+/* ---------- classes do Design System ---------- */
+.cut-pagina {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+.cut-cartao {
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.cut-rotulo {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.cut-vinheta { font-size: 17px; line-height: 26px; }
+
+.cut-botao-secundario {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+
+.cut-progresso {
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--line);
+  overflow: hidden;
+}
+
+.cut-progresso > i {
+  display: block;
+  height: 100%;
+  background: var(--action);
+}
+
+/* seletor de certeza: grupo de rádios com aparência de pílula */
+.cut-certeza { display: flex; flex-wrap: wrap; gap: var(--space-2); border: 0; padding: 0; margin: 0; }
+.cut-certeza label { position: relative; }
+.cut-certeza input { position: absolute; inset: 0; opacity: 0; margin: 0; min-height: 0; cursor: pointer; }
+.cut-certeza span {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  padding: 0 var(--space-4);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+.cut-certeza input:checked + span { background: var(--action); color: var(--on-action); border-color: var(--action); }
+.cut-certeza input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* gabarito */
+.cut-correta { border: 2px solid var(--correct); background: var(--correct-bg); border-radius: var(--radius-md); }
+.cut-correta .cut-tag { color: var(--correct); }
+.cut-errada { border: 2px solid var(--incorrect); background: var(--incorrect-bg); border-radius: var(--radius-md); }
+.cut-errada .cut-tag { color: var(--incorrect); }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

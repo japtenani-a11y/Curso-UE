@@ -1,0 +1,5414 @@
+[
+ {
+  "id": "FIXA-1",
+  "fixa": true,
+  "grau": 3,
+  "enunciado": "Na via aérea do traumatizado, quando a intubação e a ventilação por máscara e por dispositivo de resgate falham, qual é a conduta?",
+  "alternativas": [
+   "Traqueostomia aberta na sala de trauma, por cirurgião",
+   "Cricotireoidostomia com bisturi, bougie e tubo",
+   "Ventilação com máscara por mais 5 minutos antes de decidir",
+   "Nova tentativa de intubação com outra lâmina e outro operador",
+   "Aguardar o anestesista para intubação com endoscópio"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "A traqueostomia é mais demorada e profunda; o resgate de emergência é a cricotireoidostomia [D40, D86].",
+   "Correta: no não intubo, não oxigeno, faz-se a via aérea cirúrgica com bisturi, bougie e tubo [D85, D86].",
+   "A máscara já falhou; insistir é a decisão tardia que causa hipóxia [D5].",
+   "Sem oxigenação, nova tentativa só aumenta edema e hipóxia [D84, D66].",
+   "Esperar o especialista sem oxigenar leva à lesão hipóxica [D5]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D85",
+   "D86",
+   "D84",
+   "D66",
+   "D5",
+   "D40"
+  ]
+ },
+ {
+  "id": "FIXA-2",
+  "fixa": true,
+  "grau": 3,
+  "enunciado": "Na cricotireoidostomia cirúrgica de emergência no adulto, como são as incisões da pele e da membrana?",
+  "alternativas": [
+   "Pele vertical e membrana transversal",
+   "Punção da membrana, sem incisão de pele",
+   "Pele transversal e membrana vertical",
+   "Pele vertical e membrana vertical",
+   "Pele transversal e membrana transversal"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: pele vertical na linha média e membrana transversal [D88, D89, G33].",
+   "A punção é mais lenta, sem diferença no sucesso, com baixa certeza [A23].",
+   "A combinação inverte a lógica: a pele vertical poupa os vasos laterais e a membrana é transversal [D88, D89].",
+   "A membrana é larga e baixa; cortá-la na vertical arrisca as cartilagens [D89, D93].",
+   "A pele transversal só serve quando a membrana é identificada com segurança [G34]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D88",
+   "D89",
+   "G33",
+   "G34",
+   "D93",
+   "A23"
+  ]
+ },
+ {
+  "id": "FIXA-3",
+  "fixa": true,
+  "grau": 2,
+  "enunciado": "Qual é a forma obrigatória de confirmar que o tubo está na traqueia?",
+  "alternativas": [
+   "Elevação do tórax à ventilação",
+   "Ausculta do epigástrio",
+   "Detecção de CO2 expirado",
+   "Embaçamento do tubo",
+   "Radiografia de tórax"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "A elevação do tórax engana; a confirmação é pelo CO2 [D29].",
+   "A ausculta isolada não exclui o tubo esofágico [D29].",
+   "Correta: a detecção de CO2 expirado é obrigatória, de preferência por capnografia em forma de onda [D29, G2].",
+   "O embaçamento ocorre também no esôfago [D29].",
+   "A radiografia vê a profundidade, não a posição traqueal, e demora [D29]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D29",
+   "G2"
+  ]
+ },
+ {
+  "id": "T1-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 1,
+  "grau": 1,
+  "taxa_esperada": "acima de 90%",
+  "enunciado": "No caso 1, qual achado indica ameaça à via aérea?",
+  "alternativas": [
+   "Frequência cardíaca de 104",
+   "Pressão arterial de 136/82",
+   "Colar cervical já colocado",
+   "Glasgow de 14 na chegada",
+   "Voz abafada e sangue na boca"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A taquicardia leve não é sinal de via aérea [D16].",
+   "A pressão normal não informa sobre a via aérea [D16].",
+   "O colar é medida de proteção da coluna [D77].",
+   "Glasgow 14 não indica, por si, ameaça à via aérea [A29].",
+   "Correta: voz abafada é um dos sinais cardinais de obstrução alta [D16]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "D16",
+   "A29",
+   "D77"
+  ]
+ },
+ {
+  "id": "T1-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 1,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 1, o que é uma via aérea definitiva?",
+  "alternativas": [
+   "A cânula orofaríngea bem posicionada",
+   "A máscara com reservatório a 15 L/min",
+   "O tubo com balonete na traqueia",
+   "A cânula nasofaríngea",
+   "A máscara laríngea com boa ventilação"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "A cânula só mantém a patência; é temporária [D47].",
+   "A máscara oferece oxigênio, não protege a via aérea [D47].",
+   "Correta: via aérea definitiva é o tubo com balonete na traqueia [D47].",
+   "A nasofaríngea é medida temporária [D47].",
+   "O extraglótico é temporário e não protege da aspiração [D57, G11]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D47",
+   "D57",
+   "G11"
+  ]
+ },
+ {
+  "id": "T1-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 1,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 1, testar o reflexo de vômito ajuda a decidir a intubação?",
+  "alternativas": [
+   "Sim, se o Glasgow for menor que 8 pontos",
+   "Sim, a ausência do reflexo indica intubar",
+   "Sim, mas depois de abrir o colar cervical",
+   "Não: não tem valor e pode causar aspiração",
+   "Sim, o reflexo presente dispensa o tubo"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O teste não ganha valor com o Glasgow [D13].",
+   "O teste não tem valor clínico para a decisão [D13].",
+   "O colar não muda a falta de valor do teste [D13].",
+   "Correta: testar o reflexo não tem valor clínico e pode ser perigoso [D13].",
+   "Respirar ou ter reflexo não prova proteção da via aérea [D14]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D13",
+   "D14"
+  ]
+ },
+ {
+  "id": "T1-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, qual mnemônico avalia a dificuldade da laringoscopia?",
+  "alternativas": [
+   "MIST",
+   "LEMON",
+   "SMART",
+   "ROMAN",
+   "RODS"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "MIST é a passagem do pré-hospitalar, não a avaliação da via aérea [D10].",
+   "Correta: LEMON avalia a laringoscopia difícil [D43].",
+   "SMART avalia a cricotireoidostomia [D46].",
+   "ROMAN avalia a ventilação com máscara [D44].",
+   "RODS avalia o dispositivo extraglótico [D45]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D43",
+   "D44",
+   "D45",
+   "D46",
+   "D10"
+  ]
+ },
+ {
+  "id": "T1-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, a cânula orofaríngea é indicada neste paciente acordado?",
+  "alternativas": [
+   "Sim, depois de retirar o colar",
+   "Sim, no trauma de face",
+   "Não: contraindicada com reflexo",
+   "Sim, por ser via aérea definitiva",
+   "Sim, para proteger contra aspiração"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O colar não é o critério [G14]. A cânula orofaríngea é contraindicada no consciente com reflexo presente [G14].",
+   "Não é indicação geral [G14]. A cânula orofaríngea é contraindicada no consciente com reflexo presente [G14].",
+   "Correta: a cânula orofaríngea é contraindicada no consciente com reflexo presente [G14].",
+   "Não é via aérea definitiva [D47]. A cânula orofaríngea é contraindicada no consciente com reflexo presente [G14].",
+   "Não protege contra aspiração; é medida temporária [D47]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G14",
+   "D47"
+  ]
+ },
+ {
+  "id": "T1-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 1,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 1, por que a intubação deve ser tratada como potencialmente difícil?",
+  "alternativas": [
+   "Porque a pressão arterial está normal",
+   "Porque o Glasgow de chegada é 14 e pode cair",
+   "Porque a via aérea no trauma é presumida difícil",
+   "Porque o paciente é jovem e musculoso",
+   "Porque a saturação está abaixo de 95% com máscara"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "A pressão normal não muda a premissa [G9].",
+   "O Glasgow não define a dificuldade anatômica [D43].",
+   "Correta: toda intubação no trauma é considerada potencialmente difícil [D9, G9].",
+   "A idade não define a dificuldade [D9].",
+   "A saturação é um dado, mas a premissa vale para todo traumatizado [D9]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D9",
+   "G9",
+   "D43"
+  ]
+ },
+ {
+  "id": "T1-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, o edema da face aumenta. Qual o princípio para a via aérea lesada?",
+  "alternativas": [
+   "Intubar quando a saturação cair abaixo de 85%",
+   "Manter a máscara e reavaliar em 6 horas",
+   "Esperar o edema ceder com corticoide",
+   "Fazer traqueostomia eletiva no dia seguinte",
+   "Proteger cedo, enquanto há opções"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Esperar a dessaturação é decidir tarde [D5, D36].",
+   "O edema progride e fecha as opções [D36].",
+   "Esperar perde a janela em que o tubo é possível [D36].",
+   "O problema é agora; o destino vem depois [D36].",
+   "Correta: na lesão direta da via aérea, protege-se cedo, enquanto há mais opções [D36]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D36",
+   "D5"
+  ]
+ },
+ {
+  "id": "T1-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, o que fazer com o colar cervical ao intubar?",
+  "alternativas": [
+   "Retirar o colar e liberar o pescoço",
+   "Abrir a frente e manter a estabilização manual",
+   "Manter o colar fechado durante a laringoscopia",
+   "Trocar por um colar de outro tamanho",
+   "Intubar sem restrição do movimento cervical"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Liberar o pescoço sem restrição não protege a coluna [D11].",
+   "Correta: abre-se o colar e mantém-se a estabilização manual em linha [D77, D11].",
+   "O colar fechado atrapalha a abertura da boca e o acesso [D77].",
+   "Trocar o colar não resolve o acesso [D77].",
+   "A restrição manual é mantida [D87]. Abre-se o colar e mantém-se a estabilização manual em linha [D77, D11]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D77",
+   "D11",
+   "D87"
+  ]
+ },
+ {
+  "id": "T1-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, se houver tempo e o campo não estiver tomado por sangue, qual abordagem costuma ser a melhor?",
+  "alternativas": [
+   "Máscara laríngea e transporte ao centro",
+   "Intubação acordada com endoscópio flexível",
+   "Sequência rápida com laringoscopia direta",
+   "Cricotireoidostomia imediata com bisturi",
+   "Intubação nasotraqueal às cegas, acordado"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "O extraglótico é temporário e não protege [D57].",
+   "Correta: com tempo e sem sangue no campo, a intubação acordada com endoscópio flexível costuma ser a melhor [D37].",
+   "A sequência rápida tira a respiração espontânea numa via aérea distorcida [D37].",
+   "A via cirúrgica é o resgate, não a primeira escolha com o paciente oxigenando [D37, D2].",
+   "Às cegas, na face lesada, é perigoso; a abordagem é guiada pelo endoscópio [D37]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D37",
+   "D57",
+   "D2"
+  ]
+ },
+ {
+  "id": "T1-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, ele fala com voz abafada. O que isso significa?",
+  "alternativas": [
+   "Sinal de pneumotórax hipertensivo",
+   "Sinal de traumatismo craniano",
+   "Voz normal para o trauma de face",
+   "Sinal cardinal de obstrução alta",
+   "Sinal de ansiedade, sem gravidade"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não é sinal torácico [D16]. Voz abafada é sinal cardinal de obstrução alta, com dificuldade de deglutir, estridor e dispneia [D16].",
+   "Não é sinal neurológico [D16]. Voz abafada é sinal cardinal de obstrução alta, com dificuldade de deglutir, estridor e dispneia [D16].",
+   "Não é voz clara [D48]. Voz abafada é sinal cardinal de obstrução alta, com dificuldade de deglutir, estridor e dispneia [D16].",
+   "Correta: voz abafada é sinal cardinal de obstrução alta, com dificuldade de deglutir, estridor e dispneia [D16].",
+   "Não é a leitura correta [D16]. Voz abafada é sinal cardinal de obstrução alta, com dificuldade de deglutir, estridor e dispneia [D16]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D16",
+   "D48"
+  ]
+ },
+ {
+  "id": "T1-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, qual mnemônico prevê a cricotireoidostomia difícil, e o que nele pesa aqui?",
+  "alternativas": [
+   "SMART, pelo trauma da região",
+   "LEMON, pela mobilidade cervical",
+   "RODS, pela obstrução",
+   "ROMAN, pela vedação da máscara",
+   "MIST, pelo mecanismo"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: SMART avalia a cricotireoidostomia, e trauma na região é um dos itens [D46].",
+   "LEMON avalia a laringoscopia [D43]. SMART avalia a cricotireoidostomia, e trauma na região é um dos itens [D46].",
+   "RODS avalia o extraglótico [D45]. SMART avalia a cricotireoidostomia, e trauma na região é um dos itens [D46].",
+   "ROMAN avalia a máscara [D44]. SMART avalia a cricotireoidostomia, e trauma na região é um dos itens [D46].",
+   "MIST não avalia a via aérea [D10]. SMART avalia a cricotireoidostomia, e trauma na região é um dos itens [D46]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D46",
+   "D43",
+   "D44",
+   "D45"
+  ]
+ },
+ {
+  "id": "T1-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 1,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 1, a saturação é 92% com máscara. Como pré-oxigenar antes da indução?",
+  "alternativas": [
+   "Oxigênio a partir da indução, não antes",
+   "Cateter nasal a 2 L/min por 3 minutos",
+   "Pressão positiva, porque não passa de 93%",
+   "Máscara não reinalante por 1 minuto",
+   "Ventilação manual vigorosa sem vedação"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O oxigênio vem antes, para dar tempo de apneia [D22].",
+   "O cateter nasal entra a 15 L/min durante a tentativa [D68].",
+   "Correta: quem não passa de 93% com alto fluxo recebe pré-oxigenação com pressão positiva [D23].",
+   "A meta é saturação acima de 94% por 3 minutos [D67].",
+   "Ventilação sem vedação não oxigena [D56]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D23",
+   "D67",
+   "D22",
+   "D68"
+  ]
+ },
+ {
+  "id": "T1-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, o R2 escolhe o laringoscópio. O que sustenta o videolaringoscópio no trauma?",
+  "alternativas": [
+   "Ensaio grande em traumatizados, com menor mortalidade",
+   "Revisão no trauma: sucesso não inferior ou maior",
+   "Diretriz EAST de 2012 sobre via aérea no trauma",
+   "A experiência do operador, sem estudos no trauma",
+   "Consenso de especialistas sem estudos comparativos"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não há ensaio grande de mortalidade no trauma [A5].",
+   "Correta: no trauma, a revisão sistemática mostrou sucesso não inferior ou maior, com dados heterogêneos [A5].",
+   "A EAST 2012 recomendava a laringoscopia direta [G24].",
+   "O operador conta, mas o dispositivo também [D81].",
+   "Há evidência, embora heterogênea, e o ATLS 11 o inclui entre os fatores de sucesso [A5, D81]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A5",
+   "G24",
+   "D81"
+  ]
+ },
+ {
+  "id": "T1-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, o sangue na boca aumenta durante a preparação. O que define o sucesso?",
+  "alternativas": [
+   "Posição de Trendelenburg",
+   "Laringoscopia mais rápida",
+   "Fio-guia rígido dentro do tubo",
+   "Lâmina de tamanho maior",
+   "Aspiração potente e proativa"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A posição não substitui a aspiração [D54].",
+   "Pressa sem aspiração aumenta a falha [D54].",
+   "O fio-guia não remove o sangue [D54]. A aspiração eficiente define o sucesso; a técnica SALAD a usa de forma proativa [D54, D55].",
+   "A lâmina não resolve o campo com sangue [D54].",
+   "Correta: a aspiração eficiente define o sucesso; a técnica SALAD a usa de forma proativa [D54, D55]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "D54",
+   "D55"
+  ]
+ },
+ {
+  "id": "T1-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, respirar espontaneamente prova que a via aérea está protegida?",
+  "alternativas": [
+   "Não",
+   "Sim, se satura acima de 90%",
+   "Sim, se o Glasgow é 14",
+   "Sim, se não houver sangue",
+   "Sim"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: respirar espontaneamente não prova que a proteção esteja preservada [D14].",
+   "A saturação não prova proteção [D14]. Respirar espontaneamente não prova que a proteção esteja preservada [D14].",
+   "O Glasgow não prova proteção [A29]. Respirar espontaneamente não prova que a proteção esteja preservada [D14].",
+   "Não é o critério [D14]. Respirar espontaneamente não prova que a proteção esteja preservada [D14].",
+   "Não prova [D14]. Respirar espontaneamente não prova que a proteção esteja preservada [D14]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D14",
+   "A29"
+  ]
+ },
+ {
+  "id": "T1-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, você lidera. O que precisa estar pronto antes da primeira dose?",
+  "alternativas": [
+   "A tomografia de face já solicitada",
+   "O laringoscópio e o tubo, sem mais nada",
+   "A traqueostomia já agendada no centro",
+   "O consentimento da família por escrito",
+   "O material da via aérea cirúrgica aberto"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A imagem não precede a via aérea ameaçada [D36].",
+   "Planejar só o sucesso é o erro que atrasa o resgate [D18].",
+   "O destino vem depois [A9]. Convém preparar-se sempre para a falha, inclusive o resgate cirúrgico [D18, G35].",
+   "A via aérea de urgência não espera consentimento [D36].",
+   "Correta: convém preparar-se sempre para a falha, inclusive o resgate cirúrgico [D18, G35]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "D18",
+   "G35",
+   "A9",
+   "D36"
+  ]
+ },
+ {
+  "id": "T1-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 1, quem deve olhar a saturação e o relógio durante a tentativa?",
+  "alternativas": [
+   "O anestesista, por telefone, de outro setor",
+   "Ninguém; basta deixar o alarme do monitor",
+   "Alguém fora da laringoscopia, que a encerra",
+   "Quem está laringoscopando, de olho na glote",
+   "O técnico de enfermagem, sem avisar ninguém"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "A função precisa estar na sala [D58]. Alguém fora da tarefa acompanha e encerra a tentativa, em alça fechada [D58, D59].",
+   "O alarme sem dono não para a tentativa [D58].",
+   "Correta: alguém fora da tarefa acompanha e encerra a tentativa, em alça fechada [D58, D59].",
+   "Quem laringoscopa perde a noção do tempo; o erro de fixação não é falta de conhecimento [D59].",
+   "Sem comunicação, a equipe segue na tentativa anterior [G5]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D58",
+   "D59",
+   "G5"
+  ]
+ },
+ {
+  "id": "T1-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 1, a primeira tentativa no videolaringoscópio falha e a saturação cai a 88%, mas a ventilação com máscara a duas mãos ainda a faz subir. Qual o próximo passo?",
+  "alternativas": [
+   "Voltar às manobras básicas e reoxigenar",
+   "Segunda tentativa imediata, mesmo operador",
+   "Sedação adicional antes da nova tentativa",
+   "Intubação nasal às cegas com o paciente",
+   "Cricotireoidostomia imediata com bisturi"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: o primeiro passo na falha é voltar às manobras básicas e reoxigenar [G23, G21].",
+   "Tentar sem reoxigenar e sem mudar nada aumenta a hipóxia [G21, D84].",
+   "Sedação não resolve a falha [G23]. O primeiro passo na falha é voltar às manobras básicas e reoxigenar [G23, G21].",
+   "Às cegas na face lesada é perigoso [D37].",
+   "Com a máscara ventilando, ainda não é o não intubo, não oxigeno; a via cirúrgica após a primeira falha fica para quando a oxigenação não se mantém [D85, G7]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "G23",
+   "G21",
+   "D84",
+   "D85",
+   "G7"
+  ]
+ },
+ {
+  "id": "T1-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 1, para a próxima tentativa, o que precisa mudar?",
+  "alternativas": [
+   "A dose do sedativo, para relaxar mais",
+   "Nada; repetir igual já dá mais experiência",
+   "A posição do monitor na sala de trauma",
+   "O tamanho do colar cervical do paciente",
+   "Algo concreto: operador, lâmina ou posição"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A dose não muda a visão da glote [D84].",
+   "Repetir sem mudança é insistência [D84, D5].",
+   "O monitor não muda a laringoscopia [D84].",
+   "O colar fica aberto na frente [D87]. Nenhuma tentativa se repete sem mudar algo concreto [D84].",
+   "Correta: nenhuma tentativa se repete sem mudar algo concreto [D84]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D84",
+   "D5",
+   "D87"
+  ]
+ },
+ {
+  "id": "T1-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 1, o edema e o sangue aumentam. Quando a via aérea cirúrgica pode vir já após a primeira falha?",
+  "alternativas": [
+   "Depois de 5 tentativas sem sucesso",
+   "Quando o paciente for criança pequena",
+   "Depois de três tentativas sem sucesso na sala",
+   "Com via aérea edemaciada ou distorcida",
+   "Se o anestesista autorizar por telefone"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Cada tentativa aumenta edema [D84]. A WTA admite a via aérea cirúrgica após a primeira falha com via aérea edemaciada ou distorcida [G7].",
+   "Na criança, o resgate é por agulha [D62].",
+   "O algoritmo admite [G7]. A WTA admite a via aérea cirúrgica após a primeira falha com via aérea edemaciada ou distorcida [G7].",
+   "Correta: a WTA admite a via aérea cirúrgica após a primeira falha com via aérea edemaciada ou distorcida [G7].",
+   "A decisão é de quem lidera a via aérea [G7]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "G7",
+   "D84",
+   "D62"
+  ]
+ },
+ {
+  "id": "T1-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 1,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "Sobre o caso 1: no registro NEAR, com que frequência a via aérea cirúrgica de resgate foi necessária?",
+  "alternativas": [
+   "0,28 por 1.000",
+   "25 por 1.000",
+   "28 por 1.000",
+   "2,8 por 1.000",
+   "10 por 1.000"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O valor é dez vezes maior que isso [A1].",
+   "Muito acima do observado [A1]. 2,8 por 1.000 pacientes com tentativa inicial de intubação [A1].",
+   "O número é dez vezes menor [A1]. 2,8 por 1.000 pacientes com tentativa inicial de intubação [A1].",
+   "Correta: 2,8 por 1.000 pacientes com tentativa inicial de intubação [A1].",
+   "Seria muito acima do observado [A1]. 2,8 por 1.000 pacientes com tentativa inicial de intubação [A1]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A1"
+  ]
+ },
+ {
+  "id": "T1-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 1: na coorte canadense de intubação no trauma, o que se associou a menor sucesso na primeira tentativa?",
+  "alternativas": [
+   "Idade abaixo de 30 anos",
+   "Pressão arterial normal na chegada",
+   "Sexo feminino e baixa estatura",
+   "Lesão de cabeça, face ou pescoço",
+   "Colar cervical retirado antes"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "A idade não foi o fator descrito [A6].",
+   "Pressão normal não reduz o sucesso [A6].",
+   "Não foi o fator descrito [A6]. Lesão de cabeça, face ou pescoço associou-se a menor sucesso na primeira tentativa [A6].",
+   "Correta: lesão de cabeça, face ou pescoço associou-se a menor sucesso na primeira tentativa [A6].",
+   "O fator foi a lesão [A6]. Lesão de cabeça, face ou pescoço associou-se a menor sucesso na primeira tentativa [A6]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A6",
+   "A22"
+  ]
+ },
+ {
+  "id": "T1-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 1: como avaliar o desempenho da intubação no serviço?",
+  "alternativas": [
+   "Pelo sucesso na primeira tentativa e eventos",
+   "Pelo tempo de internação dos intubados",
+   "Pelo número total de intubações no mês",
+   "Pelo custo de cada videolaringoscópio usado",
+   "Pela opinião dos residentes sobre o plantão"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: sucesso na primeira tentativa e eventos adversos (85% e 22% na coorte canadense) são medidas usadas [A22].",
+   "O tempo de internação não mede a intubação [A22].",
+   "Volume não mede qualidade [A22]. Sucesso na primeira tentativa e eventos adversos (85% e 22% na coorte canadense) são medidas usadas [A22].",
+   "O custo não mede o desempenho [A22]. Sucesso na primeira tentativa e eventos adversos (85% e 22% na coorte canadense) são medidas usadas [A22].",
+   "A opinião não substitui a medida [A22]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A22",
+   "G2"
+  ]
+ },
+ {
+  "id": "T1-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 1,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 1: o que dizer da evidência dos ensaios de intubação para o trauma?",
+  "alternativas": [
+   "São em geral de críticos: evidência indireta",
+   "São feitos em pacientes de trauma, na maioria",
+   "São feitos em pacientes pediátricos, na maioria",
+   "Não existem ensaios sobre intubação",
+   "Provam benefício de mortalidade no trauma"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: quase todos os ensaios são de adultos críticos em geral; para o trauma, evidência indireta [A13, A14, A16, A18].",
+   "A maioria não é de trauma [A13]. Quase todos os ensaios são de adultos críticos em geral; para o trauma, evidência indireta [A13, A14, A16, A18].",
+   "São de adultos [A13]. Quase todos os ensaios são de adultos críticos em geral; para o trauma, evidência indireta [A13, A14, A16, A18].",
+   "Há vários ensaios, como DEVICE, PREOXI, RSI e BOUGIE [A13].",
+   "Os ensaios medem sucesso e hipoxemia, não provam mortalidade no trauma [A13]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A13",
+   "A14",
+   "A16",
+   "A18"
+  ]
+ },
+ {
+  "id": "T1-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 1,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 1: quantas recomendações a diretriz multissociedade de 2024 sobre coluna cervical reúne, e com que evidência?",
+  "alternativas": [
+   "100, a maioria apoiada em ensaios",
+   "23, com evidência em geral modesta",
+   "Não há recomendação formal no texto",
+   "5, com evidência forte em cada uma",
+   "23, com evidência forte na maioria"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não corresponde à fonte [G4]. 23 recomendações, com evidência em geral modesta [G4].",
+   "Correta: 23 recomendações, com evidência em geral modesta [G4].",
+   "Não corresponde à fonte [G4]. 23 recomendações, com evidência em geral modesta [G4].",
+   "Não corresponde à fonte [G4]. 23 recomendações, com evidência em geral modesta [G4].",
+   "Só uma moderada e duas fortes [G4]. 23 recomendações, com evidência em geral modesta [G4]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G4"
+  ]
+ },
+ {
+  "id": "T2-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 2,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 2, qual a primeira medida para a via aérea?",
+  "alternativas": [
+   "Medir a glicemia capilar",
+   "Retirar o colar cervical",
+   "Aspirar o vômito da boca",
+   "Pedir tomografia de crânio",
+   "Dar sedativo para acalmar"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "A glicemia não trata a obstrução [D54].",
+   "O colar fica; abre-se só a frente na intubação [D77].",
+   "Correta: com vômito e roncos, a aspiração vem primeiro; ela define o sucesso e evita aspiração maciça [D54].",
+   "A imagem não vem antes da via aérea [D52].",
+   "Sedar sem via aérea piora a hipóxia [D34]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D54",
+   "D34",
+   "D77"
+  ]
+ },
+ {
+  "id": "T2-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 2,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 2, por que a saturação de 86% preocupa no traumatismo craniano?",
+  "alternativas": [
+   "Porque a hipóxia piora a lesão cerebral",
+   "Porque indica pneumotórax à direita",
+   "Porque obriga a hiperventilar depois",
+   "Porque indica choque hemorrágico oculto",
+   "Porque contraindica a intubação agora"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: no TCE grave, o manejo reduz a intensidade e a duração da hipóxia e da hipotensão [D34].",
+   "Saturação baixa não diagnostica pneumotórax [D34].",
+   "A hiperventilação piora os desfechos [D35].",
+   "A PA está alta; a saturação não indica choque [D34].",
+   "A hipóxia é motivo para intubar, não contraindicação [D12]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D34",
+   "D12",
+   "D35"
+  ]
+ },
+ {
+  "id": "T2-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, o Glasgow 7 justifica considerar via aérea definitiva?",
+  "alternativas": [
+   "Sim, junto com vômito e hipoxemia",
+   "Não, a indicação é abaixo de 5",
+   "Não, idosos não são intubados",
+   "Não, a menos que a pressão caia",
+   "Não antes da tomografia de crânio"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: há falha de proteção e de oxigenação, além do Glasgow [D12, A29].",
+   "O valor clássico é abaixo de 9, mas não decide sozinho [A29].",
+   "A idade não exclui a indicação [D12]. Há falha de proteção e de oxigenação, além do Glasgow [D12, A29].",
+   "A decisão segue as três perguntas, não só a pressão [D12].",
+   "A via aérea não espera a imagem [D52]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D12",
+   "A29"
+  ]
+ },
+ {
+  "id": "T2-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, depois do tubo, como ventilar?",
+  "alternativas": [
+   "Manter a saturação em torno de 88%",
+   "Usar o volume corrente máximo",
+   "Hiperventilar para baixar a pressão intracraniana",
+   "Ventilar quando a saturação cair",
+   "Buscar eucapnia e normoxia"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Hipóxia piora a lesão cerebral [D34]. Depois do tubo, na lesão cerebral aguda, a prioridade é eucapnia, normoxia e sedação [A34].",
+   "Volume excessivo não é a meta [A34]. Depois do tubo, na lesão cerebral aguda, a prioridade é eucapnia, normoxia e sedação [A34].",
+   "A hiperventilação reduz a pressão por pouco tempo e piora os desfechos [D35].",
+   "A ventilação é contínua [A34]. Depois do tubo, na lesão cerebral aguda, a prioridade é eucapnia, normoxia e sedação [A34].",
+   "Correta: depois do tubo, na lesão cerebral aguda, a prioridade é eucapnia, normoxia e sedação [A34]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "A34",
+   "D35",
+   "D34"
+  ]
+ },
+ {
+  "id": "T2-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, o que é a intubação neuroprotetora?",
+  "alternativas": [
+   "Intubar depois da tomografia de crânio sem contraste, na sala",
+   "Evitar hipotensão, hipóxia, hipercapnia e descarga simpática",
+   "Intubar com cetamina em dose alta, sem usar bloqueador algum",
+   "Intubar sem sedação, para não baixar a pressão arterial",
+   "Intubar pela via nasal, às cegas, sem bloqueio neuromuscular"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não é definida pelo momento da imagem [A7].",
+   "Correta: busca evitar a lesão secundária, reduzindo hipotensão, hipóxia, hipercapnia e descarga simpática [A7].",
+   "Não é definida por um fármaco [A7]. Busca evitar a lesão secundária, reduzindo hipotensão, hipóxia, hipercapnia e descarga simpática [A7].",
+   "Sem sedação há descarga simpática [A7].",
+   "Não é definida pela via [A7]. Busca evitar a lesão secundária, reduzindo hipotensão, hipóxia, hipercapnia e descarga simpática [A7]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A7"
+  ]
+ },
+ {
+  "id": "T2-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, com sinais de hipertensão intracraniana, quando dar a terapia hiperosmolar?",
+  "alternativas": [
+   "Na chegada à UTI",
+   "Se a pupila não reagir",
+   "Antes da intubação",
+   "Não se dá no trauma",
+   "Depois da tomografia"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O momento é antes do tubo [A35]. Com suspeita de hipertensão intracraniana, a terapia hiperosmolar vem antes da intubação [A35].",
+   "A anisocoria já é o sinal [A35]. Com suspeita de hipertensão intracraniana, a terapia hiperosmolar vem antes da intubação [A35].",
+   "Correta: com suspeita de hipertensão intracraniana, a terapia hiperosmolar vem antes da intubação [A35].",
+   "Ela é indicada nessa situação [A35]. Com suspeita de hipertensão intracraniana, a terapia hiperosmolar vem antes da intubação [A35].",
+   "Esperar a imagem atrasa a proteção [A35]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A35"
+  ]
+ },
+ {
+  "id": "T2-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, a filha relata marca-passo. O que isso muda na avaliação do choque?",
+  "alternativas": [
+   "Obriga a usar succinilcolina na indução",
+   "Contraindica a intubação na sala de trauma",
+   "A FC pode ficar fixa e esconder o choque",
+   "Nada muda na avaliação do choque",
+   "Indica cetamina como indutor de escolha"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não define o bloqueador [D82]. O marca-passo pode impedir a taquicardia compensatória; o índice de choque fica enganoso [D71, D31].",
+   "Não contraindica [D12]. O marca-passo pode impedir a taquicardia compensatória; o índice de choque fica enganoso [D71, D31].",
+   "Correta: o marca-passo pode impedir a taquicardia compensatória; o índice de choque fica enganoso [D71, D31].",
+   "Muda a leitura da FC [D71]. O marca-passo pode impedir a taquicardia compensatória; o índice de choque fica enganoso [D71, D31].",
+   "Não define o indutor [D69]. O marca-passo pode impedir a taquicardia compensatória; o índice de choque fica enganoso [D71, D31]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D71",
+   "D31",
+   "D12"
+  ]
+ },
+ {
+  "id": "T2-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, qual bloqueador é a primeira escolha do curso, e em que dose?",
+  "alternativas": [
+   "Rocurônio 0,3 mg/kg em bolus",
+   "Rocurônio 1,2 mg/kg ou mais",
+   "Intubar sem bloqueador algum",
+   "Atracúrio 0,5 mg/kg em bolus",
+   "Succinilcolina 0,5 mg/kg"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Dose baixa não dá condições de intubação rápida [D82, D25].",
+   "Correta: rocurônio em 1,2 mg/kg ou mais dá as mesmas condições com menos efeitos colaterais [D82].",
+   "A sequência rápida usa bloqueador [D20].",
+   "Não é bloqueador adequado à sequência rápida [D24].",
+   "Dose insuficiente; e a primeira escolha é o rocurônio [D82]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D82",
+   "D25",
+   "D24",
+   "D20"
+  ]
+ },
+ {
+  "id": "T2-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, como confirmar o tubo?",
+  "alternativas": [
+   "Pela curva de capnografia",
+   "Pela radiografia de tórax",
+   "Pela ausculta dos pulmões",
+   "Pelo embaçamento do tubo",
+   "Pela saturação que sobe"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: CO2 expirado é obrigatório, de preferência em forma de onda [D29, G2].",
+   "A radiografia não confirma posição traqueal a tempo [D29].",
+   "A ausculta não basta [D29]. CO2 expirado é obrigatório, de preferência em forma de onda [D29, G2].",
+   "O embaçamento ocorre no esôfago [D29].",
+   "A saturação demora e engana [D29]. CO2 expirado é obrigatório, de preferência em forma de onda [D29, G2]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D29",
+   "G2"
+  ]
+ },
+ {
+  "id": "T2-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 2, depois da indução, o que fazer com o cateter nasal da pré-oxigenação?",
+  "alternativas": [
+   "Desligar o oxigênio",
+   "Trocar por máscara",
+   "Passar sonda nasogástrica por ele",
+   "Mantê-lo no lugar",
+   "Retirar para não atrapalhar"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O fluxo é mantido a 15 L/min [D68]. A máscara e o cateter nasal permanecem depois da indução [D52, D68].",
+   "A máscara sai na laringoscopia; o cateter fica [D52].",
+   "Não serve para isso [D52]. A máscara e o cateter nasal permanecem depois da indução [D52, D68].",
+   "Correta: a máscara e o cateter nasal permanecem depois da indução [D52, D68].",
+   "Retirá-lo perde a oxigenação apneica [D52]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D52",
+   "D68"
+  ]
+ },
+ {
+  "id": "T2-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, a PA é 168/94 com FC 58. Que leitura fazer?",
+  "alternativas": [
+   "Choque compensado, com a pressão ainda mantida",
+   "Efeito da dor e do estresse, sem significado",
+   "Pneumotórax hipertensivo à direita, a drenar",
+   "Possível reflexo de hipertensão intracraniana",
+   "Tamponamento cardíaco em fase inicial"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "PA alta com bradicardia não é choque [D31].",
+   "Com anisocoria, o sinal é neurológico [A35].",
+   "O pneumotórax hipertensivo causa hipotensão [D32].",
+   "Correta: com anisocoria e Glasgow 7, hipertensão com bradicardia sugere hipertensão intracraniana; terapia hiperosmolar antes do tubo [A35].",
+   "O tamponamento causa hipotensão [D33]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A35",
+   "D31",
+   "D32"
+  ]
+ },
+ {
+  "id": "T2-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, qual cuidado com a dose do indutor numa idosa com PA alta e marca-passo?",
+  "alternativas": [
+   "Dose cheia, para garantir a sedação",
+   "Dose dobrada, pela PA alta de entrada",
+   "Opioide em dose alta, sem indutor",
+   "Sem indutor, usando o bloqueador",
+   "Dose ajustada, evitando a hipotensão"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A hipotensão após o tubo piora o desfecho no TCE [A3].",
+   "Dobrar aumenta a hipotensão [A3]. O objetivo é evitar hipotensão e hipóxia; a hipotensão pós-intubação associou-se a maior mortalidade [A3, D34].",
+   "Opioide isolado não é a sequência rápida [D20].",
+   "Sem indutor há descarga simpática [A7].",
+   "Correta: o objetivo é evitar hipotensão e hipóxia; a hipotensão pós-intubação associou-se a maior mortalidade [A3, D34]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "A3",
+   "D34",
+   "A7"
+  ]
+ },
+ {
+  "id": "T2-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, a evidência sobre intubação pré-hospitalar no TCE grave diz o quê?",
+  "alternativas": [
+   "Reduz a mortalidade de forma clara",
+   "Beneficia os idosos, não os jovens",
+   "Não há estudo comparativo publicado",
+   "Aumenta a mortalidade em metanálise",
+   "Não mudou a mortalidade em metanálise"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não se mostrou redução clara [A28]. Metanálise não achou diferença de mortalidade entre intubar ou não no pré-hospital [A28].",
+   "Não se mostrou efeito por idade [A28].",
+   "Há metanálise e revisão sistemática [A27, A28].",
+   "Não se mostrou aumento sistemático [A28].",
+   "Correta: metanálise não achou diferença de mortalidade entre intubar ou não no pré-hospital [A28]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "A28",
+   "A27"
+  ]
+ },
+ {
+  "id": "T2-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 2, o registro japonês com mais intubação na sala de emergência no Glasgow abaixo de 8 mostrou o quê?",
+  "alternativas": [
+   "Maior sobrevida global nesses hospitais intubadores",
+   "Melhor desfecho neurológico, sem efeito na sobrevida",
+   "Pior desfecho neurológico nos hospitais que intubaram",
+   "Mais pneumonia associada, sem outro efeito medido",
+   "Diferença ausente nos desfechos neurológicos medidos"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não houve correlação com a sobrevida global [A12].",
+   "Correta: melhores desfechos neurológicos nos hospitais que intubaram mais, sem correlação com a sobrevida global, em comparação entre hospitais [A12].",
+   "O achado foi o oposto [A12]. Melhores desfechos neurológicos nos hospitais que intubaram mais, sem correlação com a sobrevida global, em comparação entre hospitais [A12].",
+   "Não foi o desfecho relatado [A12]. Melhores desfechos neurológicos nos hospitais que intubaram mais, sem correlação com a sobrevida global, em comparação entre hospitais [A12].",
+   "Houve diferença neurológica [A12]. Melhores desfechos neurológicos nos hospitais que intubaram mais, sem correlação com a sobrevida global, em comparação entre hospitais [A12]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A12"
+  ]
+ },
+ {
+  "id": "T2-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, por que a hiperventilação de rotina é evitada?",
+  "alternativas": [
+   "Porque aumenta muito a frequência cardíaca e a pressão",
+   "Porque exige o uso de succinilcolina para ventilar bem",
+   "Porque aumenta a pressão intracraniana em minutos",
+   "Porque causa pneumotórax com frequência no idoso",
+   "Porque reduz a pressão por pouco tempo e piora o desfecho"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não é esse o motivo [D35]. A hiperventilação reduz a pressão intracraniana transitoriamente, mas piora os desfechos [D35].",
+   "Não tem relação [D35]. A hiperventilação reduz a pressão intracraniana transitoriamente, mas piora os desfechos [D35].",
+   "Ela reduz a pressão, de forma transitória [D35].",
+   "Não é esse o motivo [D35]. A hiperventilação reduz a pressão intracraniana transitoriamente, mas piora os desfechos [D35].",
+   "Correta: a hiperventilação reduz a pressão intracraniana transitoriamente, mas piora os desfechos [D35]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "D35",
+   "A34"
+  ]
+ },
+ {
+  "id": "T2-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 2, você lidera. Qual a sequência da preparação?",
+  "alternativas": [
+   "Indução, depois aspiração, depois pré-oxigenação e o tubo",
+   "Tomografia de crânio primeiro, depois a intubação na sala",
+   "Hiperventilar com máscara antes, depois induzir e intubar",
+   "Aspirar, oxigenar, hiperosmolar, indução ajustada, capnografia",
+   "Intubação acordada com endoscópio, sem preparo prévio"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Induzir antes de aspirar e oxigenar é a via aérea fisiologicamente difícil [D54, D22].",
+   "A via aérea não espera a imagem [D52].",
+   "Hiperventilar piora os desfechos [D35].",
+   "Correta: aspirar, oxigenar, proteger o cérebro antes, induzir com dose ajustada e confirmar por capnografia [D54, D67, A35, A7, D29].",
+   "Com Glasgow 7 e vômito, a acordada não é viável [D37]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D54",
+   "D67",
+   "A35",
+   "A7",
+   "D29",
+   "D22"
+  ]
+ },
+ {
+  "id": "T2-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 2, o rocurônio foi usado. O que garantir depois do tubo?",
+  "alternativas": [
+   "Reversão com sugamadex logo após o tubo",
+   "Extubação em 10 minutos, ainda na sala",
+   "Nova dose de succinilcolina em seguida",
+   "Sedação adequada, porque o bloqueio dura",
+   "Nada; o bloqueio do rocurônio é curto"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O sugamadex não ajuda no trauma, em que acordar não é opção [D82].",
+   "Não há extubação precoce neste caso [A34].",
+   "Não há indicação [D80]. A duração longa do rocurônio exige atenção à sedação [D80, A34].",
+   "Correta: a duração longa do rocurônio exige atenção à sedação [D80, A34].",
+   "O bloqueio do rocurônio é longo [D80]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D80",
+   "D82",
+   "A34"
+  ]
+ },
+ {
+  "id": "T2-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, quem deve intubar?",
+  "alternativas": [
+   "O técnico de enfermagem que preparou o material",
+   "Quem chegar primeiro à cabeceira da paciente",
+   "O profissional mais experiente disponível",
+   "O residente mais novo da sala, para aprender",
+   "O neurocirurgião de plantão, por ser TCE"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não é a função dele [D81]. O operador mais experiente faz da primeira tentativa a melhor [D81].",
+   "A escolha é pela experiência [D81]. O operador mais experiente faz da primeira tentativa a melhor [D81].",
+   "Correta: o operador mais experiente faz da primeira tentativa a melhor [D81].",
+   "O aprendizado acontece com supervisão, não na primeira tentativa difícil [D81].",
+   "A especialidade não é o critério; a experiência é [D81]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D81"
+  ]
+ },
+ {
+  "id": "T2-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 2, o que registrar da intubação para o indicador do serviço?",
+  "alternativas": [
+   "O horário de início e de fim da intubação na sala",
+   "Tentativas, dispositivo, operador, saturação mínima",
+   "O tamanho e a profundidade do tubo na comissura",
+   "Nada; isso já fica registrado no prontuário da UTI",
+   "O fármaco e a dose usados na indução e no bloqueio"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Só o horário não mede a qualidade [A22].",
+   "Correta: tentativas, primeira tentativa, eventos e confirmação compõem os indicadores [A22, G2].",
+   "O tubo é parte, não o todo [A22]. Tentativas, primeira tentativa, eventos e confirmação compõem os indicadores [A22, G2].",
+   "O registro é feito na sala [A22]. Tentativas, primeira tentativa, eventos e confirmação compõem os indicadores [A22, G2].",
+   "O fármaco é parte, não o todo [A22]. Tentativas, primeira tentativa, eventos e confirmação compõem os indicadores [A22, G2]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A22",
+   "G2"
+  ]
+ },
+ {
+  "id": "T2-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 2,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 2, a profundidade do tubo deve ficar em torno de quanto na comissura?",
+  "alternativas": [
+   "21 cm na mulher",
+   "15 cm na mulher",
+   "28 cm na mulher",
+   "10 cm na mulher",
+   "30 cm na mulher"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: cerca de 21 cm nas mulheres e 23 cm nos homens [G18].",
+   "Raso demais [G18]. Cerca de 21 cm nas mulheres e 23 cm nos homens [G18].",
+   "Profundo demais: risco de seletiva [G18].",
+   "Raso demais [G18]. Cerca de 21 cm nas mulheres e 23 cm nos homens [G18].",
+   "Profundo demais [G18]. Cerca de 21 cm nas mulheres e 23 cm nos homens [G18]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G18"
+  ]
+ },
+ {
+  "id": "T2-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 2: a hipotensão pós-intubação no TCE grave com politrauma associou-se a quê?",
+  "alternativas": [
+   "Mortalidade igual em 30 dias",
+   "Menor mortalidade em 30 dias",
+   "Mais tempo de ventilação, sem efeito na morte",
+   "Maior mortalidade em 30 dias",
+   "Menos pneumonia associada à ventilação"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Houve associação [A3]. Associou-se a maior mortalidade em 30 dias nos politraumatizados [A3].",
+   "O achado foi o oposto [A3]. Associou-se a maior mortalidade em 30 dias nos politraumatizados [A3].",
+   "O desfecho foi mortalidade [A3]. Associou-se a maior mortalidade em 30 dias nos politraumatizados [A3].",
+   "Correta: associou-se a maior mortalidade em 30 dias nos politraumatizados [A3].",
+   "Não foi o desfecho estudado [A3]. Associou-se a maior mortalidade em 30 dias nos politraumatizados [A3]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A3"
+  ]
+ },
+ {
+  "id": "T2-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 2: o que a coorte suíça de transporte aéreo concluiu sobre o Glasgow?",
+  "alternativas": [
+   "O Glasgow não serve como indicador único",
+   "Glasgow abaixo de 8 basta para intubar",
+   "O Glasgow deve ser substituído pelo FOUR",
+   "O Glasgow prevê bem a aspiração",
+   "O Glasgow não tem valor no trauma"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: o Glasgow não serve como indicador único de intubação pré-hospitalar [A4].",
+   "A conclusão foi o contrário [A4]. O Glasgow não serve como indicador único de intubação pré-hospitalar [A4].",
+   "Não foi a conclusão [A4]. O Glasgow não serve como indicador único de intubação pré-hospitalar [A4].",
+   "Não discrimina bem a aspiração [A29]. O Glasgow não serve como indicador único de intubação pré-hospitalar [A4].",
+   "Ele segue útil, mas não isolado [A4]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A4",
+   "A29"
+  ]
+ },
+ {
+  "id": "T2-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 2,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 2: qual a força da evidência do ensaio RSI (cetamina contra etomidato) para o trauma?",
+  "alternativas": [
+   "Direta e forte, por ser ensaio grande",
+   "Indireta: feito em adultos críticos",
+   "Inexistente para esse tipo de paciente",
+   "Pediátrica, sem dados em adultos",
+   "Pré-hospitalar, sem dados na sala"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não é ensaio de trauma [A16]. O ensaio foi em adultos críticos; no trauma, evidência indireta [A16, A17].",
+   "Correta: o ensaio foi em adultos críticos; no trauma, evidência indireta [A16, A17].",
+   "O ensaio existe e é grande [A16]. O ensaio foi em adultos críticos; no trauma, evidência indireta [A16, A17].",
+   "Foi em adultos [A16]. O ensaio foi em adultos críticos; no trauma, evidência indireta [A16, A17].",
+   "Foi intra-hospitalar [A16]. O ensaio foi em adultos críticos; no trauma, evidência indireta [A16, A17]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A16",
+   "A17"
+  ]
+ },
+ {
+  "id": "T2-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 2,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 2: no ensaio RSI, o que diferiu entre cetamina e etomidato?",
+  "alternativas": [
+   "A incidência de pneumonia associada à ventilação",
+   "O sucesso na primeira tentativa de intubação",
+   "A mortalidade até o dia 28 após a intubação",
+   "A duração da internação hospitalar e na UTI",
+   "O colapso cardiovascular, maior com cetamina"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não foi o desfecho relatado [A17]. Colapso cardiovascular de 22,1% com cetamina contra 17,0% com etomidato [A17].",
+   "Não foi o desfecho relatado [A17]. Colapso cardiovascular de 22,1% com cetamina contra 17,0% com etomidato [A17].",
+   "A morte até o dia 28 não diferiu (28,1% e 29,1%) [A16].",
+   "Não foi o desfecho relatado [A17]. Colapso cardiovascular de 22,1% com cetamina contra 17,0% com etomidato [A17].",
+   "Correta: colapso cardiovascular de 22,1% com cetamina contra 17,0% com etomidato [A17]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "A17",
+   "A16"
+  ]
+ },
+ {
+  "id": "T2-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 2,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 2: o que a revisão de Vieux (2026) diz do Glasgow abaixo de 8 isolado?",
+  "alternativas": [
+   "Discrimina bem o risco de aspiração no pré-hospitalar",
+   "Prevê a mortalidade com boa precisão no trauma",
+   "Não discrimina bem risco, oxigenação ou sobrevida",
+   "Deve ser abandonado na avaliação do trauma grave",
+   "Tem valor nos pacientes idosos, não nos jovens"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O achado foi o contrário [A29]. Isolado, não discrimina com segurança risco de aspiração, oxigenação comprometida ou benefício de sobrevida [A29].",
+   "Não foi esse o achado [A29]. Isolado, não discrimina com segurança risco de aspiração, oxigenação comprometida ou benefício de sobrevida [A29].",
+   "Correta: isolado, não discrimina com segurança risco de aspiração, oxigenação comprometida ou benefício de sobrevida [A29].",
+   "A conclusão é usá-lo junto de outros critérios [A29].",
+   "Não foi restrito a idosos [A29]. Isolado, não discrimina com segurança risco de aspiração, oxigenação comprometida ou benefício de sobrevida [A29]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A29"
+  ]
+ },
+ {
+  "id": "T3-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 3,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 3, qual o índice de choque?",
+  "alternativas": [
+   "0,6",
+   "1,7",
+   "0,9",
+   "2,5",
+   "1,0"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Calcule FC dividida pela sistólica: 138 dividido por 82 [D71].",
+   "Correta: 138 dividido por 82 dá cerca de 1,7 [D71].",
+   "Abaixo do valor real [D71]. 138 dividido por 82 dá cerca de 1,7 [D71].",
+   "Acima do valor real [D71]. 138 dividido por 82 dá cerca de 1,7 [D71].",
+   "Abaixo do valor real [D71]. 138 dividido por 82 dá cerca de 1,7 [D71]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D71"
+  ]
+ },
+ {
+  "id": "T3-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 3,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 3, o paciente fala com voz clara e satura 95%. O que isso indica sobre a via aérea?",
+  "alternativas": [
+   "Que ele precisa de tubo imediatamente",
+   "Que há pneumotórax do lado esquerdo",
+   "Que a via aérea vai falhar em minutos",
+   "Indício de via aérea pérvia e protegida",
+   "Que ele está entrando em coma"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Falar e oxigenar não exigem tubo imediato [D48].",
+   "A voz não diagnostica pneumotórax [D48].",
+   "Não há sinal de falha [D48]. Voz clara indica patência, proteção e perfusão cerebral [D48].",
+   "Correta: voz clara indica patência, proteção e perfusão cerebral [D48].",
+   "Ele está consciente [D48]. Voz clara indica patência, proteção e perfusão cerebral [D48]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D48"
+  ]
+ },
+ {
+  "id": "T3-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 3,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 3, o que deve começar antes do tubo?",
+  "alternativas": [
+   "Tomografia de abdome",
+   "Hemoderivados",
+   "Sonda vesical",
+   "Analgesia com opioide em dose cheia",
+   "Antibiótico"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "O instável não vai à tomografia [D52].",
+   "Correta: no hipotenso por provável hemorragia, os hemoderivados começam o quanto antes [D72, G10].",
+   "Não precede a reanimação [D72]. No hipotenso por provável hemorragia, os hemoderivados começam o quanto antes [D72, G10].",
+   "Opioide em dose cheia pode derrubar a pressão [D30].",
+   "Não precede a reanimação [D72]. No hipotenso por provável hemorragia, os hemoderivados começam o quanto antes [D72, G10]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D72",
+   "G10",
+   "D52",
+   "D30"
+  ]
+ },
+ {
+  "id": "T3-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 3,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 3, por que intubar agora pode ser perigoso?",
+  "alternativas": [
+   "Porque o tubo não passa no paciente em choque grave",
+   "Porque indução e pressão positiva levam ao colapso",
+   "Porque ele está agitado e não colabora com o preparo",
+   "Porque ele está com colar cervical e mandíbula fixa",
+   "Porque ele está acordado e fala bem com a equipe"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "O risco não é técnico [D30]. Quanto mais instável, mais importa reanimar antes de intubar [D30].",
+   "Correta: quanto mais instável, mais importa reanimar antes de intubar [D30].",
+   "A agitação, por si, não é indicação nem contraindicação [D51].",
+   "O colar não é o risco principal [D30].",
+   "Estar acordado não é o risco [D30]. Quanto mais instável, mais importa reanimar antes de intubar [D30]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D30",
+   "D51"
+  ]
+ },
+ {
+  "id": "T3-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, ele está agitado. Isso, sozinho, indica intubar?",
+  "alternativas": [
+   "Não: sem lesão que obrigue, tranquilização",
+   "Sim, a agitação no trauma indica intubar",
+   "Não, o paciente agitado não se intuba",
+   "Sim, se for homem jovem com trauma",
+   "Sim, se a pressão arterial estiver baixa"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: sem necessidade de intubar, a tranquilização rápida é apropriada [D51].",
+   "A agitação sozinha não indica o tubo [D51].",
+   "Se as lesões exigirem, intuba-se de imediato [D51].",
+   "O sexo não decide [D51]. Sem necessidade de intubar, a tranquilização rápida é apropriada [D51].",
+   "A hipotensão pede sangue antes [D72]. Sem necessidade de intubar, a tranquilização rápida é apropriada [D51]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D51",
+   "D72"
+  ]
+ },
+ {
+  "id": "T3-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 3,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 3, se ele mantém a via aérea, oxigena e ventila, o que diz a regra da WTA?",
+  "alternativas": [
+   "Fazer cricotireoidostomia na sala de trauma",
+   "Intubar na sala para levar à tomografia",
+   "Intubar antes da laparotomia, de rotina",
+   "O tubo pode esperar a correção hemodinâmica",
+   "Dar máscara laríngea e levar à cirurgia"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não há falha de via aérea [D85]. Se a via aérea se mantém e o paciente oxigena e ventila, o tubo pode esperar a correção hemodinâmica [G10].",
+   "O instável não vai à tomografia [D52].",
+   "A regra admite esperar [G10]. Se a via aérea se mantém e o paciente oxigena e ventila, o tubo pode esperar a correção hemodinâmica [G10].",
+   "Correta: se a via aérea se mantém e o paciente oxigena e ventila, o tubo pode esperar a correção hemodinâmica [G10].",
+   "Não há indicação [G10]. Se a via aérea se mantém e o paciente oxigena e ventila, o tubo pode esperar a correção hemodinâmica [G10]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "G10",
+   "D52",
+   "D85"
+  ]
+ },
+ {
+  "id": "T3-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, com índice de choque acima de 0,8, como ajustar o indutor?",
+  "alternativas": [
+   "Trocar por propofol",
+   "Reduzir até 50%",
+   "Dobrar a dose",
+   "Não usar indutor",
+   "Dose cheia"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "O propofol não é a escolha no choque [D69].",
+   "Correta: o algoritmo reduz o indutor até 50% com índice de choque acima de 0,8 [D69].",
+   "Dobrar piora a hipotensão [D69]. O algoritmo reduz o indutor até 50% com índice de choque acima de 0,8 [D69].",
+   "Sem indutor há descarga simpática e condições ruins [D20].",
+   "A dose cheia aumenta o risco de hipotensão [D71]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D69",
+   "D71",
+   "D20"
+  ]
+ },
+ {
+  "id": "T3-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, com índice de choque acima de 0,8, o que fazer com o rocurônio?",
+  "alternativas": [
+   "Reduzir 50%",
+   "Manter 0,6 mg/kg",
+   "Não usar",
+   "Aumentar 25%",
+   "Dar metade agora e metade depois"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O bloqueador não é reduzido [D70]. A dose do bloqueador sobe 25% com índice de choque acima de 0,8 [D70].",
+   "Dose baixa demais para a sequência rápida [D82].",
+   "O bloqueador é parte da sequência [D20].",
+   "Correta: a dose do bloqueador sobe 25% com índice de choque acima de 0,8 [D70].",
+   "Não é o esquema [D70]. A dose do bloqueador sobe 25% com índice de choque acima de 0,8 [D70]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D70",
+   "D82",
+   "D20"
+  ]
+ },
+ {
+  "id": "T3-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, qual adrenalina o algoritmo prevê com índice de choque acima de 0,8?",
+  "alternativas": [
+   "Bolus diluído a 0,01 mg/mL, de 2 em 2 a 5 em 5 min",
+   "Sem adrenalina antes de intubar o paciente em choque",
+   "1 mg em bolus, sem diluir, de uma vez na veia periférica",
+   "Infusão contínua a 1 mcg/kg/min, sem bolus inicial",
+   "0,5 mg por via intramuscular, dose única na coxa"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: é o bolus diluído do algoritmo de trauma [D73].",
+   "O algoritmo prevê [D73]. É o bolus diluído do algoritmo de trauma [D73].",
+   "É a dose da parada [D73]. É o bolus diluído do algoritmo de trauma [D73].",
+   "Não é o esquema do algoritmo [D73]. É o bolus diluído do algoritmo de trauma [D73].",
+   "Não é a via do algoritmo [D73]. É o bolus diluído do algoritmo de trauma [D73]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D73"
+  ]
+ },
+ {
+  "id": "T3-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, o bolus rotineiro de fluido antes da intubação reduz o colapso?",
+  "alternativas": [
+   "Sim, em todo paciente crítico",
+   "Sim, no ensaio feito no trauma",
+   "Reduziu com cristaloide, não coloide",
+   "Reduziu com coloide, não cristaloide",
+   "Não reduziu, em ensaio em críticos"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "O ensaio não mostrou redução [A20]. Em adultos críticos, o bolus rotineiro não reduziu o colapso cardiovascular [A20].",
+   "O ensaio não foi de trauma; no trauma vale o sangue [A20, D72].",
+   "O ensaio não mostrou benefício [A20]. Em adultos críticos, o bolus rotineiro não reduziu o colapso cardiovascular [A20].",
+   "O ensaio não mostrou benefício [A20]. Em adultos críticos, o bolus rotineiro não reduziu o colapso cardiovascular [A20].",
+   "Correta: em adultos críticos, o bolus rotineiro não reduziu o colapso cardiovascular [A20]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "A20",
+   "D72"
+  ]
+ },
+ {
+  "id": "T3-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, o estudo de Ferrada (2024) mostrou mortalidade de 11,1% no CAB e 69,2% no ABC. Como interpretar?",
+  "alternativas": [
+   "O CAB é melhor nos cenários estudados, sem exceção",
+   "O ABC deve ser abandonado no exsanguinante",
+   "Os grupos eram diferentes; não há causalidade",
+   "O estudo é randomizado, controlado e cego",
+   "Adiar o tubo reduz a mortalidade em 58 pontos"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O dado é observacional [A42]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico; os autores negam causalidade [A41, A42].",
+   "O dado não sustenta proibição [A42]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico; os autores negam causalidade [A41, A42].",
+   "Correta: o grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico; os autores negam causalidade [A41, A42].",
+   "O desenho não é randomizado [A42]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico; os autores negam causalidade [A41, A42].",
+   "A diferença é grande demais para ser efeito da ordem [A41, A42]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A40",
+   "A41",
+   "A42"
+  ]
+ },
+ {
+  "id": "T3-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, qual é a força da recomendação de sangue antes do tubo no doente que oxigena?",
+  "alternativas": [
+   "Contraindicada antes do tubo no choque",
+   "Forte, com ensaio randomizado no trauma",
+   "Condicional, com base observacional",
+   "Forte, por metanálise de ensaios clínicos",
+   "Não há recomendação publicada sobre isso"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não é contraindicada [G10]. A base é observacional, com heterogeneidade alta [G8, A2].",
+   "Não há ensaio [G8]. A base é observacional, com heterogeneidade alta [G8, A2].",
+   "Correta: a base é observacional, com heterogeneidade alta [G8, A2].",
+   "A metanálise do consenso é de estudos observacionais [G25].",
+   "Há recomendação, condicional [G10]. A base é observacional, com heterogeneidade alta [G8, A2]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "G8",
+   "G25",
+   "A2",
+   "G10"
+  ]
+ },
+ {
+  "id": "T3-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, a pressão cai a 70/40 e ele fica sonolento, mas ainda oxigena. O que muda?",
+  "alternativas": [
+   "Cricotireoidostomia na sala de trauma",
+   "Tomografia de abdome antes de outra conduta",
+   "Nada; segue esperando a correção com sangue",
+   "Controlar o sangramento; intubar no centro",
+   "Hiperventilar com máscara até a cirurgia"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não há falha de via aérea [D85]. Com sangue correndo, a intubação se faz no centro cirúrgico, onde se controla o sangramento [A2, D72].",
+   "O instável não vai à tomografia [D52].",
+   "O quadro piora; precisa de controle do sangramento [D72].",
+   "Correta: com sangue correndo, a intubação se faz no centro cirúrgico, onde se controla o sangramento [A2, D72].",
+   "Não há indicação [D35]. Com sangue correndo, a intubação se faz no centro cirúrgico, onde se controla o sangramento [A2, D72]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A2",
+   "D72",
+   "D52"
+  ]
+ },
+ {
+  "id": "T3-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, o paciente agitado não tolera a máscara. Qual opção o livro-texto descreve?",
+  "alternativas": [
+   "Indução retardada com cetamina, depois o bloqueador",
+   "Bloqueador sem indutor, para ganhar tempo na sala",
+   "Intubar acordado, sem anestesia tópica, com vídeo",
+   "Desistir da pré-oxigenação e intubar de imediato",
+   "Contenção física e máscara firme na face"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: cetamina 1 a 1,5 mg/kg, oxigenar e só então o bloqueador [D79, A39].",
+   "Bloqueador sem indutor é inaceitável [D20].",
+   "Não é viável no agitado [D79]. Cetamina 1 a 1,5 mg/kg, oxigenar e só então o bloqueador [D79, A39].",
+   "A pré-oxigenação é essencial [D67]. Cetamina 1 a 1,5 mg/kg, oxigenar e só então o bloqueador [D79, A39].",
+   "A contenção não oxigena [D79]. Cetamina 1 a 1,5 mg/kg, oxigenar e só então o bloqueador [D79, A39]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D79",
+   "A39",
+   "D20",
+   "D67"
+  ]
+ },
+ {
+  "id": "T3-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 3,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 3, a saturação cai durante a tentativa a 88%. O que fazer?",
+  "alternativas": [
+   "Aumentar a dose do bloqueador",
+   "Pedir radiografia",
+   "Interromper e ventilar",
+   "Trocar de lâmina sem parar",
+   "Continuar até ver a glote"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não trata a hipóxia [D64]. Saturação abaixo de 90% interrompe a tentativa e ventila-se [D64].",
+   "Não trata a hipóxia [D64]. Saturação abaixo de 90% interrompe a tentativa e ventila-se [D64].",
+   "Correta: saturação abaixo de 90% interrompe a tentativa e ventila-se [D64].",
+   "Trocar sem ventilar mantém a hipóxia [D64].",
+   "Continuar aprofunda a hipóxia [D64]. Saturação abaixo de 90% interrompe a tentativa e ventila-se [D64]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D64"
+  ]
+ },
+ {
+  "id": "T3-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, você lidera. Onde e quando intubar?",
+  "alternativas": [
+   "Na sala, antes de iniciar a reposição de sangue",
+   "Na tomografia, para não atrasar a imagem do abdome",
+   "No centro cirúrgico, com sangue e equipe prontos",
+   "Na UTI, depois de estabilizar a pressão arterial",
+   "Na enfermaria, depois da laparotomia exploradora"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Intubar o chocado na sala, antes da reposição, aumenta o colapso [D30].",
+   "O instável não vai à tomografia [D52].",
+   "Correta: com sangue correndo, intubar onde o sangramento será controlado reduz o tempo de hipotensão [A2, D30].",
+   "Ele precisa de cirurgia [A2]. Com sangue correndo, intubar onde o sangramento será controlado reduz o tempo de hipotensão [A2, D30].",
+   "Não é lugar para isso [A2]. Com sangue correndo, intubar onde o sangramento será controlado reduz o tempo de hipotensão [A2, D30]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A2",
+   "D30",
+   "D52"
+  ]
+ },
+ {
+  "id": "T3-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, qual é a lacuna de pesquisa declarada pela WTA neste cenário?",
+  "alternativas": [
+   "O momento e o local da intubação",
+   "O tamanho do tubo no adulto",
+   "O uso do colar durante a intubação",
+   "O uso de cânula orofaríngea",
+   "O número máximo de tentativas"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: o momento e o local ideais da intubação no choque hemorrágico são lacuna declarada [G29].",
+   "Não é a lacuna citada [G29]. O momento e o local ideais da intubação no choque hemorrágico são lacuna declarada [G29].",
+   "Não é a lacuna citada [G29]. O momento e o local ideais da intubação no choque hemorrágico são lacuna declarada [G29].",
+   "Não é a lacuna citada [G29]. O momento e o local ideais da intubação no choque hemorrágico são lacuna declarada [G29].",
+   "Não é a lacuna deste cenário [G29]. O momento e o local ideais da intubação no choque hemorrágico são lacuna declarada [G29]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G29",
+   "G30"
+  ]
+ },
+ {
+  "id": "T3-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, a equipe discute ordem: o que é consenso entre as fontes?",
+  "alternativas": [
+   "A circulação vem antes de tudo, mesmo sem oxigenar",
+   "Não há ponto de consenso entre as fontes sobre a ordem",
+   "Depende do sexo e da idade do paciente na chegada à sala",
+   "A via aérea vem antes de tudo, mesmo se ele oxigena bem",
+   "Se oxigena, o tubo espera; se não, a via aérea vem antes"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A circulação não passa à frente de quem não oxigena [G4].",
+   "Há o ponto de consenso estreito [G10].",
+   "Não é critério [G10]. O ponto aceito por todos é mais estreito: com oxigenação, o tubo espera; sem ela, a via aérea é prioridade [G10, A2].",
+   "O tubo pode esperar a correção hemodinâmica se o paciente oxigena [G10].",
+   "Correta: o ponto aceito por todos é mais estreito: com oxigenação, o tubo espera; sem ela, a via aérea é prioridade [G10, A2]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "G10",
+   "A2",
+   "G4"
+  ]
+ },
+ {
+  "id": "T3-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 3,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "No caso 3, quais fármacos são lacuna declarada pela WTA no choque hemorrágico?",
+  "alternativas": [
+   "Os analgésicos do pós-operatório imediato",
+   "Os vasopressores usados depois, na UTI",
+   "Os antieméticos usados antes da indução",
+   "Os antibióticos profiláticos da cirurgia",
+   "Os fármacos ideais da sequência rápida"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não é a lacuna citada [G30]. Os fármacos ideais da sequência rápida na hemorragia grave são lacuna declarada [G30].",
+   "Não é a lacuna citada [G30]. Os fármacos ideais da sequência rápida na hemorragia grave são lacuna declarada [G30].",
+   "Não é a lacuna citada [G30]. Os fármacos ideais da sequência rápida na hemorragia grave são lacuna declarada [G30].",
+   "Não é a lacuna citada [G30]. Os fármacos ideais da sequência rápida na hemorragia grave são lacuna declarada [G30].",
+   "Correta: os fármacos ideais da sequência rápida na hemorragia grave são lacuna declarada [G30]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "G30"
+  ]
+ },
+ {
+  "id": "T3-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 3, como garantir sangue a tempo antes da indução?",
+  "alternativas": [
+   "Pedir a tipagem sanguínea e esperar o resultado",
+   "Usar o O negativo e acionar a transfusão maciça",
+   "Pedir plasma fresco, sem hemácias por enquanto",
+   "Esperar o hemograma de chegada para decidir",
+   "Começar cristaloide aquecido em grande volume"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Esperar a tipagem atrasa a reanimação [D72].",
+   "Correta: os hemoderivados começam o quanto antes no hipotenso por hemorragia [D72]; a transfusão maciça segue o guia do T001.",
+   "O objetivo é sangue e plasma [D72]. Os hemoderivados começam o quanto antes no hipotenso por hemorragia [D72]; a transfusão maciça segue o guia do T001.",
+   "O hemograma inicial não reflete a perda aguda [D72].",
+   "O cristaloide em volume não substitui o sangue [D72]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D72"
+  ]
+ },
+ {
+  "id": "T3-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 3: na metanálise do consenso WSES-Panamerican, qual o OR combinado do ABC contra o CAB?",
+  "alternativas": [
+   "0,95",
+   "0,36",
+   "10,5",
+   "1,0",
+   "3,65"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Abaixo do relatado [G25]. OR combinado de 3,65 (IC 95% 1,74 a 7,65), com seis estudos observacionais [G25].",
+   "O valor é maior que 1 [G25]. OR combinado de 3,65 (IC 95% 1,74 a 7,65), com seis estudos observacionais [G25].",
+   "Acima do relatado [G25]. OR combinado de 3,65 (IC 95% 1,74 a 7,65), com seis estudos observacionais [G25].",
+   "Houve diferença [G25]. OR combinado de 3,65 (IC 95% 1,74 a 7,65), com seis estudos observacionais [G25].",
+   "Correta: OR combinado de 3,65 (IC 95% 1,74 a 7,65), com seis estudos observacionais [G25]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "G25",
+   "G8"
+  ]
+ },
+ {
+  "id": "T3-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 3: qual a heterogeneidade dessa metanálise, e o que ela significa?",
+  "alternativas": [
+   "Nula; os estudos concordam totalmente",
+   "Moderada; o resultado já é causal",
+   "Baixa; o resultado é robusto entre estudos",
+   "Alta; o resultado varia entre os estudos",
+   "Não foi medida na metanálise"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não foi nula [G8]. Heterogeneidade alta, com estudos observacionais; o resultado é pouco consistente [G8].",
+   "Não permite causalidade [G8]. Heterogeneidade alta, com estudos observacionais; o resultado é pouco consistente [G8].",
+   "A heterogeneidade foi alta [G8]. Heterogeneidade alta, com estudos observacionais; o resultado é pouco consistente [G8].",
+   "Correta: heterogeneidade alta, com estudos observacionais; o resultado é pouco consistente [G8].",
+   "Foi medida [G8]. Heterogeneidade alta, com estudos observacionais; o resultado é pouco consistente [G8]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "G8"
+  ]
+ },
+ {
+  "id": "T3-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 3,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 3: no estudo de Ferrada, o que indica que os grupos eram diferentes desde a chegada?",
+  "alternativas": [
+   "A mesma equipe e o mesmo hospital nos casos",
+   "O mesmo mecanismo de trauma nos dois grupos",
+   "A idade média igual nos dois grupos do estudo",
+   "A mesma pressão arterial de chegada nos grupos",
+   "Mais lesões penetrantes e intubações no centro"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não é o ponto relatado [A41]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico [A41].",
+   "Os mecanismos diferiam [A41]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico [A41].",
+   "A idade não foi o ponto [A41]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico [A41].",
+   "Não é o ponto relatado [A41]. O grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico [A41].",
+   "Correta: o grupo CAB tinha mais lesões penetrantes e mais intubações no centro cirúrgico [A41]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "A41"
+  ]
+ },
+ {
+  "id": "T3-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 3,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 3: como a WTA construiu o algoritmo de via aérea?",
+  "alternativas": [
+   "Sobretudo com coortes e opinião",
+   "Com metanálise de ensaios randomizados",
+   "Com dados de simulação realística",
+   "Com estudos de pediatria, adaptados",
+   "Com ensaios randomizados em trauma"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: baseia-se sobretudo em coortes prospectivas e retrospectivas e na opinião dos membros [G28].",
+   "Não houve metanálise de ensaios [G28].",
+   "Não corresponde à fonte [G28]. Baseia-se sobretudo em coortes prospectivas e retrospectivas e na opinião dos membros [G28].",
+   "Não corresponde à fonte [G28]. Baseia-se sobretudo em coortes prospectivas e retrospectivas e na opinião dos membros [G28].",
+   "Faltam ensaios [G28]. Baseia-se sobretudo em coortes prospectivas e retrospectivas e na opinião dos membros [G28]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "G28"
+  ]
+ },
+ {
+  "id": "T3-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 3,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 3: qual foi o ponto de maior divergência entre os membros da WTA?",
+  "alternativas": [
+   "O indutor de escolha",
+   "O uso do colar na intubação",
+   "O número de tentativas",
+   "O tamanho do tubo",
+   "O uso do capnógrafo"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não foi o ponto relatado [G32]. A maior divergência foi sobre o número de tentativas [G32].",
+   "Não foi o ponto relatado [G32]. A maior divergência foi sobre o número de tentativas [G32].",
+   "Correta: a maior divergência foi sobre o número de tentativas [G32].",
+   "Não foi o ponto relatado [G32]. A maior divergência foi sobre o número de tentativas [G32].",
+   "Não foi o ponto relatado [G32]. A maior divergência foi sobre o número de tentativas [G32]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G32"
+  ]
+ },
+ {
+  "id": "T4-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 4,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 4, o que fazer antes de qualquer tentativa de intubação?",
+  "alternativas": [
+   "Aspirar a boca com aspirador rígido",
+   "Pedir radiografia de mandíbula e face",
+   "Retirar o colar por completo para examinar",
+   "Dar o bloqueador neuromuscular de imediato",
+   "Passar sonda nasogástrica para descomprimir"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: com sangue em grande volume, a aspiração proativa com aspirador rígido define o sucesso [D54, D55].",
+   "A imagem não vem antes da via aérea [D54].",
+   "A frente do colar é aberta, com estabilização manual em linha [D77].",
+   "Sem aspirar e oxigenar, o bloqueador precipita a hipóxia [D67].",
+   "Não é a prioridade [D54]. Com sangue em grande volume, a aspiração proativa com aspirador rígido define o sucesso [D54, D55]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D54",
+   "D55",
+   "D77",
+   "D67"
+  ]
+ },
+ {
+  "id": "T4-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 4,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 4, quais mnemônicos ajudam a prever a dificuldade?",
+  "alternativas": [
+   "O índice de choque da chegada",
+   "O Mallampati, com o paciente sentado",
+   "O Glasgow de chegada",
+   "LEMON, ROMAN, RODS e SMART",
+   "AMPLE e ABCDE, aplicados juntos"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "A sequência de atendimento não prevê dificuldade [D10].",
+   "O Mallampati é parte do LEMON e quase nunca é avaliável no trauma [D43].",
+   "O Glasgow não prevê dificuldade técnica [D10].",
+   "Correta: preveem laringoscopia, ventilação com máscara, dispositivo extraglótico e cricotireoidostomia difíceis [D10].",
+   "A história AMPLE não prevê dificuldade de via aérea [D10]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D10",
+   "D43"
+  ]
+ },
+ {
+  "id": "T4-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 4,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 4, quantas tentativas de intubação, no máximo, um mesmo operador deve fazer?",
+  "alternativas": [
+   "Quantas forem necessárias",
+   "Duas, e então traqueostomia",
+   "Cinco",
+   "Uma",
+   "Três"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Cada tentativa aumenta edema e obstrução [D84].",
+   "O resgate de emergência não é a traqueostomia [D86].",
+   "Acima do limite [D84]. No máximo três por operador, com uma a mais por operador mais experiente; menos podem bastar [D84].",
+   "Pode ser apropriado parar antes, mas o limite é maior [D84].",
+   "Correta: no máximo três por operador, com uma a mais por operador mais experiente; menos podem bastar [D84]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "D84",
+   "D86"
+  ]
+ },
+ {
+  "id": "T4-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 4,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 4, qual a diferença entre via aérea difícil e via aérea falha?",
+  "alternativas": [
+   "Na falha, espera-se o anestesista chegar à sala",
+   "Na difícil, faz-se cricotireoidostomia de saída",
+   "Na difícil, busca-se o tubo; na falha, oxigenar",
+   "Não há diferença: são a mesma situação clínica",
+   "Na falha, insiste-se no tubo até conseguir passá-lo"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Esperar sem oxigenar causa lesão hipóxica [D5].",
+   "A difícil começa pelo tubo bem preparado [D17].",
+   "Correta: na difícil o objetivo é o tubo; na falha, garantir oxigenação por qualquer meio [D17].",
+   "São situações diferentes [D17]. Na difícil o objetivo é o tubo; na falha, garantir oxigenação por qualquer meio [D17].",
+   "Insistir causa lesão hipóxica [D5]. Na difícil o objetivo é o tubo; na falha, garantir oxigenação por qualquer meio [D17]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D17",
+   "D5"
+  ]
+ },
+ {
+  "id": "T4-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, por que é mais difícil palpar a membrana cricotireóidea?",
+  "alternativas": [
+   "Porque o colar cervical a esconde da palpação",
+   "Porque a fratura de mandíbula a desloca para baixo",
+   "Porque a membrana não existe no paciente obeso",
+   "Porque o sangue no pescoço a dissolve e apaga",
+   "Porque a palpação é pior em obesos e mulheres"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A frente do colar é removida no procedimento [D87].",
+   "A mandíbula não desloca a membrana [D41].",
+   "A membrana existe; o tecido a esconde [D93].",
+   "Não é o motivo [D41]. A palpação pode ser mais difícil do que se supunha, sobretudo em mulheres e obesos [D41].",
+   "Correta: a palpação pode ser mais difícil do que se supunha, sobretudo em mulheres e obesos [D41]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "D41",
+   "D93",
+   "D87"
+  ]
+ },
+ {
+  "id": "T4-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 4,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 4, como fazer da primeira tentativa a melhor?",
+  "alternativas": [
+   "Operador disponível, sem preparação",
+   "Intubação nasal às cegas, sem bloqueio",
+   "Residente novo, com laringoscópio direto",
+   "Mais experiente, vídeo, bougie e posição",
+   "Sem pré-oxigenação, para ganhar tempo"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "A preparação é o que reduz falha [G22].",
+   "Não é a técnica do caso [D81]. Operador mais experiente, videolaringoscopia com tela visível, estilete ou bougie e melhor posicionamento [D81].",
+   "O ganho vem do operador experiente e do dispositivo [D81].",
+   "Correta: operador mais experiente, videolaringoscopia com tela visível, estilete ou bougie e melhor posicionamento [D81].",
+   "A pré-oxigenação dá a reserva de apneia [D22]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D81",
+   "G22",
+   "D22"
+  ]
+ },
+ {
+  "id": "T4-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, a saturação é 89% com máscara. Qual a meta antes de tentar?",
+  "alternativas": [
+   "Valor estável, seja qual for",
+   "Acima de 94% por 3 minutos",
+   "90% por 1 minuto basta",
+   "85% por 3 minutos",
+   "100% antes da indução, em cada caso"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Há meta definida [D67]. Acima de 94% por 3 minutos antes da tentativa [D67].",
+   "Correta: acima de 94% por 3 minutos antes da tentativa [D67].",
+   "Abaixo da meta [D67]. Acima de 94% por 3 minutos antes da tentativa [D67].",
+   "Abaixo da meta [D67]. Acima de 94% por 3 minutos antes da tentativa [D67].",
+   "Quanto mais perto de 100%, melhor, mas a meta é acima de 94% [G21]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D67",
+   "G21"
+  ]
+ },
+ {
+  "id": "T4-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, a saturação não passa de 93% com máscara em alto fluxo. O que fazer?",
+  "alternativas": [
+   "Retirar o oxigênio e reavaliar",
+   "Esperar mais 10 minutos com máscara",
+   "Intubar assim mesmo, sem demora",
+   "Dar bicarbonato antes da indução",
+   "Pré-oxigenar com pressão positiva"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Piora a hipóxia [D23]. Quem não passa de 93% com alto fluxo recebe pré-oxigenação com pressão positiva [D23].",
+   "Esperar não muda a reserva [D23]. Quem não passa de 93% com alto fluxo recebe pré-oxigenação com pressão positiva [D23].",
+   "Intubar sem reserva aumenta a hipóxia [D22].",
+   "Não trata a hipóxia [D23]. Quem não passa de 93% com alto fluxo recebe pré-oxigenação com pressão positiva [D23].",
+   "Correta: quem não passa de 93% com alto fluxo recebe pré-oxigenação com pressão positiva [D23]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D23",
+   "D22"
+  ]
+ },
+ {
+  "id": "T4-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, a primeira tentativa falhou e a saturação caiu a 88%, mas a ventilação com máscara a duas mãos ainda funciona. O que fazer?",
+  "alternativas": [
+   "Cricotireoidostomia de imediato, com bisturi",
+   "Interromper, voltar às manobras e ventilar",
+   "Segunda tentativa imediata, mesmo operador",
+   "Trocar o tubo por um menor sem ventilar",
+   "Pedir tomografia antes de nova tentativa"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Com a máscara ventilando, ainda não é o não intubo, não oxigeno; a via cirúrgica após a primeira falha fica para quando a oxigenação não se mantém [D85, G7].",
+   "Correta: abaixo de 90%, interrompe-se e ventila-se; o primeiro passo após a falha é voltar às manobras básicas [D64, G23].",
+   "Sem ventilar, a nova tentativa aprofunda a hipóxia [D64].",
+   "Não trata a hipóxia [D64]. Abaixo de 90%, interrompe-se e ventila-se; o primeiro passo após a falha é voltar às manobras básicas [D64, G23].",
+   "Não trata a hipóxia [D64]. Abaixo de 90%, interrompe-se e ventila-se; o primeiro passo após a falha é voltar às manobras básicas [D64, G23]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D64",
+   "G23",
+   "D85",
+   "G7"
+  ]
+ },
+ {
+  "id": "T4-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 4,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 4, qual o papel do dispositivo extraglótico depois da falha?",
+  "alternativas": [
+   "Resgate temporário, sem proteção confiável",
+   "Serve para resgate em criança, não adulto",
+   "Substitui a cricotireoidostomia no trauma",
+   "É contraindicado no trauma fechado",
+   "É via aérea definitiva, como o tubo"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: é medida temporária, sem proteção confiável contra aspiração [D57, G11].",
+   "Não é restrito à criança [D86]. É medida temporária, sem proteção confiável contra aspiração [D57, G11].",
+   "No não intubo, não oxigeno, faz-se uma tentativa em paralelo ao preparo da cricotireoidostomia [D19].",
+   "É parte do resgate [D86]. É medida temporária, sem proteção confiável contra aspiração [D57, G11].",
+   "Não é via aérea definitiva [G11]. É medida temporária, sem proteção confiável contra aspiração [D57, G11]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D57",
+   "G11",
+   "D19",
+   "D86"
+  ]
+ },
+ {
+  "id": "T4-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, depois de 3 tentativas sem tubo, a máscara laríngea não ventila e a saturação cai. Qual a situação?",
+  "alternativas": [
+   "Hora de mais uma tentativa com outra lâmina",
+   "Via aérea difícil, ainda controlada",
+   "Não intubo, não oxigeno: via cirúrgica",
+   "Pneumotórax hipertensivo bilateral",
+   "Hora de esperar o anestesista chegar"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Cada tentativa aumenta edema e obstrução [D84].",
+   "Já é via aérea falha [D1]. Sem intubar e sem ventilar com o resgate, faz-se a via aérea cirúrgica [D66, D85].",
+   "Correta: sem intubar e sem ventilar com o resgate, faz-se a via aérea cirúrgica [D66, D85].",
+   "O cenário é falha de via aérea [D85]. Sem intubar e sem ventilar com o resgate, faz-se a via aérea cirúrgica [D66, D85].",
+   "Esperar leva à lesão hipóxica [D5]. Sem intubar e sem ventilar com o resgate, faz-se a via aérea cirúrgica [D66, D85]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D66",
+   "D85",
+   "D84",
+   "D5",
+   "D1"
+  ]
+ },
+ {
+  "id": "T4-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, qual o material do acesso frontal?",
+  "alternativas": [
+   "Kit de traqueostomia percutânea",
+   "Tubo 8,5 com balonete, sem bougie",
+   "Pinça hemostática e gancho traqueal",
+   "Bisturi lâmina 10, bougie e tubo 6,0",
+   "Agulha 14 e seringa com soro"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não é o procedimento de emergência [D86].",
+   "Não é o material indicado [G35]. Bisturi lâmina 10, bougie e tubo 6,0 [G35].",
+   "Faltam o bisturi e o tubo [G35]. Bisturi lâmina 10, bougie e tubo 6,0 [G35].",
+   "Correta: bisturi lâmina 10, bougie e tubo 6,0 [G35].",
+   "É o resgate da criança [D62]. Bisturi lâmina 10, bougie e tubo 6,0 [G35]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G35",
+   "D62",
+   "D86"
+  ]
+ },
+ {
+  "id": "T4-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, a membrana não é palpável. Que incisão de pele fazer?",
+  "alternativas": [
+   "Oblíqua lateral, junto ao esternocleidomastóideo",
+   "Sem incisão; punção por agulha calibrosa",
+   "Transversal em punhalada sobre a membrana",
+   "Em colar, como na tireoidectomia eletiva",
+   "Vertical, na linha média, de baixo para cima"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Sai da linha média e aumenta o sangramento [D88].",
+   "A punção é o resgate da criança [D62].",
+   "A punhalada transversa só serve à membrana palpável [G34].",
+   "Não é a técnica de emergência [G36]. Incisão vertical, mediana, de até 8 cm, de baixo para cima [G33, G36].",
+   "Correta: incisão vertical, mediana, de até 8 cm, de baixo para cima [G33, G36]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "G33",
+   "G34",
+   "G36",
+   "D62",
+   "D88"
+  ]
+ },
+ {
+  "id": "T4-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, sem palpar a depressão, onde estimar a membrana?",
+  "alternativas": [
+   "Dois dedos abaixo da cartilagem cricóidea",
+   "Na borda inferior da mandíbula, no centro",
+   "Logo acima da fúrcula esternal, na linha média",
+   "2 a 3 cm abaixo da proeminência laríngea",
+   "No nível do osso hioide, acima da cartilagem"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Abaixo da cricoide é traqueia [D95]. Estima-se 2 a 3 cm abaixo da proeminência laríngea ou quatro dedos acima da fúrcula [D93].",
+   "Alto demais [D93]. Estima-se 2 a 3 cm abaixo da proeminência laríngea ou quatro dedos acima da fúrcula [D93].",
+   "Baixo demais: é traqueia [D93]. Estima-se 2 a 3 cm abaixo da proeminência laríngea ou quatro dedos acima da fúrcula [D93].",
+   "Correta: estima-se 2 a 3 cm abaixo da proeminência laríngea ou quatro dedos acima da fúrcula [D93].",
+   "Alto demais [D93]. Estima-se 2 a 3 cm abaixo da proeminência laríngea ou quatro dedos acima da fúrcula [D93]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D93",
+   "D95"
+  ]
+ },
+ {
+  "id": "T4-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, como incisar a membrana?",
+  "alternativas": [
+   "Transversal, rente à borda superior",
+   "Transversal, na porção inferior",
+   "Em cruz, para abrir mais espaço",
+   "Vertical, de cima a baixo, na membrana",
+   "Com tesoura, depois de pinçar"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Na borda superior corre a artéria cricotireóidea [D94].",
+   "Correta: transversal, sem serrar, na porção inferior, para evitar a artéria cricotireóidea [D89, D96].",
+   "Não é a técnica [D89]. Transversal, sem serrar, na porção inferior, para evitar a artéria cricotireóidea [D89, D96].",
+   "A membrana é aberta transversalmente [D89].",
+   "Não é a técnica [D89]. Transversal, sem serrar, na porção inferior, para evitar a artéria cricotireóidea [D89, D96]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D89",
+   "D96",
+   "D94"
+  ]
+ },
+ {
+  "id": "T4-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, você lidera. Quando declarar a falha?",
+  "alternativas": [
+   "Ao perder a saturação ou esgotar tentativas",
+   "Quando surgir bradicardia no monitor cardíaco",
+   "Depois de 6 tentativas sem sucesso na sala",
+   "Depois da tomografia de pescoço e de face",
+   "Não se declara; insistir até passar o tubo"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: declara-se a falha e progride-se no algoritmo; a complicação mais grave é a decisão tardia [D86, D5, G2].",
+   "Esperar a bradicardia é decidir tarde [D5].",
+   "Acima do limite [D84]. Declara-se a falha e progride-se no algoritmo; a complicação mais grave é a decisão tardia [D86, D5, G2].",
+   "A via aérea não espera a imagem [D52].",
+   "Insistir causa lesão hipóxica [D5]. Declara-se a falha e progride-se no algoritmo; a complicação mais grave é a decisão tardia [D86, D5, G2]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D86",
+   "D5",
+   "G2",
+   "D84"
+  ]
+ },
+ {
+  "id": "T4-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, qual a parte mais difícil da via aérea cirúrgica?",
+  "alternativas": [
+   "Tomar a decisão",
+   "Passar o bougie",
+   "Inflar o balonete",
+   "Fixar o tubo",
+   "A incisão de pele"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: a parte mais difícil é tomar a decisão [D2].",
+   "Não é o passo mais difícil [D2]. A parte mais difícil é tomar a decisão [D2].",
+   "Não é o passo mais difícil [D2]. A parte mais difícil é tomar a decisão [D2].",
+   "Não é o passo mais difícil [D2]. A parte mais difícil é tomar a decisão [D2].",
+   "Não é o passo mais difícil [D2]. A parte mais difícil é tomar a decisão [D2]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D2",
+   "D5"
+  ]
+ },
+ {
+  "id": "T4-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, depois da incisão de pele, o campo enche de sangue. Como seguir?",
+  "alternativas": [
+   "Ventilar com máscara por 5 minutos",
+   "Seguir pela palpação e concluir",
+   "Parar e fazer hemostasia antes de seguir",
+   "Chamar outro cirurgião e esperar",
+   "Trocar por punção com agulha 14"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "A máscara já falhou [D85]. Depois da incisão de pele, segue-se pela palpação; iniciado, o procedimento é concluído apesar do sangue [D98, D101].",
+   "Correta: depois da incisão de pele, segue-se pela palpação; iniciado, o procedimento é concluído apesar do sangue [D98, D101].",
+   "Não há tempo para hemostasia [D98]. Depois da incisão de pele, segue-se pela palpação; iniciado, o procedimento é concluído apesar do sangue [D98, D101].",
+   "Esperar é decidir tarde [D5]. Depois da incisão de pele, segue-se pela palpação; iniciado, o procedimento é concluído apesar do sangue [D98, D101].",
+   "A punção é o resgate da criança [D62]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D98",
+   "D101",
+   "D62",
+   "D5"
+  ]
+ },
+ {
+  "id": "T4-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 4, ventilou pelo tubo cirúrgico, o pescoço inchou e não há CO2. O que é e o que fazer?",
+  "alternativas": [
+   "Broncoespasmo; dar broncodilatador inalado",
+   "Seletiva; recuar o tubo 2 cm e reavaliar",
+   "Tubo no subcutâneo; retirar e reavaliar",
+   "Pneumotórax; drenar o tórax à direita",
+   "Normal; manter e fixar o tubo com sutura"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Sem CO2, o tubo não está na via aérea [D97].",
+   "Na seletiva há CO2 [D97]. Enfisema ao ventilar e ausência de CO2 revelam o tubo no subcutâneo; retira-se e reavalia-se [D97].",
+   "Correta: enfisema ao ventilar e ausência de CO2 revelam o tubo no subcutâneo; retira-se e reavalia-se [D97].",
+   "O quadro é do tubo fora da traqueia [D97].",
+   "Sem CO2 o tubo está fora da traqueia [D29]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D97",
+   "D29"
+  ]
+ },
+ {
+  "id": "T4-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 4, como confirmar e fixar o tubo cirúrgico?",
+  "alternativas": [
+   "Pela saturação, sem necessidade de fixar",
+   "Pela radiografia, com fixação por fita",
+   "Pela palpação do balonete no pescoço",
+   "Pelo embaçamento, com esparadrapo",
+   "Por CO2 sustentado e ausculta; sutura"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A saturação demora e engana [D29]. Confirma-se por CO2 sustentado e ausculta, e fixa-se com sutura [D91].",
+   "A radiografia não é a confirmação imediata [D91].",
+   "Não confirma a posição [D91]. Confirma-se por CO2 sustentado e ausculta, e fixa-se com sutura [D91].",
+   "O embaçamento ocorre fora da traqueia [D29].",
+   "Correta: confirma-se por CO2 sustentado e ausculta, e fixa-se com sutura [D91]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D91",
+   "D29"
+  ]
+ },
+ {
+  "id": "T4-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 4: na análise de Walls com dados do NEAR, quantos traumatizados precisaram de via aérea cirúrgica?",
+  "alternativas": [
+   "Cerca de metade",
+   "1 em cada 10.000",
+   "31 de 4.499 (0,7%)",
+   "Menos de 1 em 4.499",
+   "310 de 4.499 (7%)"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Muito acima [D50]. 31 de 4.499 traumatizados (0,7%) [D50].",
+   "Abaixo do relatado [D50]. 31 de 4.499 traumatizados (0,7%) [D50].",
+   "Correta: 31 de 4.499 traumatizados (0,7%) [D50].",
+   "Houve casos [D50]. 31 de 4.499 traumatizados (0,7%) [D50].",
+   "Dez vezes acima [D50]. 31 de 4.499 traumatizados (0,7%) [D50]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D50",
+   "D49"
+  ]
+ },
+ {
+  "id": "T4-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 4: na metanálise de bisturi contra punção, qual o achado?",
+  "alternativas": [
+   "Sem diferença no tempo entre as técnicas",
+   "Punção mais rápida que o bisturi",
+   "Bisturi mais rápido, sucesso igual",
+   "Punção mais segura, com alta certeza",
+   "Bisturi com mais sucesso, alta certeza"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Houve diferença no tempo [A23]. Bisturi mais rápido, sem diferença no sucesso global, evidência de baixa certeza [A23].",
+   "O achado foi o contrário [A23]. Bisturi mais rápido, sem diferença no sucesso global, evidência de baixa certeza [A23].",
+   "Correta: bisturi mais rápido, sem diferença no sucesso global, evidência de baixa certeza [A23].",
+   "Não corresponde à fonte [A23]. Bisturi mais rápido, sem diferença no sucesso global, evidência de baixa certeza [A23].",
+   "A certeza foi baixa e o sucesso não diferiu [A23]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A23"
+  ]
+ },
+ {
+  "id": "T4-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 4: qual a faixa de complicações agudas da cricotireoidostomia cirúrgica?",
+  "alternativas": [
+   "8,7% a 40%",
+   "50% a 70%",
+   "Menos de 1%",
+   "Não há dados",
+   "Acima de 60%"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: de 8,7% a 40%, sobretudo sangramento e mau posicionamento [D96].",
+   "Acima do relatado [D96]. De 8,7% a 40%, sobretudo sangramento e mau posicionamento [D96].",
+   "Abaixo do relatado [D96]. De 8,7% a 40%, sobretudo sangramento e mau posicionamento [D96].",
+   "Há dados [D96, H1]. De 8,7% a 40%, sobretudo sangramento e mau posicionamento [D96].",
+   "Acima do relatado [D96]. De 8,7% a 40%, sobretudo sangramento e mau posicionamento [D96]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D96",
+   "H1"
+  ]
+ },
+ {
+  "id": "T4-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 4,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 4: o que o ultrassom acrescenta à localização da membrana?",
+  "alternativas": [
+   "Nada de útil na localização",
+   "Mais acerto, mas alonga o procedimento",
+   "Aumenta o sucesso global em cada caso",
+   "Substitui a palpação no não intubo, não oxigeno",
+   "É contraindicado no trauma cervical"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Aumenta o acerto [D100]. Aumenta muito o acerto, sobretudo na anatomia difícil, mas alonga e pode não aumentar o sucesso global [D100, A37].",
+   "Correta: aumenta muito o acerto, sobretudo na anatomia difícil, mas alonga e pode não aumentar o sucesso global [D100, A37].",
+   "Não se mostrou [D100]. Aumenta muito o acerto, sobretudo na anatomia difícil, mas alonga e pode não aumentar o sucesso global [D100, A37].",
+   "Alonga o procedimento quando não há tempo [D100].",
+   "Não é contraindicado [A37]. Aumenta muito o acerto, sobretudo na anatomia difícil, mas alonga e pode não aumentar o sucesso global [D100, A37]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D100",
+   "A37"
+  ]
+ },
+ {
+  "id": "T4-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 4,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 4: o que a DAS 2025 reconhece sobre a evidência dos passos do acesso frontal?",
+  "alternativas": [
+   "Vem de ensaios randomizados no trauma",
+   "É forte para os passos principais da técnica",
+   "É específica para o paciente traumatizado",
+   "Há pouca evidência para muitos passos",
+   "Não foi avaliada pela diretriz de 2025"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não há ensaios para a maioria dos passos [G39].",
+   "Não é o que a diretriz diz [G39]. A própria diretriz reconhece pouca evidência para muitos passos [G39].",
+   "A diretriz não é específica para o trauma [G38].",
+   "Correta: a própria diretriz reconhece pouca evidência para muitos passos [G39].",
+   "Foi avaliada e declarada fraca [G39]. A própria diretriz reconhece pouca evidência para muitos passos [G39]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "G39",
+   "G38"
+  ]
+ },
+ {
+  "id": "T5-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 5,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 5, qual a primeira coisa a conferir depois do tubo?",
+  "alternativas": [
+   "O hemograma de controle da chegada",
+   "A reação das pupilas à luz",
+   "A glicemia capilar logo após o tubo",
+   "A capnografia e o ventilador",
+   "A tomografia de tórax do paciente"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não é a prioridade [G20]. Conferir o ventilador e a posição do tubo; CO2 em forma de onda confirma o tubo [G20, D29].",
+   "Não é a prioridade [G20]. Conferir o ventilador e a posição do tubo; CO2 em forma de onda confirma o tubo [G20, D29].",
+   "Não é a prioridade [G20]. Conferir o ventilador e a posição do tubo; CO2 em forma de onda confirma o tubo [G20, D29].",
+   "Correta: conferir o ventilador e a posição do tubo; CO2 em forma de onda confirma o tubo [G20, D29].",
+   "Não resolve o problema imediato [G20]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G20",
+   "D29"
+  ]
+ },
+ {
+  "id": "T5-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 5,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 5, por que a ventilação com pressão positiva pode piorar um pneumotórax?",
+  "alternativas": [
+   "Porque baixa demais o CO2 do sangue arterial",
+   "Porque não piora; a pressão positiva protege",
+   "Porque o tubo perfura o pulmão na passagem",
+   "Porque reduz o volume do pulmão ventilado",
+   "Porque pode tornar hipertensivo o pneumotórax"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não é o mecanismo [D32]. A pressão positiva pode tornar hipertensivo um pneumotórax simples [D32].",
+   "Pode piorar [D32]. A pressão positiva pode tornar hipertensivo um pneumotórax simples [D32].",
+   "Não é o mecanismo [D32]. A pressão positiva pode tornar hipertensivo um pneumotórax simples [D32].",
+   "Não é o mecanismo [D32]. A pressão positiva pode tornar hipertensivo um pneumotórax simples [D32].",
+   "Correta: a pressão positiva pode tornar hipertensivo um pneumotórax simples [D32]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "D32"
+  ]
+ },
+ {
+  "id": "T5-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 5,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 5, o que a escoriação no hemitórax direito sugere?",
+  "alternativas": [
+   "Possível pneumotórax, agravado pelo tubo",
+   "Tamponamento cardíaco obrigatório pela lesão",
+   "Nada; escoriação não muda a conduta na sala",
+   "Fratura de clavícula, sem outra lesão associada",
+   "Lesão de baço pelo mesmo impacto lateral"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: com hipotensão e queda da saturação logo após o tubo, avalia-se pneumotórax hipertensivo [G20, D53].",
+   "O tamponamento é outra causa possível, não obrigatória [D33].",
+   "É pista do mecanismo [G20]. Com hipotensão e queda da saturação logo após o tubo, avalia-se pneumotórax hipertensivo [G20, D53].",
+   "Não explica o quadro [D53]. Com hipotensão e queda da saturação logo após o tubo, avalia-se pneumotórax hipertensivo [G20, D53].",
+   "Não explica a queda da saturação [G20]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G20",
+   "D53",
+   "D33"
+  ]
+ },
+ {
+  "id": "T5-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 5,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 5, que três causas procurar na hipotensão pós-intubação?",
+  "alternativas": [
+   "Ventilador, pneumotórax, sangramento",
+   "Arritmia, alergia ao fármaco e sepse",
+   "Causa alguma; é efeito do fármaco",
+   "Febre, dor e ansiedade da paciente",
+   "Glicemia, sódio e potássio séricos"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: conferir o ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20].",
+   "Não são as causas a buscar [G20]. Conferir o ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20].",
+   "Persistente ou profunda, pode indicar causa grave [D53].",
+   "Não são as causas a buscar [G20]. Conferir o ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20].",
+   "Não são as causas a buscar [G20]. Conferir o ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "G20",
+   "D53"
+  ]
+ },
+ {
+  "id": "T5-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, a hipotensão persistente pós-tubo deve ser vista como efeito do indutor?",
+  "alternativas": [
+   "Sim, se o indutor foi o etomidato",
+   "Sim, se a PA de chegada era normal",
+   "Não: pode indicar causa grave",
+   "Sim, é efeito do indutor",
+   "Não, a causa é sangramento, em geral"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "O fármaco não exclui outra causa [D53].",
+   "Não exclui outra causa [D53]. Hipotensão persistente ou profunda pode indicar causa grave, como pneumotórax hipertensivo [D53].",
+   "Correta: hipotensão persistente ou profunda pode indicar causa grave, como pneumotórax hipertensivo [D53].",
+   "Pode haver causa grave [D53]. Hipotensão persistente ou profunda pode indicar causa grave, como pneumotórax hipertensivo [D53].",
+   "Há outras causas possíveis além do sangramento; a conduta é procurá-las [G20]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D53",
+   "G20"
+  ]
+ },
+ {
+  "id": "T5-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 5,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 5, como o ultrassom ajuda a confirmar a ventilação?",
+  "alternativas": [
+   "Mostra o balonete do tubo apoiado na carina",
+   "Mede o CO2 expirado a cada ventilação",
+   "Mede a pressão intracraniana pelo nervo óptico",
+   "Deslizamento pleural, pulso pulmonar",
+   "Não ajuda a confirmar a ventilação"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não é o uso descrito [A36]. Deslizamento pleural, pulso pulmonar e movimento diafragmático ajudam a confirmar a ventilação [A36].",
+   "Não mede CO2 [A36]. Deslizamento pleural, pulso pulmonar e movimento diafragmático ajudam a confirmar a ventilação [A36].",
+   "Não é o uso [A36]. Deslizamento pleural, pulso pulmonar e movimento diafragmático ajudam a confirmar a ventilação [A36].",
+   "Correta: deslizamento pleural, pulso pulmonar e movimento diafragmático ajudam a confirmar a ventilação [A36].",
+   "Ajuda [A36]. Deslizamento pleural, pulso pulmonar e movimento diafragmático ajudam a confirmar a ventilação [A36]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A36"
+  ]
+ },
+ {
+  "id": "T5-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, o tubo está a 27 cm na comissura de uma mulher. O que pensar?",
+  "alternativas": [
+   "Tubo certamente no esôfago",
+   "Tubo curto demais, com risco de sair",
+   "Possível seletiva; esperado é 21 cm",
+   "A profundidade não importa aqui",
+   "Posição ideal para a mulher adulta"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Com CO2 presente, não está no esôfago [D29].",
+   "Está profundo, não curto [G18]. Cerca de 21 cm nas mulheres; 27 cm sugere seletiva [G18].",
+   "Correta: cerca de 21 cm nas mulheres; 27 cm sugere seletiva [G18].",
+   "A profundidade importa [G18]. Cerca de 21 cm nas mulheres; 27 cm sugere seletiva [G18].",
+   "Profundo demais [G18]. Cerca de 21 cm nas mulheres; 27 cm sugere seletiva [G18]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G18",
+   "D29"
+  ]
+ },
+ {
+  "id": "T5-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, a capnografia mostra curva normal e a PA segue caindo. O que fazer a seguir?",
+  "alternativas": [
+   "Hiperventilar para subir a pressão arterial",
+   "Trocar o tubo por outro de calibre maior",
+   "Extubar e reavaliar a via aérea da paciente",
+   "Nada; o tubo está certo e basta esperar",
+   "Avaliar pneumotórax e sangramento"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "A hiperventilação aumenta a pressão intratorácica [D35].",
+   "O tubo está na traqueia [D29]. Com tubo confirmado, avalia-se pneumotórax hipertensivo e sangramento [G20].",
+   "Não há indicação [G20]. Com tubo confirmado, avalia-se pneumotórax hipertensivo e sangramento [G20].",
+   "O tubo certo não explica a hipotensão [G20].",
+   "Correta: com tubo confirmado, avalia-se pneumotórax hipertensivo e sangramento [G20]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "G20",
+   "D29"
+  ]
+ },
+ {
+  "id": "T5-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, se o pneumotórax for identificado antes de intubar, qual a recomendação?",
+  "alternativas": [
+   "Não intubar enquanto houver pneumotórax",
+   "Fazer cricotireoidostomia antes de drenar",
+   "Considerar drenar junto com a intubação",
+   "Drenar se a saturação cair abaixo de 70%",
+   "Intubar e drenar no dia seguinte"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não é contraindicação [G19]. Com pneumotórax identificado, considera-se a drenagem simultânea à intubação [G19].",
+   "Não há indicação [G19]. Com pneumotórax identificado, considera-se a drenagem simultânea à intubação [G19].",
+   "Correta: com pneumotórax identificado, considera-se a drenagem simultânea à intubação [G19].",
+   "Não é critério [G19]. Com pneumotórax identificado, considera-se a drenagem simultânea à intubação [G19].",
+   "A pressão positiva pode torná-lo hipertensivo [D32]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G19",
+   "D32"
+  ]
+ },
+ {
+  "id": "T5-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 5,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 5, o detector colorimétrico não mudou de cor. Isso prova tubo no esôfago?",
+  "alternativas": [
+   "Não: pode falhar na parada prolongada",
+   "Sim, prova o esôfago em todo paciente",
+   "Sim, se a paciente é mulher e jovem",
+   "Sim, se a pressão arterial caiu depois",
+   "Não; o detector não tem utilidade clínica"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: pode não mudar de cor com tubo correto na parada prolongada; a capnografia em forma de onda é preferida [D61, G2].",
+   "Há exceção [D61]. Pode não mudar de cor com tubo correto na parada prolongada; a capnografia em forma de onda é preferida [D61, G2].",
+   "O sexo não define [D61]. Pode não mudar de cor com tubo correto na parada prolongada; a capnografia em forma de onda é preferida [D61, G2].",
+   "A pressão não define [D61]. Pode não mudar de cor com tubo correto na parada prolongada; a capnografia em forma de onda é preferida [D61, G2].",
+   "Serve, com limites [D61]. Pode não mudar de cor com tubo correto na parada prolongada; a capnografia em forma de onda é preferida [D61, G2]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D61",
+   "G2"
+  ]
+ },
+ {
+  "id": "T5-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, o etomidato foi usado. Qual a dose no comprometimento hemodinâmico?",
+  "alternativas": [
+   "0,6 mg/kg em bolus",
+   "A mesma de 0,3 mg/kg do estável",
+   "Não se usa etomidato no choque",
+   "Redução até 0,15 mg/kg",
+   "1,5 mg/kg em bolus lento"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Acima da dose [D26]. 0,3 mg/kg no estável, com redução até 0,15 mg/kg no comprometimento hemodinâmico [D26].",
+   "Há redução prevista [D26]. 0,3 mg/kg no estável, com redução até 0,15 mg/kg no comprometimento hemodinâmico [D26].",
+   "Pode ser usado [D26]. 0,3 mg/kg no estável, com redução até 0,15 mg/kg no comprometimento hemodinâmico [D26].",
+   "Correta: 0,3 mg/kg no estável, com redução até 0,15 mg/kg no comprometimento hemodinâmico [D26].",
+   "É a dose da cetamina [D27]. 0,3 mg/kg no estável, com redução até 0,15 mg/kg no comprometimento hemodinâmico [D26]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D26",
+   "D27"
+  ]
+ },
+ {
+  "id": "T5-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, a pré-oxigenação com pressão positiva reduziu a hipoxemia em críticos? Qual ensaio?",
+  "alternativas": [
+   "Não; mostrou o ensaio RSI",
+   "Sim; mostrou o ensaio BEST",
+   "Não; mostrou o ensaio DEVICE",
+   "Sim; ensaio PREOXI",
+   "Sim; mostrou o ensaio BOUGIE"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "O RSI comparou indutores [A16]. No PREOXI, hipoxemia de 9,1% com ventilação não invasiva e 18,5% com máscara [A14].",
+   "O BEST comparou bougie e fio-guia [A19].",
+   "O DEVICE comparou laringoscópios [A13].",
+   "Correta: no PREOXI, hipoxemia de 9,1% com ventilação não invasiva e 18,5% com máscara [A14].",
+   "O BOUGIE comparou introdutores [A18]. No PREOXI, hipoxemia de 9,1% com ventilação não invasiva e 18,5% com máscara [A14]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A14",
+   "A16",
+   "A19",
+   "A13",
+   "A18"
+  ]
+ },
+ {
+  "id": "T5-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, a ventilação com bolsa-máscara entre a indução e a laringoscopia aumenta aspiração?",
+  "alternativas": [
+   "Sim, aumentou a aspiração pulmonar",
+   "Não aumentou e reduziu a hipoxemia",
+   "Aumentou a aspiração em pacientes obesos",
+   "Não foi estudada em ensaio randomizado",
+   "Sim, no ensaio feito em traumatizados"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "O ensaio não mostrou aumento [A15]. No PreVent, reduziu a hipoxemia grave (10,9% contra 22,8%) sem aumentar a aspiração [A15].",
+   "Correta: no PreVent, reduziu a hipoxemia grave (10,9% contra 22,8%) sem aumentar a aspiração [A15].",
+   "Não corresponde à fonte [A15]. No PreVent, reduziu a hipoxemia grave (10,9% contra 22,8%) sem aumentar a aspiração [A15].",
+   "Foi estudado [A15]. No PreVent, reduziu a hipoxemia grave (10,9% contra 22,8%) sem aumentar a aspiração [A15].",
+   "O ensaio não foi de trauma; evidência indireta [A15]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A15"
+  ]
+ },
+ {
+  "id": "T5-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, qual a frequência de eventos adversos peri-intubação no trauma na coorte canadense?",
+  "alternativas": [
+   "60%",
+   "22%",
+   "Zero",
+   "85%",
+   "2%"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Acima do relatado [A22]. 22% tiveram eventos adversos; 85% tiveram sucesso na primeira tentativa [A22].",
+   "Correta: 22% tiveram eventos adversos; 85% tiveram sucesso na primeira tentativa [A22].",
+   "Houve eventos [A22]. 22% tiveram eventos adversos; 85% tiveram sucesso na primeira tentativa [A22].",
+   "É o sucesso na primeira tentativa, não os eventos [A22].",
+   "Abaixo do relatado [A22]. 22% tiveram eventos adversos; 85% tiveram sucesso na primeira tentativa [A22]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A22"
+  ]
+ },
+ {
+  "id": "T5-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, o tubo foi trocado por suspeita de mau posicionamento. Como encarar essa troca?",
+  "alternativas": [
+   "Como procedimento simples e rápido",
+   "Sem capnografia, pela pressa",
+   "Como via aérea difícil, com plano",
+   "Pelo menos experiente, para treinar",
+   "Sem pré-oxigenar, para ganhar tempo"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Toda intubação no trauma é potencialmente difícil [D9].",
+   "A confirmação por CO2 é obrigatória [D29].",
+   "Correta: a troca de via aérea deve ser encarada como via aérea difícil [G16, D18].",
+   "O mais experiente faz a melhor tentativa [D81].",
+   "A pré-oxigenação dá a reserva [D22]. A troca de via aérea deve ser encarada como via aérea difícil [G16, D18]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "G16",
+   "D18",
+   "D9",
+   "D29",
+   "D81"
+  ]
+ },
+ {
+  "id": "T5-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, você lidera. Qual a sequência diante da queda de PA e de saturação?",
+  "alternativas": [
+   "Mais sedação e esperar a PA subir",
+   "Aumentar o volume corrente agora",
+   "Tomografia de tórax antes de tudo",
+   "Extubar e reintubar logo em seguida",
+   "Tubo, ventilador, pneumotórax, sangue"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Sedação piora a hipotensão [A3]. Conferir tubo e ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20, D53].",
+   "Aumenta a pressão intratorácica [D32].",
+   "O instável não vai à tomografia [D52].",
+   "Reintubar sem motivo expõe a nova falha [D84].",
+   "Correta: conferir tubo e ventilador, avaliar pneumotórax hipertensivo e procurar sangramento [G20, D53]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "G20",
+   "D53",
+   "D84",
+   "D32"
+  ]
+ },
+ {
+  "id": "T5-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, que indicador do serviço esta intubação alimenta?",
+  "alternativas": [
+   "O tempo de internação na UTI",
+   "Sucesso na 1ª tentativa e eventos",
+   "O custo dos fármacos da indução",
+   "O número de radiografias de tórax",
+   "Indicador algum; é caso isolado"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não mede a intubação [A22]. Sucesso na primeira tentativa e eventos adversos são indicadores da intubação [A22, G2].",
+   "Correta: sucesso na primeira tentativa e eventos adversos são indicadores da intubação [A22, G2].",
+   "Não mede a qualidade [A22]. Sucesso na primeira tentativa e eventos adversos são indicadores da intubação [A22, G2].",
+   "Não mede a qualidade [A22]. Sucesso na primeira tentativa e eventos adversos são indicadores da intubação [A22, G2].",
+   "Alimenta os indicadores [A22]. Sucesso na primeira tentativa e eventos adversos são indicadores da intubação [A22, G2]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A22",
+   "G2"
+  ]
+ },
+ {
+  "id": "T5-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, o que o sucesso na intubação depende mais, segundo Walls?",
+  "alternativas": [
+   "De sistemas que apoiam o profissional",
+   "Da sorte de cada tentativa na sala",
+   "Da hora do dia e do cansaço da equipe",
+   "Do fármaco usado na indução da sequência",
+   "Da habilidade individual de quem intuba"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: depende muito de sistemas que apoiam o profissional, mais que da habilidade individual [D60].",
+   "Não corresponde à fonte [D60]. Depende muito de sistemas que apoiam o profissional, mais que da habilidade individual [D60].",
+   "Não é o fator descrito [D60]. Depende muito de sistemas que apoiam o profissional, mais que da habilidade individual [D60].",
+   "Não é o fator principal [D60]. Depende muito de sistemas que apoiam o profissional, mais que da habilidade individual [D60].",
+   "O livro enfatiza o sistema [D60]. Depende muito de sistemas que apoiam o profissional, mais que da habilidade individual [D60]."
+  ],
+  "categorias": [
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D60"
+  ]
+ },
+ {
+  "id": "T5-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 5, na passagem para a UTI, o que garantir?",
+  "alternativas": [
+   "Suspender o oxigênio logo para evitar hiperóxia",
+   "Extubação precoce na UTI, nas primeiras horas",
+   "Sedação, eucapnia, normoxia e causa tratada",
+   "Nada a mais do que já está no prontuário",
+   "Hiperventilação de rotina para proteger o cérebro"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Piora a hipóxia [A34]. Metas pós-intubação de eucapnia, normoxia e sedação, com a causa da hipotensão tratada [A34, G20].",
+   "Não há indicação [A34]. Metas pós-intubação de eucapnia, normoxia e sedação, com a causa da hipotensão tratada [A34, G20].",
+   "Correta: metas pós-intubação de eucapnia, normoxia e sedação, com a causa da hipotensão tratada [A34, G20].",
+   "A passagem tem metas [A34]. Metas pós-intubação de eucapnia, normoxia e sedação, com a causa da hipotensão tratada [A34, G20].",
+   "Piora os desfechos [D35]. Metas pós-intubação de eucapnia, normoxia e sedação, com a causa da hipotensão tratada [A34, G20]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A34",
+   "G20",
+   "D35"
+  ]
+ },
+ {
+  "id": "T5-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 5,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 5, como a comunicação em alça fechada ajuda nesta crise?",
+  "alternativas": [
+   "Atrasa a conduta da equipe",
+   "Substitui o checklist pré-intubação",
+   "Serve no centro cirúrgico, não na sala",
+   "Não ajuda na crise",
+   "Confirma o pedido e o cumprimento"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não é o efeito descrito [D58]. Confirma que o pedido foi ouvido e reconfirma quando foi cumprido [D58].",
+   "Complementa o checklist [G22]. Confirma que o pedido foi ouvido e reconfirma quando foi cumprido [D58].",
+   "Serve em qualquer equipe [D58]. Confirma que o pedido foi ouvido e reconfirma quando foi cumprido [D58].",
+   "Ajuda [D58]. Confirma que o pedido foi ouvido e reconfirma quando foi cumprido [D58].",
+   "Correta: confirma que o pedido foi ouvido e reconfirma quando foi cumprido [D58]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta"
+  ],
+  "ancoras": [
+   "D58",
+   "G22"
+  ]
+ },
+ {
+  "id": "T5-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 5: no ensaio DEVICE, qual o sucesso na primeira tentativa com cada laringoscópio?",
+  "alternativas": [
+   "Cerca de 95% com cada laringoscópio",
+   "Cerca de 50% com cada laringoscópio",
+   "70,8% com vídeo e 85,1% com direto",
+   "85,1% com vídeo e 70,8% com direto",
+   "Iguais, cerca de 78% com cada um"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não corresponde à fonte [A13]. 85,1% com videolaringoscópio e 70,8% com laringoscópio direto, em adultos críticos [A13].",
+   "Não corresponde à fonte [A13]. 85,1% com videolaringoscópio e 70,8% com laringoscópio direto, em adultos críticos [A13].",
+   "Invertido [A13]. 85,1% com videolaringoscópio e 70,8% com laringoscópio direto, em adultos críticos [A13].",
+   "Correta: 85,1% com videolaringoscópio e 70,8% com laringoscópio direto, em adultos críticos [A13].",
+   "Houve diferença [A13]. 85,1% com videolaringoscópio e 70,8% com laringoscópio direto, em adultos críticos [A13]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A13",
+   "A5"
+  ]
+ },
+ {
+  "id": "T5-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 5,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 5: qual a limitação do DEVICE para o trauma?",
+  "alternativas": [
+   "Feito em crianças, não em adultos críticos",
+   "Feito em críticos: evidência indireta",
+   "Não tem limitação para o trauma",
+   "Não mediu o sucesso na primeira tentativa",
+   "Amostra de 10 pacientes por grupo"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Foi em adultos [A13]. Em adultos críticos; no trauma, evidência indireta, com dados heterogêneos na revisão do trauma [A13, A5].",
+   "Correta: em adultos críticos; no trauma, evidência indireta, com dados heterogêneos na revisão do trauma [A13, A5].",
+   "Tem limitação para o trauma [A13]. Em adultos críticos; no trauma, evidência indireta, com dados heterogêneos na revisão do trauma [A13, A5].",
+   "Mediu sucesso na primeira tentativa [A13].",
+   "Não foi o tamanho [A13]. Em adultos críticos; no trauma, evidência indireta, com dados heterogêneos na revisão do trauma [A13, A5]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A13",
+   "A5"
+  ]
+ },
+ {
+  "id": "T5-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 5: o que a revisão Cochrane diz da oxigenação na apneia?",
+  "alternativas": [
+   "Eleva pouco a menor saturação",
+   "Grande benefício clínico comprovado",
+   "Funciona em crianças pequenas, não adultos",
+   "Não tem efeito na saturação",
+   "Aumenta a mortalidade hospitalar"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: pode elevar a menor saturação, mas com diferença pouco relevante clinicamente [A21].",
+   "Não corresponde à fonte [A21]. Pode elevar a menor saturação, mas com diferença pouco relevante clinicamente [A21].",
+   "Não corresponde à fonte [A21]. Pode elevar a menor saturação, mas com diferença pouco relevante clinicamente [A21].",
+   "Houve efeito na saturação [A21]. Pode elevar a menor saturação, mas com diferença pouco relevante clinicamente [A21].",
+   "Não corresponde à fonte [A21]. Pode elevar a menor saturação, mas com diferença pouco relevante clinicamente [A21]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A21"
+  ]
+ },
+ {
+  "id": "T5-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 5,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 5: o que se sabe da hiperóxia grave logo após a intubação?",
+  "alternativas": [
+   "É recomendada após a intubação",
+   "Faltam dados sobre seu efeito",
+   "É benéfica após o tubo",
+   "É inofensiva em pacientes críticos",
+   "Aumenta a sobrevida no trauma"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não há tal recomendação [A33]. Faltam dados sobre o efeito da hiperóxia grave logo após a intubação [A33].",
+   "Correta: faltam dados sobre o efeito da hiperóxia grave logo após a intubação [A33].",
+   "Não se sabe [A33]. Faltam dados sobre o efeito da hiperóxia grave logo após a intubação [A33].",
+   "Não se sabe [A33]. Faltam dados sobre o efeito da hiperóxia grave logo após a intubação [A33].",
+   "Não se sabe [A33]. Faltam dados sobre o efeito da hiperóxia grave logo após a intubação [A33]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "A33",
+   "A34"
+  ]
+ },
+ {
+  "id": "T5-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 5,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 5: o bolus rotineiro de fluido antes da intubação em críticos reduziu o colapso?",
+  "alternativas": [
+   "Aumentou a sobrevida",
+   "Sim, no trauma",
+   "Não foi medido",
+   "Sim",
+   "Não"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não corresponde à fonte [A20]. Não reduziu o colapso cardiovascular [A20].",
+   "O ensaio não foi de trauma [A20]. Não reduziu o colapso cardiovascular [A20].",
+   "Foi medido [A20]. Não reduziu o colapso cardiovascular [A20].",
+   "O ensaio não mostrou redução [A20]. Não reduziu o colapso cardiovascular [A20].",
+   "Correta: não reduziu o colapso cardiovascular [A20]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "A20"
+  ]
+ },
+ {
+  "id": "T6-Graduação-1",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 6,
+  "grau": 2,
+  "taxa_esperada": "75% a 90%",
+  "enunciado": "No caso 6, quais sinais indicam risco de obstrução da via aérea?",
+  "alternativas": [
+   "O Glasgow de 14 na chegada à sala",
+   "A queimadura dos braços e do tronco",
+   "A frequência cardíaca alta da chegada",
+   "Rouquidão, estridor, pelos chamuscados",
+   "A pressão arterial normal na chegada"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não indica obstrução [D16]. Rouquidão e estridor são sinais de obstrução alta; os pelos chamuscados apontam inalação [D16, D38].",
+   "Não indica obstrução [D16]. Rouquidão e estridor são sinais de obstrução alta; os pelos chamuscados apontam inalação [D16, D38].",
+   "Não indica obstrução [D16]. Rouquidão e estridor são sinais de obstrução alta; os pelos chamuscados apontam inalação [D16, D38].",
+   "Correta: rouquidão e estridor são sinais de obstrução alta; os pelos chamuscados apontam inalação [D16, D38].",
+   "Não indica obstrução [D16]. Rouquidão e estridor são sinais de obstrução alta; os pelos chamuscados apontam inalação [D16, D38]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D16",
+   "D38"
+  ]
+ },
+ {
+  "id": "T6-Graduação-2",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, por que não esperar piorar para intubar?",
+  "alternativas": [
+   "Porque a pressão arterial está baixa",
+   "Porque o edema progride rápido e oculto",
+   "Porque o tubo fica mais fácil depois",
+   "Porque a criança pede para ser intubada",
+   "Não há pressa; pode-se esperar"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "A PA não é o motivo [D38]. O edema supraglótico indica intubação, mesmo leve, porque progride rápido e oculto [D38].",
+   "Correta: o edema supraglótico indica intubação, mesmo leve, porque progride rápido e oculto [D38].",
+   "Fica mais difícil com o edema [D36]. O edema supraglótico indica intubação, mesmo leve, porque progride rápido e oculto [D38].",
+   "Não é o critério [D38]. O edema supraglótico indica intubação, mesmo leve, porque progride rápido e oculto [D38].",
+   "Há pressa [D38]. O edema supraglótico indica intubação, mesmo leve, porque progride rápido e oculto [D38]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D38",
+   "D36"
+  ]
+ },
+ {
+  "id": "T6-Graduação-3",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, qual o princípio na lesão direta da via aérea?",
+  "alternativas": [
+   "Intubar se parar de respirar",
+   "Dar corticoide e esperar o efeito",
+   "Protegê-la cedo, com mais opções",
+   "Observar a evolução por algumas horas",
+   "Esperar o laudo da endoscopia"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Esperar a parada é tarde [D5]. Protegê-la cedo, enquanto há mais opções e o paciente permite abordagem deliberada [D36].",
+   "Não substitui a via aérea [D36]. Protegê-la cedo, enquanto há mais opções e o paciente permite abordagem deliberada [D36].",
+   "Correta: protegê-la cedo, enquanto há mais opções e o paciente permite abordagem deliberada [D36].",
+   "A progressão é rápida [D38]. Protegê-la cedo, enquanto há mais opções e o paciente permite abordagem deliberada [D36].",
+   "Atrasa a proteção [D36]. Protegê-la cedo, enquanto há mais opções e o paciente permite abordagem deliberada [D36]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D36",
+   "D38"
+  ]
+ },
+ {
+  "id": "T6-Graduação-4",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, qual o limite de idade do curso para a cricotireoidostomia cirúrgica?",
+  "alternativas": [
+   "Não há limite de idade para a técnica",
+   "Abaixo de 12, não; resgate por agulha",
+   "Abaixo de 6 anos, não; acima, cirúrgica",
+   "Abaixo de 18 anos, não se faz a técnica",
+   "Abaixo de 2 anos, não; acima, cirúrgica"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "As fontes divergem; o curso adota 12 anos [D92].",
+   "Correta: decisão da coordenação, com base no Mattox: abaixo de 12 anos, não; o resgate é a punção por agulha [D8, D62].",
+   "Há quem cite 6 anos, mas o curso adota 12 [A25, D8].",
+   "Não é o limite adotado [D8]. Decisão da coordenação, com base no Mattox: abaixo de 12 anos, não; o resgate é a punção por agulha [D8, D62].",
+   "O curso adota limite maior [D8]. Decisão da coordenação, com base no Mattox: abaixo de 12 anos, não; o resgate é a punção por agulha [D8, D62]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D8",
+   "D62",
+   "D92",
+   "A25"
+  ]
+ },
+ {
+  "id": "T6-Graduação-5",
+  "fixa": false,
+  "perfil": "Graduação",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, quem precisa ser chamado logo?",
+  "alternativas": [
+   "O ortopedista de plantão para os membros",
+   "O radiologista de plantão para a TC",
+   "A assistente social, pelos pais",
+   "A equipe presente basta para o caso",
+   "O mais experiente em via aérea"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não resolve a via aérea [D81]. O operador mais experiente faz a primeira tentativa a melhor [D81].",
+   "Não resolve a via aérea [D81]. O operador mais experiente faz a primeira tentativa a melhor [D81].",
+   "Não resolve a via aérea [D81]. O operador mais experiente faz a primeira tentativa a melhor [D81].",
+   "É via aérea difícil prevista [D9]. O operador mais experiente faz a primeira tentativa a melhor [D81].",
+   "Correta: o operador mais experiente faz a primeira tentativa a melhor [D81]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "D81",
+   "D9"
+  ]
+ },
+ {
+  "id": "T6-R1-1",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, por que a membrana cricotireóidea é mais difícil na criança?",
+  "alternativas": [
+   "Porque a membrana não existe na criança",
+   "Porque fica abaixo da cricoide",
+   "Porque é muito mais vascularizada",
+   "Porque já é calcificada aos 10 anos",
+   "Laringe alta e cartilagens sobrepostas"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Existe [D102]. Laringe mais alta e mais sobreposição entre as cartilagens tornam a membrana proporcionalmente menor [D102].",
+   "Fica acima da cricoide [D95]. Laringe mais alta e mais sobreposição entre as cartilagens tornam a membrana proporcionalmente menor [D102].",
+   "Não é o motivo descrito [D102]. Laringe mais alta e mais sobreposição entre as cartilagens tornam a membrana proporcionalmente menor [D102].",
+   "Não é o motivo [D102]. Laringe mais alta e mais sobreposição entre as cartilagens tornam a membrana proporcionalmente menor [D102].",
+   "Correta: laringe mais alta e mais sobreposição entre as cartilagens tornam a membrana proporcionalmente menor [D102]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D102",
+   "D95"
+  ]
+ },
+ {
+  "id": "T6-R1-2",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, a succinilcolina pode ser usada nesta queimadura aguda?",
+  "alternativas": [
+   "Sim, em criança abaixo de 5 anos de idade",
+   "Sim: a contraindicação é após 24 horas",
+   "Sim, se o potássio estiver alto na chegada",
+   "Sim, depois de 48 horas da queimadura",
+   "Não, a queimadura contraindica de imediato"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não é o critério [D75]. É segura na maioria das queimaduras agudas e contraindicada depois de 24 horas; o curso adota rocurônio como primeira escolha [D75, D82].",
+   "Correta: é segura na maioria das queimaduras agudas e contraindicada depois de 24 horas; o curso adota rocurônio como primeira escolha [D75, D82].",
+   "Potássio alto contraindica [D76]. É segura na maioria das queimaduras agudas e contraindicada depois de 24 horas; o curso adota rocurônio como primeira escolha [D75, D82].",
+   "Invertido: depois de 24 horas é contraindicada [D75].",
+   "A contraindicação é depois de 24 horas [D75]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D75",
+   "D82",
+   "D76"
+  ]
+ },
+ {
+  "id": "T6-R1-3",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, a obstrução abaixo da membrana se resolve com cricotireoidostomia?",
+  "alternativas": [
+   "Não",
+   "Sim, em adultos",
+   "Sim",
+   "Sim, com tubo maior",
+   "Sim, com agulha"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: a cricotireoidostomia não resolve obstrução abaixo da membrana [D42].",
+   "Vale em qualquer idade [D42]. A cricotireoidostomia não resolve obstrução abaixo da membrana [D42].",
+   "Ela não resolve obstrução abaixo da membrana [D42].",
+   "O tamanho não muda o nível [D42]. A cricotireoidostomia não resolve obstrução abaixo da membrana [D42].",
+   "A agulha também entra pela membrana [D42]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D42"
+  ]
+ },
+ {
+  "id": "T6-R1-4",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, qual o papel da endoscopia flexível na inalatória?",
+  "alternativas": [
+   "Papel algum na avaliação inicial",
+   "Substituir a intubação no estridor",
+   "Ser feita depois de 7 dias de internação",
+   "Avaliar e talvez evitar o tubo",
+   "Ser usada no paciente adulto, não na criança"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Tem papel central [A8]. Tem papel central na avaliação e pode evitar intubação desnecessária [A8].",
+   "Com estridor e rouquidão progressiva, o edema supraglótico já indica intubação [D38].",
+   "O momento é na avaliação inicial [A8].",
+   "Correta: tem papel central na avaliação e pode evitar intubação desnecessária [A8].",
+   "Não é restrita ao adulto [A8]. Tem papel central na avaliação e pode evitar intubação desnecessária [A8]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A8",
+   "D38"
+  ]
+ },
+ {
+  "id": "T6-R1-5",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 6,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "No caso 6, como confirmar o tubo?",
+  "alternativas": [
+   "Saturação",
+   "Ausculta",
+   "Embaçamento",
+   "Capnografia",
+   "Radiografia"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Demora e engana [D29]. Detecção de CO2 obrigatória, preferindo a capnografia em forma de onda [D29, G2].",
+   "Não basta [D29]. Detecção de CO2 obrigatória, preferindo a capnografia em forma de onda [D29, G2].",
+   "Ocorre no esôfago [D29]. Detecção de CO2 obrigatória, preferindo a capnografia em forma de onda [D29, G2].",
+   "Correta: detecção de CO2 obrigatória, preferindo a capnografia em forma de onda [D29, G2].",
+   "Não confirma a tempo [D29]. Detecção de CO2 obrigatória, preferindo a capnografia em forma de onda [D29, G2]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D29",
+   "G2"
+  ]
+ },
+ {
+  "id": "T6-R2-1",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, o que Walls orienta sobre a cricotireoidostomia aberta em crianças?",
+  "alternativas": [
+   "Evitar até 10 anos, salvo porte maior",
+   "Fazer guiada por ultrassom na criança",
+   "É a técnica de escolha na criança",
+   "Fazer a partir de 2 anos de idade",
+   "Evitar abaixo de 2 anos, não depois"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: evitar a técnica aberta padrão em crianças de 10 anos ou menos, salvo porte de adolescente ou adulto [D7].",
+   "Não é a condição [D7]. Evitar a técnica aberta padrão em crianças de 10 anos ou menos, salvo porte de adolescente ou adulto [D7].",
+   "A punção é o resgate de escolha na criança [D62].",
+   "Há restrição [D7]. Evitar a técnica aberta padrão em crianças de 10 anos ou menos, salvo porte de adolescente ou adulto [D7].",
+   "Não é o limite de Walls [D7]. Evitar a técnica aberta padrão em crianças de 10 anos ou menos, salvo porte de adolescente ou adulto [D7]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D7",
+   "D62"
+  ]
+ },
+ {
+  "id": "T6-R2-2",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, o curso adota 12 anos como limite. Por que é decisão da coordenação?",
+  "alternativas": [
+   "Porque não há fonte",
+   "Porque é exigência legal",
+   "Porque as fontes divergem",
+   "Porque o ATLS manda",
+   "Porque as fontes concordam"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Há fontes [D92]. As referências vão de 5 a 10 ou 12 anos; o curso fixou 12 com base no Mattox [D92, D8].",
+   "Não é lei [D92]. As referências vão de 5 a 10 ou 12 anos; o curso fixou 12 com base no Mattox [D92, D8].",
+   "Correta: as referências vão de 5 a 10 ou 12 anos; o curso fixou 12 com base no Mattox [D92, D8].",
+   "O limite vem do Mattox [D8]. As referências vão de 5 a 10 ou 12 anos; o curso fixou 12 com base no Mattox [D92, D8].",
+   "As fontes divergem [D92]. As referências vão de 5 a 10 ou 12 anos; o curso fixou 12 com base no Mattox [D92, D8]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "D92",
+   "D8",
+   "D7"
+  ]
+ },
+ {
+  "id": "T6-R2-3",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, no edema grave de laringe, qual a conduta apontada como padrão?",
+  "alternativas": [
+   "Corticoide isolado",
+   "Observação",
+   "Traqueostomia",
+   "Máscara laríngea",
+   "Cricotireoidostomia"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não substitui a via aérea [A11]. No edema grave de laringe, a traqueostomia é apontada como padrão [A11].",
+   "Atrasa a proteção [D38]. No edema grave de laringe, a traqueostomia é apontada como padrão [A11].",
+   "Correta: no edema grave de laringe, a traqueostomia é apontada como padrão [A11].",
+   "Não é via aérea definitiva [G11]. No edema grave de laringe, a traqueostomia é apontada como padrão [A11].",
+   "A obstrução pode estar abaixo da membrana [D42]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A11",
+   "D42",
+   "G11"
+  ]
+ },
+ {
+  "id": "T6-R2-4",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, o que preparar antes da indução?",
+  "alternativas": [
+   "Vídeo, tubos menores, aspirador e agulha",
+   "O tubo do tamanho habitual, sem mais nada",
+   "O oxímetro e o monitor cardíaco ligados",
+   "A máscara facial e o ambu infantil",
+   "O bloqueador e o indutor na seringa"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: preparar-se para a falha, inclusive para o resgate da criança por agulha [D18, D62].",
+   "Convém preparar-se sempre para a falha [D18].",
+   "Não basta [D18]. Preparar-se para a falha, inclusive para o resgate da criança por agulha [D18, D62].",
+   "Não basta [D18]. Preparar-se para a falha, inclusive para o resgate da criança por agulha [D18, D62].",
+   "Não basta [D18]. Preparar-se para a falha, inclusive para o resgate da criança por agulha [D18, D62]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D18",
+   "D62"
+  ]
+ },
+ {
+  "id": "T6-R2-5",
+  "fixa": false,
+  "perfil": "R2",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, por que a membrana favorece o acesso de emergência em relação à traqueia?",
+  "alternativas": [
+   "Porque é cartilaginosa e não sangra",
+   "Não favorece; a traqueia é mais fácil",
+   "Mais superficial e menos vascularizada",
+   "Porque é mais profunda que a traqueia",
+   "Porque é mais larga na criança pequena"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "É membrana, entre cartilagens [D95]. Mais superficial que a traqueia e com menos vascularização ao redor [D40].",
+   "Favorece [D40]. Mais superficial que a traqueia e com menos vascularização ao redor [D40].",
+   "Correta: mais superficial que a traqueia e com menos vascularização ao redor [D40].",
+   "É mais superficial [D40]. Mais superficial que a traqueia e com menos vascularização ao redor [D40].",
+   "Na criança é proporcionalmente menor [D102]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D40",
+   "D102",
+   "D95"
+  ]
+ },
+ {
+  "id": "T6-R3-1",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, você lidera. Qual a decisão?",
+  "alternativas": [
+   "Observar com corticoide e reavaliar",
+   "Transferir antes de outra conduta",
+   "Cricotireoidostomia cirúrgica de saída",
+   "Esperar a endoscopia em 24 horas",
+   "Intubar cedo, com o mais experiente"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "O edema progride rápido [D38]. Proteção precoce, primeira tentativa otimizada e plano de resgate adequado à idade [D38, D81, D62].",
+   "A via aérea vem antes do transporte [D36].",
+   "Abaixo de 12 anos, o curso não indica a técnica cirúrgica [D8].",
+   "Com estridor, o edema já indica intubação [D38].",
+   "Correta: proteção precoce, primeira tentativa otimizada e plano de resgate adequado à idade [D38, D81, D62]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "correta"
+  ],
+  "ancoras": [
+   "D38",
+   "D81",
+   "D62",
+   "D8"
+  ]
+ },
+ {
+  "id": "T6-R3-2",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, a intubação falha e a criança não oxigena. Qual o resgate?",
+  "alternativas": [
+   "Traqueostomia na sala de trauma",
+   "Cricotireoidostomia por agulha",
+   "Cricotireoidostomia cirúrgica",
+   "Máscara por mais 10 minutos",
+   "Novas tentativas até conseguir"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "É mais demorada [D40]. Na criança, a cricotireoidostomia por agulha é o resgate de escolha [D62].",
+   "Correta: na criança, a cricotireoidostomia por agulha é o resgate de escolha [D62].",
+   "Abaixo de 12 anos, o curso não indica [D8].",
+   "Insistir causa lesão hipóxica [D5]. Na criança, a cricotireoidostomia por agulha é o resgate de escolha [D62].",
+   "Cada tentativa piora o edema [D84]. Na criança, a cricotireoidostomia por agulha é o resgate de escolha [D62]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "D62",
+   "D8",
+   "D84",
+   "D5"
+  ]
+ },
+ {
+  "id": "T6-R3-3",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "No caso 6, quem tem o porte de adolescente aos 10 anos muda a técnica?",
+  "alternativas": [
+   "Não, as fontes não admitem exceção pelo porte",
+   "Sim, se pesar mais de 50 kg, segundo o curso",
+   "Sim, com ultrassom disponível na sala",
+   "Sim, as fontes liberam a técnica aberta",
+   "Walls admite pelo porte; o curso mantém 12 anos"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Walls admite exceção [D7]. Walls admite pelo porte; o curso mantém o limite de 12 anos como decisão da coordenação [D7, D8].",
+   "Não há corte por peso nas fontes [D7].",
+   "Não é a condição [D7]. Walls admite pelo porte; o curso mantém o limite de 12 anos como decisão da coordenação [D7, D8].",
+   "Não é sempre [D7]. Walls admite pelo porte; o curso mantém o limite de 12 anos como decisão da coordenação [D7, D8].",
+   "Correta: Walls admite pelo porte; o curso mantém o limite de 12 anos como decisão da coordenação [D7, D8]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D7",
+   "D8"
+  ]
+ },
+ {
+  "id": "T6-R3-4",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 6,
+  "grau": 4,
+  "taxa_esperada": "30% a 50%",
+  "enunciado": "No caso 6, a máscara laríngea foi usada como ponte enquanto se prepara o resgate. Ela protege a via aérea contra aspiração?",
+  "alternativas": [
+   "Não de forma confiável: é medida temporária",
+   "Sim, exceto em adultos obesos e com sangue",
+   "Sim, desde que a criança esteja sedada e quieta",
+   "Sim, como o tubo com balonete na traqueia",
+   "Sim, se o balonete estiver bem insuflado e fixo"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: o dispositivo extraglótico é medida temporária e não protege de forma confiável contra aspiração [D57, G11].",
+   "A limitação vale para todos [D57]. O dispositivo extraglótico é medida temporária e não protege de forma confiável contra aspiração [D57, G11].",
+   "A sedação não muda a proteção [D57]. O dispositivo extraglótico é medida temporária e não protege de forma confiável contra aspiração [D57, G11].",
+   "Não é via aérea definitiva [G11, D47]. O dispositivo extraglótico é medida temporária e não protege de forma confiável contra aspiração [D57, G11].",
+   "O balonete do extraglótico não dá a proteção do tubo traqueal [D57]."
+  ],
+  "categorias": [
+   "correta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "D57",
+   "G11",
+   "D47"
+  ]
+ },
+ {
+  "id": "T6-R3-5",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 6,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "No caso 6, qual lacuna de pesquisa a WTA aponta sobre a via aérea cirúrgica?",
+  "alternativas": [
+   "O tamanho do tubo no adulto",
+   "O treino e a manutenção da habilidade",
+   "O fármaco ideal para o paciente em choque",
+   "O uso do colar cervical durante a técnica",
+   "A marca do capnógrafo usado na sala"
+  ],
+  "correta": "B",
+  "justificativas": [
+   "Não é a lacuna citada [G31]. O melhor caminho de treino e de manutenção da habilidade em via aérea cirúrgica [G31].",
+   "Correta: o melhor caminho de treino e de manutenção da habilidade em via aérea cirúrgica [G31].",
+   "É outra lacuna, do choque hemorrágico [G30].",
+   "Não corresponde à fonte [G31]. O melhor caminho de treino e de manutenção da habilidade em via aérea cirúrgica [G31].",
+   "Não corresponde à fonte [G31]. O melhor caminho de treino e de manutenção da habilidade em via aérea cirúrgica [G31]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "correta",
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "G31",
+   "G30"
+  ]
+ },
+ {
+  "id": "T6-R+-1",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 6: o que Dave e Shriki listam como contraindicação relativa da cricotireoidostomia?",
+  "alternativas": [
+   "Sexo feminino e baixa estatura da paciente",
+   "Hipotensão e choque hemorrágico grave",
+   "Obesidade e pescoço curto e largo",
+   "Idade acima de 60 anos e diabetes melito",
+   "Idade abaixo de 6 anos e cirurgia traqueal"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Não corresponde à fonte [A25]. Cirurgia traqueal prévia, ruptura laringotraqueal e idade abaixo de 6 anos [A25].",
+   "Não corresponde à fonte [A25]. Cirurgia traqueal prévia, ruptura laringotraqueal e idade abaixo de 6 anos [A25].",
+   "Não corresponde à fonte [A25]. Cirurgia traqueal prévia, ruptura laringotraqueal e idade abaixo de 6 anos [A25].",
+   "Não corresponde à fonte [A25]. Cirurgia traqueal prévia, ruptura laringotraqueal e idade abaixo de 6 anos [A25].",
+   "Correta: cirurgia traqueal prévia, ruptura laringotraqueal e idade abaixo de 6 anos [A25]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "correta"
+  ],
+  "ancoras": [
+   "A25"
+  ]
+ },
+ {
+  "id": "T6-R+-2",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 6: a traqueostomia precoce no politrauma reduziu a mortalidade?",
+  "alternativas": [
+   "Pouco ou nenhum efeito, comparada à tardia",
+   "Reduziu a mortalidade em crianças",
+   "Não foi estudada em revisão sistemática",
+   "Aumentou a mortalidade em relação à tardia",
+   "Sim, reduziu a mortalidade de forma clara"
+  ],
+  "correta": "A",
+  "justificativas": [
+   "Correta: a traqueostomia precoce (menos de 10 dias) pode ter pouco ou nenhum efeito sobre a mortalidade [A9].",
+   "Não corresponde à fonte [A9]. A traqueostomia precoce (menos de 10 dias) pode ter pouco ou nenhum efeito sobre a mortalidade [A9].",
+   "Foi estudada [A9]. A traqueostomia precoce (menos de 10 dias) pode ter pouco ou nenhum efeito sobre a mortalidade [A9].",
+   "Não corresponde à fonte [A9]. A traqueostomia precoce (menos de 10 dias) pode ter pouco ou nenhum efeito sobre a mortalidade [A9].",
+   "Não corresponde à fonte [A9]. A traqueostomia precoce (menos de 10 dias) pode ter pouco ou nenhum efeito sobre a mortalidade [A9]."
+  ],
+  "categorias": [
+   "correta",
+   "erro de conduta",
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "A9"
+  ]
+ },
+ {
+  "id": "T6-R+-3",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 6,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 6: o que a revisão de Brantigan e Grow (1976) fez pela cricotireoidostomia?",
+  "alternativas": [
+   "Proibiu o procedimento em crianças",
+   "Criou a técnica da punção por agulha",
+   "Condenou o procedimento em definitivo",
+   "Reviu a condenação de 1921 com nova série",
+   "Descreveu o uso do ultrassom no pescoço"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Não corresponde à fonte [H1]. 655 casos, 6,1% de complicações, revendo a condenação de 1921 [H1].",
+   "Não corresponde à fonte [H1]. 655 casos, 6,1% de complicações, revendo a condenação de 1921 [H1].",
+   "A condenação era de 1921 [H1]. 655 casos, 6,1% de complicações, revendo a condenação de 1921 [H1].",
+   "Correta: 655 casos, 6,1% de complicações, revendo a condenação de 1921 [H1].",
+   "Não corresponde à fonte [H1]. 655 casos, 6,1% de complicações, revendo a condenação de 1921 [H1]."
+  ],
+  "categorias": [
+   "erro técnico",
+   "erro de indicação",
+   "erro conceitual",
+   "correta",
+   "erro de conduta"
+  ],
+  "ancoras": [
+   "H1"
+  ]
+ },
+ {
+  "id": "T6-R+-4",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 6,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Sobre o caso 6: quanto das mortes por trauma antes do socorro envolve apneia potencialmente reversível?",
+  "alternativas": [
+   "1% a 2%",
+   "Menos de 1%",
+   "50% a 70%",
+   "18% a 43%",
+   "80% a 90%"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Abaixo do relatado [A30]. Autópsias e registros sugerem 18% a 43% [A30].",
+   "Há [A30]. Autópsias e registros sugerem 18% a 43% [A30].",
+   "Acima do relatado [A30]. Autópsias e registros sugerem 18% a 43% [A30].",
+   "Correta: autópsias e registros sugerem 18% a 43% [A30].",
+   "Acima do relatado [A30]. Autópsias e registros sugerem 18% a 43% [A30]."
+  ],
+  "categorias": [
+   "erro de indicação",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico"
+  ],
+  "ancoras": [
+   "A30"
+  ]
+ },
+ {
+  "id": "T6-R+-5",
+  "fixa": false,
+  "perfil": "R+",
+  "teste": 6,
+  "grau": 6,
+  "taxa_esperada": "abaixo de 15%",
+  "enunciado": "Sobre o caso 6: qual a incidência do acesso frontal no trauma civil comparada à do trauma militar?",
+  "alternativas": [
+   "O dobro do militar",
+   "Maior que no militar",
+   "Menor que a metade",
+   "Não há comparação",
+   "Igual nos dois"
+  ],
+  "correta": "C",
+  "justificativas": [
+   "Não corresponde à fonte [A10]. No trauma civil, menos da metade da observada no trauma militar [A10].",
+   "Não corresponde à fonte [A10]. No trauma civil, menos da metade da observada no trauma militar [A10].",
+   "Correta: no trauma civil, menos da metade da observada no trauma militar [A10].",
+   "Há comparação [A10]. No trauma civil, menos da metade da observada no trauma militar [A10].",
+   "Não corresponde à fonte [A10]. No trauma civil, menos da metade da observada no trauma militar [A10]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro técnico",
+   "erro de indicação"
+  ],
+  "ancoras": [
+   "A10",
+   "A1"
+  ]
+ }
+]

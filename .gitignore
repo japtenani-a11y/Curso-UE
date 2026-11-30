@@ -1,1 +1,30 @@
 __pycache__/
+
+# audios do podcast (gerados localmente; nao vao para o GitHub)
+/podcast/
+/programa-cut/podcast/
+*.mp3
+/slides/
+/programa-cut/slides/
+
+# texto integral das fontes e saidas locais (nao vao para o GitHub)
+/conteudo/*/fontes_banco/
+/conteudo/*/fontes/
+/logs/
+
+# --- acrescentado em 2026-11-30 (consolidacao) ---
+carga_fontes.sql
+node_modules/
+dist/
+/programa-cut/logs/
+.env
+.env.*
+!.env.example
+*.antes-cut*
+*.dump
+*.dump.gpg
+*.gpg
+*.tar.gz
+.pgpass
+*.pem
+*.key
