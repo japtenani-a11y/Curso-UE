@@ -1,0 +1,83 @@
+/* telas-cut.css v1.0 — padrão CUT nas telas do residente (Início, Estudo dirigido, Desempenho).
+   Usa só as variáveis de estilo.css. Tema claro. Carregado depois de estilo.css. */
+
+/* ---- cabeçalho com data e traço de incisão ---- */
+.cut-tela > h1, .cut-saudacao h1 { position: relative; padding-bottom: 10px; margin-bottom: 14px; }
+.cut-tela > h1::after, .cut-saudacao h1::after {
+  content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--acento) 0%, var(--acento) 70%, transparent 100%);
+  transform: skewX(-20deg); transform-origin: left;
+}
+.cut-saudacao { margin-bottom: 4px; }
+.cut-data { margin: 0 0 2px; font-size: .85rem; font-weight: 600; color: var(--texto-2); text-transform: capitalize; }
+
+/* ---- rótulos e cartões ---- */
+.cut-tela .rotulo { display: inline-flex; align-items: center; gap: 6px; letter-spacing: .06em; }
+.cut-tela .cartao-app { transition: border-color .15s ease, box-shadow .15s ease; }
+
+/* Próxima aula: faixa de incisão no topo e título forte */
+.proxima-aula { position: relative; overflow: hidden; border-left: 0 !important; padding-top: 22px; }
+.proxima-aula::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, var(--acento) 0 38%, var(--primaria) 38% 100%);
+}
+.proxima-aula h2 { font-size: 1.35rem; line-height: 1.25; }
+.proxima-aula h2 a { color: var(--primaria); }
+.proxima-aula.ao-vivo { box-shadow: 0 0 0 2px var(--acento) inset; }
+.pulso { width: 9px; height: 9px; border-radius: 50%; background: var(--acento); display: inline-block; animation: cut-pulso 1.4s ease-in-out infinite; }
+@keyframes cut-pulso { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.75); } }
+
+/* Pendências e mural: marca à esquerda quando há algo a fazer */
+.resumo { border-left: 4px solid var(--borda); }
+.resumo.tem-pendencia { border-left-color: var(--acento); }
+.resumo h2 { font-size: 1.15rem; }
+
+/* Entradas do curso: traço de incisão ao passar o mouse ou focar */
+.inicio-aluno .entradas .entrada { position: relative; overflow: hidden; min-height: 44px; }
+.inicio-aluno .entradas .entrada::after {
+  content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--acento);
+  transition: width .2s ease;
+}
+.inicio-aluno .entradas .entrada:hover::after, .inicio-aluno .entradas .entrada:focus-visible::after { width: 100%; }
+
+/* ---- barra de progresso (mesma das ondas de teste) ---- */
+.cut-tela .cut-progresso { height: 6px; border-radius: 999px; background: var(--superficie-2); overflow: hidden; margin: 6px 0 12px; }
+.cut-tela .cut-progresso > i { display: block; height: 100%; background: var(--primaria); border-radius: 999px; transition: width .25s ease; }
+.cut-andamento { position: sticky; top: 0; z-index: 2; background: var(--fundo); padding-top: 6px; }
+.cut-andamento .sub { margin: 0; }
+
+/* ---- simulado: gabarito com cor + ícone + texto ---- */
+.estudo .alt { min-height: 44px; }
+.estudo .alt.certa, .estudo .alt.cut-correta { border: 2px solid var(--ok); background: var(--ok-suave); }
+.estudo .alt.errada, .estudo .alt.cut-errada { border: 2px solid var(--erro); background: var(--erro-suave); }
+.estudo .alt .cut-tag { font-style: normal; font-weight: 700; }
+.estudo .alt.certa .cut-tag { color: var(--ok); }
+.estudo .alt.errada .cut-tag { color: var(--erro); }
+
+/* ---- flashcards ---- */
+.estudo .flash { position: relative; border-radius: var(--raio); box-shadow: 0 1px 2px rgba(14,23,38,.06), 0 6px 18px rgba(14,23,38,.06); }
+.estudo .flash::before {
+  content: ""; position: absolute; left: 24px; top: 0; width: 40px; height: 4px; border-radius: 0 0 2px 2px;
+  background: var(--acento); transform: skewX(-20deg);
+}
+.estudo .flash.virado { border: 2px solid var(--primaria); background: var(--superficie-2); }
+.estudo .acoes-flash .botao { min-height: 48px; }
+
+/* ---- desempenho: indicadores ---- */
+.cut-indicadores { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 8px 0 20px; }
+.cut-indicador { background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio); padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.cut-indicador strong { font-size: 1.8rem; line-height: 1.1; color: var(--primaria); font-variant-numeric: tabular-nums; }
+.cut-indicador small { color: var(--texto-2); font-size: .8rem; }
+.cut-indicador:first-child { border-top: 4px solid var(--acento); }
+.desempenho .tabela td { font-variant-numeric: tabular-nums; }
+.barra-pct { display: inline-block; vertical-align: middle; width: 48px; height: 6px; border-radius: 999px; background: var(--superficie-2); overflow: hidden; margin-right: 6px; }
+.barra-pct > i { display: block; height: 100%; background: var(--primaria); }
+@media (max-width: 720px) {
+  .cut-indicadores { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cut-indicador strong { font-size: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulso { animation: none; }
+  .cut-tela .cut-progresso > i, .inicio-aluno .entradas .entrada::after { transition: none; }
+}
