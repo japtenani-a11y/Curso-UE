@@ -4,7 +4,8 @@
 Modos:
   --verificar      SOMENTE LEITURA. Compara os arquivos do repositório com parametros.yaml e lista as divergências.
                    Código de saída: 0 = nenhuma divergência ativa; 1 = há divergência ativa; 2 = erro de uso ou do YAML.
-  --gerar PASTA    Escreve parametros.env e parametros.ts em PASTA. A pasta precisa ficar FORA do repositório.
+  --gerar PASTA    Escreve parametros.env, parametros.ts e parametros_banco.sql em PASTA. A pasta precisa ficar FORA do
+                   repositório. O parametros_banco.sql é só texto: nenhuma ferramenta do projeto o executa.
   --ajuda          Mostra este texto.
 
 Este programa só lê arquivos do repositório (a lista vem de "git ls-files") e, no modo --gerar, escreve
@@ -638,6 +639,40 @@ def texto_ts(P):
     return "\n".join(cab) + "\nexport const PARAMETROS = " + json.dumps(sem_meta(P), ensure_ascii=False, indent=2) + " as const;\n"
 
 
+def texto_sql(P):
+    """Script de atualização dos 3 valores de app.config_curso. Não é executado por nenhuma ferramenta do projeto."""
+    dur, horas, pct = P["encontro"]["duracao_min"], P["presenca"]["horas_por_tema"], P["presenca"]["minima_pct"]
+    minimo = dur * pct / 100
+    chaves = "('duracao_aula_min', 'horas_por_tema', 'presenca_minima_pct')"
+    ver = f"SELECT chave, valor FROM app.config_curso WHERE chave IN {chaves} ORDER BY chave;"
+    linhas = [
+        "-- " + CABECALHO,
+        "-- NÃO EXECUTADO pelo Claude. O José roda depois do backup.",
+        "--",
+        "-- O que faz: acerta, na tabela app.config_curso, os três valores que vêm de parametros.yaml:",
+        f"--   duracao_aula_min     = {dur}   (bancos já criados guardam 90; com {dur} min a presença mínima de {pct}% "
+        f"passa de 45 para {minimo:g} minutos)",
+        f"--   horas_por_tema       = {horas}",
+        f"--   presenca_minima_pct  = {pct}",
+        "-- Só muda valores que já existem: cada comando de atualização deve afetar 1 linha (confira a contagem mostrada).",
+        "-- Não mexe em estruturas, não apaga linhas e não toca no link do Meet.",
+        "-- Antes de rodar: faça o backup do banco e leia o primeiro SELECT. Para só ensaiar, troque COMMIT por ROLLBACK.",
+        "",
+        "BEGIN;",
+        "",
+        ver,
+        "",
+        f"UPDATE app.config_curso SET valor = '{dur}' WHERE chave = 'duracao_aula_min';",
+        f"UPDATE app.config_curso SET valor = '{horas}' WHERE chave = 'horas_por_tema';",
+        f"UPDATE app.config_curso SET valor = '{pct}' WHERE chave = 'presenca_minima_pct';",
+        "",
+        ver,
+        "",
+        "COMMIT;",
+    ]
+    return "\n".join(linhas) + "\n"
+
+
 def gerar(pasta):
     P = carregar_yaml()
     destino = Path(pasta).expanduser().resolve()
@@ -646,7 +681,8 @@ def gerar(pasta):
     destino.mkdir(parents=True, exist_ok=True)
     (destino / "parametros.env").write_text(texto_env(P), encoding="utf-8")
     (destino / "parametros.ts").write_text(texto_ts(P), encoding="utf-8")
-    print(f"gerados em {destino}: parametros.env, parametros.ts")
+    (destino / "parametros_banco.sql").write_text(texto_sql(P), encoding="utf-8")
+    print(f"gerados em {destino}: parametros.env, parametros.ts, parametros_banco.sql")
     return 0
 
 

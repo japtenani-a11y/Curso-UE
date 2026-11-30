@@ -16,7 +16,7 @@ BEGIN;
 -- ---------- (1) Meet e agenda ----------
 INSERT INTO app.config_curso VALUES
   ('link_meet', 'https://meet.google.com/igg-iuup-gac'),
-  ('duracao_aula_min', '90'),
+  ('duracao_aula_min', '60'),
   ('horas_por_tema', '4'),
   ('presenca_minima_pct', '50')
 ON CONFLICT (chave) DO NOTHING;

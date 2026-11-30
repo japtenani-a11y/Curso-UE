@@ -7,7 +7,8 @@
 #   --aplicar           grava no repositorio SO os arquivos da lista fechada abaixo. Condicoes: arvore limpa (git status
 #                       vazio) e branch diferente da main. Mostra a lista e o diff antes de gravar. Se nada mudaria,
 #                       diz "nada a fazer". Qualquer outro caminho e recusado (codigo 2).
-# LISTA FECHADA (sempre na raiz do repositorio): parametros.env, parametros.ts
+# LISTA FECHADA (sempre na raiz do repositorio): parametros.env, parametros.ts, parametros_banco.sql
+#   parametros_banco.sql e so texto, para o responsavel rodar no banco depois do backup: este comando nunca o executa.
 # Nunca escreve em programa-cut/, no banco de dados nem em servicos, e nao executa nenhum outro script do projeto.
 # USO:
 #   bash 110_regenerar_parametros_v1.0.sh [--simular]
@@ -18,7 +19,7 @@
 # ============================================================
 set -u
 AQUI="$(cd "$(dirname "$0")" && pwd -P)"
-ALVOS=(parametros.env parametros.ts)   # LISTA FECHADA: so estes nomes, sempre na raiz do repositorio
+ALVOS=(parametros.env parametros.ts parametros_banco.sql)   # LISTA FECHADA: so estes nomes, sempre na raiz do repositorio
 
 MODO=""; SO=()
 while [ $# -gt 0 ]; do
@@ -135,7 +136,7 @@ fi
 # --- modo simular
 echo "[2] Diff do que mudaria (so a simulacao: nada foi gravado no repositorio)"
 if [ "${#PENDENTES[@]}" -gt 0 ]; then mostrar_diff 14; else echo "  (nenhuma diferenca)"; fi
-echo "  Previsto na etapa B3 (ainda nao gerado): parametros_banco.sql. Previsto na rodada C: copias em modelos/."
+echo "  Previsto na rodada C (ainda nao feito): copias do parametros.ts em modelos/."
 echo
 
 echo "[3] Divergencias que o repositorio tem hoje em relacao a parametros.yaml (leitura; so as ativas)"
