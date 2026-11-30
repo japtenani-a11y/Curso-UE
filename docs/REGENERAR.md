@@ -2,13 +2,18 @@
 
 > ## REGRA: nunca rode o gerador sobre um `programa-cut` existente sem fazer commit antes
 >
-> Os `cp` dos scripts de geração **não usam `-n`**: eles **sobrescrevem** os arquivos que já existem em
-> `programa-cut/`. Qualquer edição feita à mão em um arquivo gerado é perdida na próxima execução.
+> Os scripts de geração sobrescrevem arquivos existentes: os `cp` não usam `-n`, vários usam `cat >`, e outros
+> editam arquivos por dentro (Python e Node). Muitos tratam isso de forma idempotente, mas qualquer edição manual
+> é perdida.
 > Faça `git commit` (ou uma cópia da pasta) antes de rodar qualquer script desta cadeia.
 >
 > O gerador completo, `subir_api_pwa_wsl_v1.0.sh`, **não serve para teste**: além de gerar o código, ele grava
-> no banco real `programa` como superusuário `postgres` (cerca de 45 arquivos `.sql`), roda `npm install`,
-> encerra processos (`vite`, `tsx`, ponte), abre as portas 3000 e 5173 e liga o notificador e a ponte.
+> no banco real `programa` como superusuário `postgres` (até 47 arquivos `.sql`: 44 em um laço, mais
+> `32_revisao`, `35_caso_T001_v2` e `33_carga_afirmacoes_T001`; alguns só rodam se existirem), roda
+> `npm install`, encerra processos (`vite`, `tsx`, ponte), abre as portas 3000 e 5173 e liga o notificador e a
+> ponte. Sobe a API em modo de teste local, com o login de teste ligado (`ALLOW_TEST_LOGIN=1`), que não deve ir
+> para produção; aborta se `pwa/index.html` não contiver "CUT · Curso"; com `SO_PREPARAR=1` ele para antes de
+> instalar pacotes, mas só depois de gravar no banco.
 > Para testar a geração, use só os scripts de código (lista abaixo), numa cópia, sem banco, rede nem serviço.
 
 ## O que é o programa-cut
@@ -20,7 +25,8 @@ Como o `subir_api_pwa_wsl_v1.0.sh` decide o que fazer sobre um `programa-cut` ex
 
 1. `06_scaffolding_v1.0.sh` só roda se `programa-cut/api/src/main.ts` **não** existe.
 2. `07`, `08a`, `08b`, `09`, `10`, `11`, `24` e `27b` só rodam se `.api_pwa_gerado` **não** existe.
-3. A cadeia de telas roda sempre, nesta ordem: `32_revisao_curador`, `34_leitura_aluno`, `40_testes_aluno`,
+3. O `32_revisao_curador` roda sempre; os outros 32 scripts abaixo só rodam se o arquivo existir (linhas 50 a 81 do
+   gerador). Qualquer falha interrompe o gerador. A ordem é: `32_revisao_curador`, `34_leitura_aluno`, `40_testes_aluno`,
    `44_lembretes_app`, `46_notificacoes_app`, `51_acabamento_app`, `56_engajamento_app`, `61_jornada_app`,
    `63_cadastro_app`, `67_comunidade_app`, `69_estudo_app`, `74_extras_app`, `75_arvore_app`, `76_certeza_app`,
    `77_tema_cut_app`, `78_perfis_app`, `80_textos_app`, `81_sequencia_app`, `82_interativo_app`, `83_ajustes_app`,
@@ -38,17 +44,19 @@ Cada script recebe a pasta de destino como argumento (`bash ./NN_nome.sh ./progr
 
 1. Copie o repositório **sem** `programa-cut/`, `node_modules/` e `.env*` para uma pasta nova.
 2. Entre nela e rode `mkdir -p programa-cut/logs`.
-3. Rode os scripts `06`, `07` a `27b` e a cadeia de telas, um a um, com `./programa-cut` como argumento.
+3. Rode, de dentro da cópia, `06`, depois `07`, `08a`, `08b`, `09`, `10`, `11`, `24` e `27b`; crie o marcador com
+   `touch programa-cut/.api_pwa_gerado`; rode a cadeia de telas; e, se quiser o executor atual, `17`, `22b`, `23b` e
+   `28`. O gerador usa a pasta atual como base (`AQUI="$(pwd)"`), então não rode fora da cópia.
 4. Compare com o original: `diff -rq programa-cut /caminho/do/original/programa-cut -x node_modules -x dist -x logs -x podcast -x slides`.
 
 Nunca rode essa cópia contra o banco, e nunca aponte `./programa-cut` para o diretório real sem commit prévio.
 
 ## Resultado dos testes (30/11/2026, em cópias; sem banco, rede, `npm`, serviço ou porta)
 
-Versões envolvidas: este ramo parte de `origin/executor-v2` (VERSAO `CUT_v2z42`, 24/11/2026). O `programa-cut`
-versionado vem da cópia de trabalho `CUT_v2z36` (19/11/2026). Os scripts da cadeia de geração e os `modelos/` são
-**idênticos** nas duas versões. Só diferem `ponte_coordenacao_v1.0.sh` e `subir_api_pwa_wsl_v1.0.sh` (1 linha trocada
-em cada um), que não fazem parte da cadeia testada. O teste foi feito com os scripts da cópia v2z36.
+A `main` (merge do PR 6, `9f87acd`) contém a linha `executor-v2` (`CUT_v2z42`, 24/11/2026) e o `programa-cut` da
+cópia `CUT_v2z36` (19/11/2026). Os scripts da cadeia de geração e os `modelos/` são idênticos entre as duas. Só
+diferem `subir_api_pwa_wsl_v1.0.sh` (linha 162, só o texto de uma mensagem) e `ponte_coordenacao_v1.0.sh` (linha 26,
+acrescenta `decisoes_vigentes.md` à lista). O teste foi feito com os scripts da cópia v2z36.
 
 ### Regenerando do zero (sem `programa-cut`)
 
@@ -57,13 +65,14 @@ em cada um), que não fazem parte da cadeia testada. O teste foi feito com os sc
 - **Executor:** com `06` e a cadeia, 5 arquivos diferiam e faltavam 7 em `src/maestro/` mais `test/`. Rodando
   também `17`, `22b`, `23b` e `28`, só 3 arquivos diferem: `ciclo.ts`, `modelo.ts` e `motor.ts` (ver abaixo), e
   surge `executor/tsconfig.teste.json`.
-- O `23b` termina com **código 1 de propósito**: ele só corrige `programa-cut/sql/02_verificar_v4.4.sql`, que não
-  existe (a pasta `programa-cut/sql/` está vazia), então ele avisa e sai sem alterar nada.
+- O `23b` termina com código 1 porque o próprio script confere se `programa-cut/sql/02_verificar_v4.4.sql` existe e
+  sai com `exit 1` quando não existe (a pasta está vazia); ele não altera nada.
 
 ### Rodando a cadeia sobre uma cópia do `programa-cut` atual
 
 - Etapa do gerador (06 e 07 a 27b puladas, como no gerador real; cadeia de telas executada): **0 arquivos
-  alterados, 0 novos, 0 removidos.** Hoje, rodar o gerador não mudaria um byte.
+  alterados, 0 novos, 0 removidos.** Hoje, rodar a cadeia de geração de código não mudaria nenhum byte do
+  `programa-cut`. O gerador completo, além disso, grava no banco e liga serviços (ver o aviso no topo).
 - Somando `17`, `22b`, `23b` e `28`: 1 arquivo novo (`executor/tsconfig.teste.json`) e 3 alterados
   (`ciclo.ts`, 4 linhas; `modelo.ts` e `motor.ts`, 3 linhas cada).
 
@@ -124,7 +133,8 @@ equivalente gerado. Nenhuma edição manual ficou só nesses arquivos.
 
 O `executor/` deste repositório é o **de 12/11/2026** (arquivos de 10:02 a 10:14). Os scripts `22b` e `28` trazem
 correções do commit `219003e` (12/11/2026, 11:03: "corrige tratador de falha (enum), saída truncada (min 16000
-tokens)..."), **feitas depois** da geração do executor. Por isso o executor versionado difere do que os scripts
+tokens)..."), **feitas depois** da geração do executor (inferido pelas datas: arquivos de 12/11 às 10:02–10:14,
+commit às 11:03). Por isso o executor versionado difere do que os scripts
 produzem hoje em 3 arquivos:
 
 | Arquivo | Executor versionado (12/11) | Scripts de hoje (`22b` / `28`) |
@@ -146,7 +156,8 @@ antes, use uma cópia (resultado verificado: altera os 3 arquivos acima e cria `
 ## O que fica FORA do git
 
 - `node_modules/`, `dist/`, `logs/`, `.env` reais e `*.antes-cut*`.
-- `programa-cut/podcast/` e `programa-cut/slides/` (cerca de 8,8 MB e 15 MB) e todos os `*.mp3`.
+- `programa-cut/podcast/` (2 mp3, 9,2 MB) e `programa-cut/slides/` (65 arquivos, 15,5 MB, dos quais 50 são mp3); no
+  total, 52 mp3 e 22,4 MB.
 - `carga_fontes.sql` (cerca de 3,2 MB) e `conteudo/*/fontes_banco/` (texto integral das fontes).
 - `backup/` (resto de um dump parcial) e qualquer `*.dump`, `*.gpg`, `*.tar.gz`, `.pgpass`, `*.pem`, `*.key`.
 - `programa-cut/analise/*.py`: idênticos a `analise/` da raiz (verificado com `cmp`); o script `87` os copia.
