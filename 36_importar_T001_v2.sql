@@ -1,4 +1,11 @@
 -- 36_importar_T001_v2.sql : T001 no padrao do guia v0.1 (12/11/2026). Novas versoes em RASCUNHO; nada e apagado.
+-- ============================================================
+-- AVISO (30/11/2026): ESTE ARQUIVO NAO DEVE SER RODADO.
+-- A linhagem v2 (aula v5 e slides v2) esta SUPERADA: no banco o T001 tem aula v1-v11 e slides v1-v8, e o texto
+-- vigente e o de conteudo/T001/pecas/ (importador ferramentas/importar_tema.py ou ferramentas/importar_so_pecas.py).
+-- Rodar este arquivo criaria uma versao nova mais curta e mais antiga, que passaria a ser a de maior numero.
+-- Ele fica aqui so como registro historico.
+-- ============================================================
 -- Pre-requisito: 32_revisao_v1.0.sql (tabela conteudo.afirmacao). Pode ser rodado mais de uma vez.
 \set ON_ERROR_STOP on
 BEGIN;
