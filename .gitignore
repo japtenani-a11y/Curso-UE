@@ -11,3 +11,20 @@ __pycache__/
 /conteudo/*/fontes_banco/
 /conteudo/*/fontes/
 /logs/
+
+# --- acrescentado em 2026-11-30 (consolidacao) ---
+carga_fontes.sql
+node_modules/
+dist/
+/programa-cut/logs/
+.env
+.env.*
+!.env.example
+*.antes-cut*
+*.dump
+*.dump.gpg
+*.gpg
+*.tar.gz
+.pgpass
+*.pem
+*.key
