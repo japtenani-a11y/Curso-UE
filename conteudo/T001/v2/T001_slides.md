@@ -241,4 +241,4 @@ Versão em texto dos 17 slides da aula, com as notas do apresentador. A apresent
 
 *T001 · Seção 5 · E a votação inicial? Há associação com menor mortalidade, mas a evidência é observacional.*
 
-> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: discussão de 10 minutos e o caso clínico em pequenos grupos.
+> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: o caso clínico (15 min) e a votação (10 min).

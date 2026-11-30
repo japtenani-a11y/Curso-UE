@@ -7588,7 +7588,7 @@ Versão em texto dos 17 slides da aula, com as notas do apresentador. A apresent
 
 *T001 · Seção 5 · E a votação inicial? Há associação com menor mortalidade, mas a evidência é observacional.*
 
-> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: discussão de 10 minutos e o caso clínico em pequenos grupos.
+> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: o caso clínico (15 min) e a votação (10 min).
 $T1$, false
   FROM app.tema t WHERE replace(t.codigo,'-','')='T001'
    AND NOT EXISTS (SELECT 1 FROM conteudo.artefato a WHERE a.tema_id=t.tema_id AND a.tipo='slides' AND a.corpo=$T1$> RASCUNHO para revisão: basta a aprovação de 1 cirurgião do trauma (tolerância: 5% de erro leve, zero crítico). [H#] = histórico (camada 1); [D#] = livro-texto: Mattox, Trauma 9ª ed., e ATLS vigente (camada 2); [P#] = protocolo institucional da UE-HCFMRP (camada 3); [A#] = artigo da revisão (camada 4); [G#] = diretriz (camada 5). Casos e dados de pacientes são fictícios.
@@ -7834,7 +7834,7 @@ Versão em texto dos 17 slides da aula, com as notas do apresentador. A apresent
 
 *T001 · Seção 5 · E a votação inicial? Há associação com menor mortalidade, mas a evidência é observacional.*
 
-> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: discussão de 10 minutos e o caso clínico em pequenos grupos.
+> **Nota do apresentador:** Retome a votação do início e peça que alguém explique por que a resposta é B [A2, A4]. Feche com as cinco mensagens. Em seguida: o caso clínico (15 min) e a votação (10 min).
 $T1$);
 INSERT INTO conteudo.afirmacao (artefato_id, codigo, texto, fonte_arquivo, trecho_literal)
 SELECT a.artefato_id, 'A1', $af$Revisão sistemática com 19 estudos e 92.614 pacientes sobre programas de suporte de vida no trauma (ATLS o mais comum).$af$, '2026_24', $af$we identified and included 19 eligible studies. There were 92,614 patients cumulatively across the 19 studies$af$
