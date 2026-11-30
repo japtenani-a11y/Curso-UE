@@ -12,7 +12,7 @@ Versão em texto dos 17 slides da aula, com as notas do apresentador. A apresent
 
 *Rascunho para revisão pelos preceptores · conteúdo ainda não aprovado*
 
-> **Nota do apresentador:** Aula de 30 minutos, dentro da reunião de 60 (aula 30, caso da aula 15, pós-teste D0 15). Os códigos nas notas remetem às afirmações da síntese de evidência (A#) e do Mattox (D#), cada uma com trecho literal da fonte. Este material é rascunho: ainda não passou pela revisão dos três cirurgiões.
+> **Nota do apresentador:** Aula de 20 minutos, dentro do encontro de 60 (aula do residente 20, caso 15, votação 10, síntese do R+ 5, fechamento do preceptor 5, folga para atrasos 5). Os códigos nas notas remetem às afirmações da síntese de evidência (A#) e do Mattox (D#), cada uma com trecho literal da fonte. Este material é rascunho: ainda não passou pela revisão dos três cirurgiões.
 
 ### Slide 2. O ATLS reduz mortalidade?
 - Votação de abertura
