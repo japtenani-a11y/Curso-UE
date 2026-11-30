@@ -2,7 +2,7 @@
 
 # T001 — Aula: avaliação inicial do traumatizado
 
-Duração: 30 minutos, dentro da reunião de 60 (aula 30, caso da aula 15, pós-teste D0 15). Cinco seções e quatro controvérsias marcadas.
+Duração: 20 minutos, dentro do encontro de 60 (aula do residente 20, caso 15, votação 10, síntese do R+ 5, fechamento do preceptor 5, folga para atrasos 5). Cinco seções e quatro controvérsias marcadas.
 
 ## 1. Por que importa (4 min)
 - O objetivo é achar e tratar o que mata agora [D1]; a fisiologia pesa mais que a anatomia [D26].
