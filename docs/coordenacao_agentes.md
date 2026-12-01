@@ -32,10 +32,10 @@ ponte --> banco: propostas aguardando --> aba "Para revisar" --> sua decisão --
 - **Arquivo recusado.** Um arquivo de proposta fora do formato vai para `com_erro\`, com o motivo ao lado.
 - **Dados que os agentes nunca recebem:** e-mail, nome completo, telefone, notas individuais com nome e dados de paciente.
 
-## Os oito agentes
+## Os agentes
 
-Desde 17/11/2026 o trabalho dos agentes fica entre 1h e 6h, quando o computador fica ligado. Cada um tem uma reserva na nuvem
-uma hora depois (horários em `agente_produtor.md`). O produtor de temas é descrito em `agente_produtor.md`.
+O trabalho dos agentes fica entre 1h e 7h, quando o computador fica ligado (horários em `agente_produtor.md`). O produtor de
+temas é descrito em `agente_produtor.md`.
 
 | Agente | Quando roda | Entrada | O que propõe | Ao aprovar |
 |---|---|---|---|---|
