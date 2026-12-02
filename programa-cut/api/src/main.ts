@@ -91,7 +91,12 @@ app.use('/inscricoes', limite('inscricoes', 120, 60_000), inscricoesRouter);
 
 app.use(erroHandler);
 
-const porta = Number(process.env.PORT ?? 3000);
-app.listen(porta, () => {
-  logger.info({ porta }, 'Server listening');
-});
+export { app };
+
+// Nos testes (Vitest) o app e usado direto, sem ligar o servidor.
+if (process.env.VITEST !== 'true') {
+  const porta = Number(process.env.PORT ?? 3000);
+  app.listen(porta, () => {
+    logger.info({ porta }, 'Server listening');
+  });
+}

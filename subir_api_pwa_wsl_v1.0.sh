@@ -79,6 +79,7 @@ if [ -f 105_aulas_app_v1.0.sh ]; then bash 105_aulas_app_v1.0.sh "$RAIZ" >> "$RA
 if [ -f 107_autorizacao_revisor_app_v1.0.sh ]; then bash 107_autorizacao_revisor_app_v1.0.sh "$RAIZ" >> "$RAIZ/logs/gerar.log" 2>&1 || falhar "107_autorizacao_revisor_app falhou; veja $RAIZ/logs/gerar.log"; fi
 if [ -f 108_pdf_marca_dagua_app_v1.0.sh ]; then bash 108_pdf_marca_dagua_app_v1.0.sh "$RAIZ" >> "$RAIZ/logs/gerar.log" 2>&1 || falhar "108_pdf_marca_dagua_app falhou; veja $RAIZ/logs/gerar.log"; fi
 if [ -f 109_simulado_filtros_app_v1.0.sh ]; then bash 109_simulado_filtros_app_v1.0.sh "$RAIZ" >> "$RAIZ/logs/gerar.log" 2>&1 || falhar "109_simulado_filtros_app falhou; veja $RAIZ/logs/gerar.log"; fi
+if [ -f 110_testes_api_v1.0.sh ]; then bash 110_testes_api_v1.0.sh "$RAIZ" >> "$RAIZ/logs/gerar.log" 2>&1 || falhar "110_testes_api falhou; veja $RAIZ/logs/gerar.log"; fi
 python3 -c "import pandas, scipy, matplotlib" 2>/dev/null || echo "      aviso: o relatorio de analise do painel precisa do Python com pandas, scipy e matplotlib. Rode uma vez: bash instalar_python_analise_v1.0.sh"
 # Conferencia: a tela gerada tem de ser a do CUT (se aparecer a antiga, faltou o git pull ou algum script nao rodou)
 grep -q "CUT · Curso" "$RAIZ/pwa/index.html" || falhar "a tela nova do CUT nao foi gerada; descompacte o zip mais novo por cima da pasta e rode de novo este script"
