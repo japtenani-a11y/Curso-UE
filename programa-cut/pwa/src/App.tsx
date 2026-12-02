@@ -86,7 +86,7 @@ export function App() {
         <Route path="/curador/duvidas" element={<Layout papeis={REVISORES} proteger={false}><CuradorDuvidas /></Layout>} />
         <Route path="/curador/*" element={<Layout papeis={REVISORES} proteger={false}><CuradorHome /></Layout>} />
         <Route path="/preceptor/*" element={<Layout proteger={false}><PreceptorHome /></Layout>} />
-        <Route path="/pesquisa/*" element={<Layout proteger={false}><PesquisaHome /></Layout>} />
+        <Route path="/pesquisa/*" element={<Layout papeis={[...REVISORES, 'pesquisador']} proteger={false}><PesquisaHome /></Layout>} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>

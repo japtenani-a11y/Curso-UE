@@ -1,7 +1,11 @@
 import { Router } from 'express';
 import { withMaestro } from '../db/transaction.js';
+import { requireRole } from '../middleware/role.js';
 
 export const pesquisaRouter = Router();
+
+// So a equipe de pesquisa e coordenacao (mesmo grupo do /painel).
+pesquisaRouter.use(requireRole(['admin', 'curador', 'data_steward', 'pesquisador']));
 
 pesquisaRouter.get('/coortes', async (_req, res, next) => {
   try {

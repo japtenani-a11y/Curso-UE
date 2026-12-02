@@ -166,13 +166,10 @@ describe('rotas protegidas sem sessao', () => {
       expect([401, 403]).toContain(r.status);
     });
   }
-  // FALHA CONHECIDA (01/12/2026): /pesquisa/coortes nao exige papel na API e vai direto ao banco.
-  // A tabela pesquisa.coorte nao tem RLS nos scripts 01-27, entao um anonimo provavelmente
-  // ve a lista de coortes (dados agregados). "it.fails" passa enquanto o defeito existir e
-  // avisa quando for corrigido (ai troque por "it").
-  it.fails('/pesquisa/coortes nao entrega conteudo a anonimo', async () => {
+  // Corrigido em 01/12/2026 (111): a area de pesquisa exige papel na API e no banco.
+  it('/pesquisa/coortes nao entrega conteudo a anonimo', async () => {
     const r = await request(app).get('/pesquisa/coortes');
-    expect([401, 403]).toContain(r.status);
+    expect(r.status).toBe(403);
   });
   it('cookie de sessao invalido com banco fora do ar continua anonimo (falha fechada)', async () => {
     const r = await request(app).get('/aluno/ondas').set('Cookie', 'sessao=falso');
