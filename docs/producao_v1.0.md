@@ -177,6 +177,33 @@ Seu computador: o de sempre (`unzip` + `subir_api_pwa_wsl_v1.0.sh`). Servidor: e
 `bash subir_api_pwa_wsl_v1.0.sh SENHA` (gera o código), `bash subir_api_pwa_wsl_v1.0.sh parar` e
 `bash 96_producao_v1.0.sh SENHA`. Os alunos ficam alguns minutos sem acesso: faça fora do horário de uso.
 
+## Varredura de segurança antes de abrir para a turma (Strix)
+
+Fazer uma vez antes de sair do ngrok para a hospedagem fixa, e de novo antes de ligar cobrança ou abrir para
+uma turma nova. O Strix (github.com/usestrix/strix, código aberto) usa agentes de IA que tentam invadir o app
+como um atacante faria e entregam cada falha com o passo a passo para reproduzir.
+
+Regras:
+- Rodar contra uma CÓPIA de teste (banco de teste, sem residentes reais), nunca contra o CUT com a turma usando.
+- Só testar o que é seu: o próprio projeto exige isso.
+- O Strix manda trechos do código e das respostas do app para o provedor de IA configurado. O código do CUT já é
+  público; o banco de teste não pode ter dado real de residente.
+- A chave do provedor de IA fica só no terminal (variável de ambiente), nunca em arquivo do repositório.
+- Não aplicar as correções automáticas direto: cada falha vira item para revisão (skill faxina-de-codigo ou
+  pedido próprio), com teste que prove a correção.
+
+Pré-requisitos: Docker funcionando no WSL e uma chave de API (ex.: Anthropic). Passos, no WSL:
+```
+pipx install strix-agent
+export STRIX_LLM="anthropic/<modelo>"         # ver na documentação do Strix o nome atual do modelo
+export LLM_API_KEY="<sua chave>"               # digite no terminal; não salve em arquivo
+cd ~/Curso-UE-1
+strix --target ./programa-cut --scan-mode quick                       # leitura do código
+strix -t ./programa-cut -t https://ENDERECO_DA_COPIA_DE_TESTE          # código + app de teste no ar
+```
+Os resultados ficam na pasta `strix_runs/` (não versionar). Guardar o relatório junto dos documentos da publicação
+e só seguir para a turma com as falhas graves e altas resolvidas ou justificadas por escrito.
+
 ## Conferir que está no ar
 
 `bash 96_producao_v1.0.sh conferir` (de qualquer lugar com o kit). Para ser avisado se cair, cadastre
