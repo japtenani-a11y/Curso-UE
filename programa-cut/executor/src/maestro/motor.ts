@@ -44,7 +44,7 @@ export async function executarJob(job: Job): Promise<void> {
   const r = await chamarModelo({
     system: prompt.conteudo + '\n\n' + contrato,
     user,
-    maxTokens: prompt.max_tokens ?? 8000,
+    maxTokens: Math.max(prompt.max_tokens ?? 0, Number(process.env.MIN_TOKENS_SAIDA ?? 16000)),
     temperatura: prompt.temperatura ?? 0.2,
   });
 
@@ -54,6 +54,7 @@ export async function executarJob(job: Job): Promise<void> {
     [job.job_id, job.tema_id, job.fase, job.skill_codigo, r.modelo, r.tokensEntrada, r.tokensSaida, Date.now() - inicio],
   );
 
+  if (r.parou === 'max_tokens') throw new Error('saida do modelo truncada (max_tokens); aumente MIN_TOKENS_SAIDA');
   const saida = lerSaida(r.texto);
   const aprovado = await avaliarGates(job, saida.afirmacoes, fontes);
   if (!aprovado) throw new Error('gate de evidencia reprovou o artefato; nada foi gravado');

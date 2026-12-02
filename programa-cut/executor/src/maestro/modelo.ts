@@ -3,6 +3,7 @@ export interface RespostaModelo {
   modelo: string;
   tokensEntrada: number;
   tokensSaida: number;
+  parou: string;
 }
 
 export async function chamarModelo(p: {
@@ -27,5 +28,5 @@ export async function chamarModelo(p: {
   if (!res.ok) throw new Error(`API do modelo HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const j: any = (await res.json()) as any;
   const texto = (j.content ?? []).filter((b: any) => b.type === 'text').map((b: any) => b.text).join('');
-  return { texto, modelo: j.model ?? modelo, tokensEntrada: j.usage?.input_tokens ?? 0, tokensSaida: j.usage?.output_tokens ?? 0 };
+  return { texto, modelo: j.model ?? modelo, tokensEntrada: j.usage?.input_tokens ?? 0, tokensSaida: j.usage?.output_tokens ?? 0, parou: j.stop_reason ?? '' };
 }
