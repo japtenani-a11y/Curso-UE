@@ -28,3 +28,4 @@ dist/
 .pgpass
 *.pem
 *.key
+dist-test/

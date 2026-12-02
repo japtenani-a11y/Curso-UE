@@ -2,8 +2,9 @@ import { pool } from './pool.js';
 import { logger } from './logger.js';
 import { avaliarAfirmacoes, type Afirmacao, type FonteDB } from './avaliar.js';
 import { buscadorReal } from './verificadores.js';
+import type { Job as JobCompleto } from '../tipos/job.js';
 
-interface Job { job_id: number; skill_codigo: string; }
+type Job = Pick<JobCompleto, 'job_id' | 'skill_codigo'>;
 
 // Gate de evidencia: citacao literal + numero na fonte + PMID/DOI. Retorna true se aprovado.
 export async function avaliarGates(job: Job, afirmacoes: Afirmacao[], fontes: FonteDB[]): Promise<boolean> {

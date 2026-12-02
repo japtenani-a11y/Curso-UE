@@ -127,7 +127,7 @@ export async function chamarModelo(p: {
   system: string;
   user: string;
   maxTokens?: number;
-  temperatura?: number; // ignorado: modelos recentes nao aceitam temperature
+  // Sem "temperatura": os modelos recentes nao aceitam temperature, entao ela nao e enviada.
 }): Promise<RespostaModelo> {
   const chave = process.env.ANTHROPIC_API_KEY;
   const modelo = process.env.ANTHROPIC_MODEL;
@@ -189,14 +189,9 @@ import { chamarModelo } from './modelo.js';
 import { avaliarGates } from './gate.js';
 import { lerSaida } from './avaliar.js';
 import { selecionarFontes } from './selecao.js';
+import type { Job as JobCompleto } from '../tipos/job.js';
 
-interface Job {
-  job_id: number;
-  tema_id: number | null;
-  fase: string;
-  skill_codigo: string;
-  payload: unknown;
-}
+type Job = Pick<JobCompleto, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'>;
 
 export async function executarJob(job: Job): Promise<void> {
   const inicio = Date.now();
@@ -205,7 +200,7 @@ export async function executarJob(job: Job): Promise<void> {
   if (!payload.tipo) throw new Error('payload.tipo ausente (tipo do artefato a gerar)');
 
   const { rows: pr } = await pool.query(
-    `SELECT conteudo, max_tokens, temperatura FROM conteudo.prompt WHERE skill_codigo = $1 ORDER BY prompt_id LIMIT 1`,
+    `SELECT conteudo, max_tokens FROM conteudo.prompt WHERE skill_codigo = $1 ORDER BY prompt_id LIMIT 1`,
     [job.skill_codigo],
   );
   const prompt = pr[0];
@@ -230,7 +225,6 @@ export async function executarJob(job: Job): Promise<void> {
     system: prompt.conteudo + '\n\n' + contrato,
     user,
     maxTokens: Math.max(prompt.max_tokens ?? 0, Number(process.env.MIN_TOKENS_SAIDA ?? 16000)),
-    temperatura: prompt.temperatura ?? 0.2,
   });
 
   await pool.query(
@@ -259,12 +253,17 @@ export interface FonteSel { fonte_id: number; titulo: string; texto_integral: st
 
 const PARADA = new Set(['de','da','do','das','dos','a','o','e','em','para','com','por','the','of','and','in','to','for','with','on','tipo','titulo']);
 
+// minusculas e sem acento, para comparar palavras
+function semAcento(t: string): string {
+  return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
 export function termos(consulta: string): string[] {
-  return [...new Set(consulta.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !PARADA.has(t)))];
+  return [...new Set(semAcento(consulta).split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !PARADA.has(t)))];
 }
 
 function pontuar(texto: string, ts: string[]): number {
-  const t = texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const t = semAcento(texto);
   let p = 0;
   for (const k of ts) { let i = 0, n = 0; while ((i = t.indexOf(k, i)) !== -1 && n < 50) { n++; i += k.length; } p += Math.log1p(n); }
   return p;
@@ -299,8 +298,9 @@ import { pool } from './pool.js';
 import { logger } from './logger.js';
 import { avaliarAfirmacoes, type Afirmacao, type FonteDB } from './avaliar.js';
 import { buscadorReal } from './verificadores.js';
+import type { Job as JobCompleto } from '../tipos/job.js';
 
-interface Job { job_id: number; skill_codigo: string; }
+type Job = Pick<JobCompleto, 'job_id' | 'skill_codigo'>;
 
 // Gate de evidencia: citacao literal + numero na fonte + PMID/DOI. Retorna true se aprovado.
 export async function avaliarGates(job: Job, afirmacoes: Afirmacao[], fontes: FonteDB[]): Promise<boolean> {
@@ -403,4 +403,11 @@ test('selecionarFontes respeita orcamento e prioriza relevantes', () => {
   assert.ok(r.reduce((s, x) => s + x.texto.length, 0) <= 10_000);
 });
 EOF_ts
-echo "OK. Teste: cd $RAIZ/executor && npx tsc && npx tsc -p tsconfig.teste.json && node --test dist-test/test/*.test.js"
+# comando "npm test" (faxina 01/12/2026): os testes existiam, mas nao havia como roda-los pelo npm
+python3 - "$RAIZ/executor/package.json" <<'EOF_pkg'
+import json, sys
+p = sys.argv[1]; d = json.load(open(p))
+d.setdefault('scripts', {})['test'] = 'tsc -p tsconfig.teste.json && node --test dist-test/test/*.test.js'
+open(p, 'w').write(json.dumps(d, indent=2, ensure_ascii=False) + '\n')
+EOF_pkg
+echo "OK. Teste: cd $RAIZ/executor && npm test"

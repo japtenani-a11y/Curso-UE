@@ -10,7 +10,7 @@ export async function chamarModelo(p: {
   system: string;
   user: string;
   maxTokens?: number;
-  temperatura?: number; // ignorado: modelos recentes nao aceitam temperature
+  // Sem "temperatura": os modelos recentes nao aceitam temperature, entao ela nao e enviada.
 }): Promise<RespostaModelo> {
   const chave = process.env.ANTHROPIC_API_KEY;
   const modelo = process.env.ANTHROPIC_MODEL;

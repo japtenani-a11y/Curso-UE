@@ -1,17 +1,11 @@
 import { pool } from './pool.js';
 import { logger } from './logger.js';
 import { executarJob } from './motor.js';
+import type { Job } from '../tipos/job.js';
 
 const MAX_TENTATIVAS = 3;
 
-interface JobRow {
-  job_id: number;
-  tema_id: number | null;
-  fase: string;
-  skill_codigo: string;
-  payload: unknown;
-  tentativas: number;
-}
+type JobRow = Pick<Job, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'> & { tentativas: number };
 
 export async function ciclo(): Promise<void> {
   const client = await pool.connect();

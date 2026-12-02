@@ -4,12 +4,17 @@ export interface FonteSel { fonte_id: number; titulo: string; texto_integral: st
 
 const PARADA = new Set(['de','da','do','das','dos','a','o','e','em','para','com','por','the','of','and','in','to','for','with','on','tipo','titulo']);
 
+// minusculas e sem acento, para comparar palavras
+function semAcento(t: string): string {
+  return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
 export function termos(consulta: string): string[] {
-  return [...new Set(consulta.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !PARADA.has(t)))];
+  return [...new Set(semAcento(consulta).split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !PARADA.has(t)))];
 }
 
 function pontuar(texto: string, ts: string[]): number {
-  const t = texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const t = semAcento(texto);
   let p = 0;
   for (const k of ts) { let i = 0, n = 0; while ((i = t.indexOf(k, i)) !== -1 && n < 50) { n++; i += k.length; } p += Math.log1p(n); }
   return p;

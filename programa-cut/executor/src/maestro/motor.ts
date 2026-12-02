@@ -4,14 +4,9 @@ import { chamarModelo } from './modelo.js';
 import { avaliarGates } from './gate.js';
 import { lerSaida } from './avaliar.js';
 import { selecionarFontes } from './selecao.js';
+import type { Job as JobCompleto } from '../tipos/job.js';
 
-interface Job {
-  job_id: number;
-  tema_id: number | null;
-  fase: string;
-  skill_codigo: string;
-  payload: unknown;
-}
+type Job = Pick<JobCompleto, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'>;
 
 export async function executarJob(job: Job): Promise<void> {
   const inicio = Date.now();
@@ -20,7 +15,7 @@ export async function executarJob(job: Job): Promise<void> {
   if (!payload.tipo) throw new Error('payload.tipo ausente (tipo do artefato a gerar)');
 
   const { rows: pr } = await pool.query(
-    `SELECT conteudo, max_tokens, temperatura FROM conteudo.prompt WHERE skill_codigo = $1 ORDER BY prompt_id LIMIT 1`,
+    `SELECT conteudo, max_tokens FROM conteudo.prompt WHERE skill_codigo = $1 ORDER BY prompt_id LIMIT 1`,
     [job.skill_codigo],
   );
   const prompt = pr[0];
@@ -45,7 +40,6 @@ export async function executarJob(job: Job): Promise<void> {
     system: prompt.conteudo + '\n\n' + contrato,
     user,
     maxTokens: Math.max(prompt.max_tokens ?? 0, Number(process.env.MIN_TOKENS_SAIDA ?? 16000)),
-    temperatura: prompt.temperatura ?? 0.2,
   });
 
   await pool.query(

@@ -32,17 +32,11 @@ cat > "$RAIZ/executor/src/maestro/ciclo.ts" <<'EOF'
 import { pool } from './pool.js';
 import { logger } from './logger.js';
 import { executarJob } from './motor.js';
+import type { Job } from '../tipos/job.js';
 
 const MAX_TENTATIVAS = 3;
 
-interface JobRow {
-  job_id: number;
-  tema_id: number | null;
-  fase: string;
-  skill_codigo: string;
-  payload: unknown;
-  tentativas: number;
-}
+type JobRow = Pick<Job, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'> & { tentativas: number };
 
 export async function ciclo(): Promise<void> {
   const client = await pool.connect();
@@ -258,18 +252,8 @@ export async function avaliarGates(job: Job): Promise<void> {
 }
 EOF
 
-cat > "$RAIZ/executor/src/maestro/backoff.ts" <<'EOF'
-export function backoffMs(tentativa: number): number {
-  const base = 1000;
-  const teto = 60000;
-  const valor = base * Math.pow(2, Math.max(0, tentativa - 1));
-  return Math.min(valor, teto);
-}
-
-export function aguardar(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-EOF
+# backoff.ts deixou de ser gerado (faxina 01/12/2026): nenhum arquivo o usava;
+# a nova tentativa acontece no ciclo seguinte do executor.
 
 cat > "$RAIZ/executor/src/main.ts" <<'EOF'
 import { logger } from './maestro/logger.js';
@@ -310,4 +294,3 @@ EOF
 echo "=== PATCH EXECUTOR CONCLUIDO ==="
 echo "Verifique:"
 echo "  grep skill_codigo $RAIZ/executor/src/maestro/ciclo.ts"
-echo "  ls $RAIZ/executor/src/maestro/backoff.ts"
