@@ -4,10 +4,38 @@ import { executarJob } from './motor.js';
 import type { Job } from '../tipos/job.js';
 
 const MAX_TENTATIVAS = 3;
+// Minutos sem terminar para um trabalho em "executando" ser considerado preso
+// (o executor caiu, foi desligado ou a maquina reiniciou no meio).
+const TRAVADO_MIN = Number(process.env.JOB_TRAVADO_MIN ?? 30);
+
+// Devolve a fila (ou marca como falhou, se ja esgotou as tentativas) os trabalhos
+// presos em "executando" ha mais de TRAVADO_MIN minutos. Retorna quantos mexeu.
+export async function recuperarTravados(minutos = TRAVADO_MIN): Promise<number> {
+  const { rows } = await pool.query<{ job_id: string; estado: string; skill_codigo: string }>(
+    `UPDATE maestro.job
+        SET estado = CASE WHEN tentativas >= $1 THEN 'falhou'::app.status_job ELSE 'pendente'::app.status_job END,
+            concluido_em = CASE WHEN tentativas >= $1 THEN now() ELSE NULL END
+      WHERE estado = 'executando'
+        AND iniciado_em < now() - make_interval(mins => $2)
+      RETURNING job_id, estado::text AS estado, skill_codigo`,
+    [MAX_TENTATIVAS, minutos],
+  );
+  for (const r of rows) {
+    await pool.query(
+      `INSERT INTO ops.auditoria (skill_codigo, entidade, entidade_id, acao, resultado, detalhe)
+       VALUES ($1, 'job', $2, 'recuperacao', $3, $4)`,
+      [r.skill_codigo, r.job_id, r.estado === 'falhou' ? 'falha' : 'sucesso',
+       JSON.stringify({ motivo: `preso em executando ha mais de ${minutos} min`, novo_estado: r.estado })],
+    );
+    logger.warn({ job_id: r.job_id, novo_estado: r.estado }, 'job preso recuperado');
+  }
+  return rows.length;
+}
 
 type JobRow = Pick<Job, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'> & { tentativas: number };
 
 export async function ciclo(): Promise<void> {
+  await recuperarTravados();
   const client = await pool.connect();
 
   try {

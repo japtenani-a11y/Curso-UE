@@ -35,10 +35,38 @@ import { executarJob } from './motor.js';
 import type { Job } from '../tipos/job.js';
 
 const MAX_TENTATIVAS = 3;
+// Minutos sem terminar para um trabalho em "executando" ser considerado preso
+// (o executor caiu, foi desligado ou a maquina reiniciou no meio).
+const TRAVADO_MIN = Number(process.env.JOB_TRAVADO_MIN ?? 30);
+
+// Devolve a fila (ou marca como falhou, se ja esgotou as tentativas) os trabalhos
+// presos em "executando" ha mais de TRAVADO_MIN minutos. Retorna quantos mexeu.
+export async function recuperarTravados(minutos = TRAVADO_MIN): Promise<number> {
+  const { rows } = await pool.query<{ job_id: string; estado: string; skill_codigo: string }>(
+    `UPDATE maestro.job
+        SET estado = CASE WHEN tentativas >= $1 THEN 'falhou'::app.status_job ELSE 'pendente'::app.status_job END,
+            concluido_em = CASE WHEN tentativas >= $1 THEN now() ELSE NULL END
+      WHERE estado = 'executando'
+        AND iniciado_em < now() - make_interval(mins => $2)
+      RETURNING job_id, estado::text AS estado, skill_codigo`,
+    [MAX_TENTATIVAS, minutos],
+  );
+  for (const r of rows) {
+    await pool.query(
+      `INSERT INTO ops.auditoria (skill_codigo, entidade, entidade_id, acao, resultado, detalhe)
+       VALUES ($1, 'job', $2, 'recuperacao', $3, $4)`,
+      [r.skill_codigo, r.job_id, r.estado === 'falhou' ? 'falha' : 'sucesso',
+       JSON.stringify({ motivo: `preso em executando ha mais de ${minutos} min`, novo_estado: r.estado })],
+    );
+    logger.warn({ job_id: r.job_id, novo_estado: r.estado }, 'job preso recuperado');
+  }
+  return rows.length;
+}
 
 type JobRow = Pick<Job, 'job_id' | 'tema_id' | 'fase' | 'skill_codigo' | 'payload'> & { tentativas: number };
 
 export async function ciclo(): Promise<void> {
+  await recuperarTravados();
   const client = await pool.connect();
 
   try {
@@ -252,6 +280,44 @@ export async function avaliarGates(job: Job): Promise<void> {
 }
 EOF
 
+mkdir -p "$RAIZ/executor/test"
+cat > "$RAIZ/executor/test/travados.test.ts" <<'EOF_tr'
+// Teste com banco: so roda se TESTE_MAESTRO_DATABASE_URL apontar para um banco DE TESTE
+// (nunca o de producao). Ex.: TESTE_MAESTRO_DATABASE_URL=postgresql://maestro_rw:SENHA@localhost/programa_teste
+import test from 'node:test';
+import assert from 'node:assert/strict';
+
+const URL_TESTE = process.env.TESTE_MAESTRO_DATABASE_URL;
+
+test('trabalho preso em executando volta para a fila ou falha', { skip: !URL_TESTE && 'sem TESTE_MAESTRO_DATABASE_URL' }, async () => {
+  process.env.MAESTRO_DATABASE_URL = URL_TESTE;
+  process.env.LOG_LEVEL = 'silent';
+  const { pool } = await import('../src/maestro/pool.js');
+  const { recuperarTravados } = await import('../src/maestro/ciclo.js');
+  const ins = async (tentativas: number, minutosAtras: number) => (await pool.query<{ job_id: string }>(
+    `INSERT INTO maestro.job (fase, skill_codigo, estado, tentativas, iniciado_em, prioridade)
+     SELECT 'teste_travado', skill_codigo, 'executando', $1, now() - make_interval(mins => $2), 9
+       FROM (SELECT DISTINCT skill_codigo FROM conteudo.prompt ORDER BY 1 LIMIT 1) s RETURNING job_id`,
+    [tentativas, minutosAtras])).rows[0]!.job_id;
+  const preso = await ins(1, 120);
+  const esgotado = await ins(3, 120);
+  const recente = await ins(1, 1);
+  try {
+    const n = await recuperarTravados(30);
+    assert.ok(n >= 2);
+    const estado = async (id: string) => (await pool.query<{ estado: string }>(
+      `SELECT estado::text AS estado FROM maestro.job WHERE job_id = $1`, [id])).rows[0]!.estado;
+    assert.equal(await estado(preso), 'pendente');
+    assert.equal(await estado(esgotado), 'falhou');
+    assert.equal(await estado(recente), 'executando');
+  } finally {
+    // o papel maestro_rw nao apaga: os trabalhos de teste ficam como cancelados (fase 'teste_travado')
+    await pool.query(`UPDATE maestro.job SET estado = 'cancelado' WHERE job_id = ANY($1::bigint[])`, [[preso, esgotado, recente]]);
+    await pool.end();
+  }
+});
+EOF_tr
+
 # backoff.ts deixou de ser gerado (faxina 01/12/2026): nenhum arquivo o usava;
 # a nova tentativa acontece no ciclo seguinte do executor.
 
@@ -264,18 +330,22 @@ const intervalo = Number(process.env.INTERVALO_POLL_MS ?? 5000);
 logger.info({ intervalo }, 'executor iniciado');
 
 let rodando = true;
+let acordar: (() => void) | null = null;
 
-process.on('SIGINT', () => {
-  logger.info('SIGINT recebido, encerrando');
+// Ao receber o sinal de parada, deixa o trabalho atual terminar e so entao sai.
+// Se o processo for morto a forca, o trabalho fica em "executando" e o
+// recuperarTravados() o devolve a fila no proximo inicio.
+function parar(sinal: string): void {
+  if (!rodando) {
+    logger.warn({ sinal }, 'segundo sinal recebido, saindo agora');
+    process.exit(1);
+  }
+  logger.info({ sinal }, 'sinal recebido: termina o trabalho atual e encerra');
   rodando = false;
-  process.exit(0);
-});
-
-process.on('SIGTERM', () => {
-  logger.info('SIGTERM recebido, encerrando');
-  rodando = false;
-  process.exit(0);
-});
+  acordar?.();
+}
+process.on('SIGINT', () => parar('SIGINT'));
+process.on('SIGTERM', () => parar('SIGTERM'));
 
 async function loop(): Promise<void> {
   while (rodando) {
@@ -284,8 +354,12 @@ async function loop(): Promise<void> {
     } catch (err) {
       logger.error({ err }, 'erro no ciclo');
     }
-    await new Promise((r) => setTimeout(r, intervalo));
+    if (!rodando) break;
+    await new Promise<void>((r) => { acordar = r; setTimeout(r, intervalo); });
+    acordar = null;
   }
+  logger.info('executor encerrado');
+  process.exit(0);
 }
 
 void loop();

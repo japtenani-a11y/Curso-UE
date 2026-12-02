@@ -6,18 +6,22 @@ const intervalo = Number(process.env.INTERVALO_POLL_MS ?? 5000);
 logger.info({ intervalo }, 'executor iniciado');
 
 let rodando = true;
+let acordar: (() => void) | null = null;
 
-process.on('SIGINT', () => {
-  logger.info('SIGINT recebido, encerrando');
+// Ao receber o sinal de parada, deixa o trabalho atual terminar e so entao sai.
+// Se o processo for morto a forca, o trabalho fica em "executando" e o
+// recuperarTravados() o devolve a fila no proximo inicio.
+function parar(sinal: string): void {
+  if (!rodando) {
+    logger.warn({ sinal }, 'segundo sinal recebido, saindo agora');
+    process.exit(1);
+  }
+  logger.info({ sinal }, 'sinal recebido: termina o trabalho atual e encerra');
   rodando = false;
-  process.exit(0);
-});
-
-process.on('SIGTERM', () => {
-  logger.info('SIGTERM recebido, encerrando');
-  rodando = false;
-  process.exit(0);
-});
+  acordar?.();
+}
+process.on('SIGINT', () => parar('SIGINT'));
+process.on('SIGTERM', () => parar('SIGTERM'));
 
 async function loop(): Promise<void> {
   while (rodando) {
@@ -26,8 +30,12 @@ async function loop(): Promise<void> {
     } catch (err) {
       logger.error({ err }, 'erro no ciclo');
     }
-    await new Promise((r) => setTimeout(r, intervalo));
+    if (!rodando) break;
+    await new Promise<void>((r) => { acordar = r; setTimeout(r, intervalo); });
+    acordar = null;
   }
+  logger.info('executor encerrado');
+  process.exit(0);
 }
 
 void loop();
