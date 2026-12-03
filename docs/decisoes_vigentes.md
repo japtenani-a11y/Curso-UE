@@ -80,5 +80,6 @@ Como usar:
 |---|---|---|
 | T001 | 19/11/2026 | Acionamento máximo pelos 8 critérios do ACS; parcial pelos critérios publicados (G15 a G18). Equipe do máximo: centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência; parcial: medicina de emergência, trauma e quem mais for necessário. |
 | T001 | 19/11/2026 | Ficha 1 mantida como "ficha proposta HC-FMRP". Afirmações G16 a G18 sem trecho literal. |
+| T001 | 30/11/2026 | Horário de chegada do cirurgião do trauma à sala: hoje não é anotado; considerar igual ao horário de entrada do paciente na sala (resposta 12.24). O indicador "cirurgião à beira do leito em até 15 minutos no acionamento máximo" sai do guia e é substituído por "cirurgião avisado antes da chegada do paciente", com o horário do aviso tirado da central de bips. |
 | T002 | 19/11/2026 | Rocurônio 1,2 mg/kg ou mais e videolaringoscópio como primeira escolha. No máximo 3 tentativas por operador. Cricotireoidostomia cirúrgica não abaixo de 12 anos (resgate por agulha), com base no Mattox. |
 | T002 | 19/11/2026 | Na via aérea difícil prevista, a primeira tentativa é do R3; o anestesista é avisado logo após a primeira falha. Sem detector colorimétrico na sala: até o capnógrafo chegar, ultrassom somado à ausculta. |
