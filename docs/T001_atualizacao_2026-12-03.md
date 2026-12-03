@@ -11,7 +11,7 @@ Nova versão do T001, em rascunho, pela reorganização aprovada em 03/12/2026 (
 
 - 35 afirmações do ATLS 11, com capítulo e página do PDF da tradução: capítulo 11, trauma pediátrico (D105 a D119); capítulo 13, trauma na gestante (D120 a D137); capítulo 2, equipe (D138, D139).
 - 5 afirmações de artigos já guardados no tema, com o trecho literal conferido no texto: critérios de sinais vitais na criança, coorte de registro, JAMA Network Open 2024 (A60); revisão sobre liderança e trabalho em equipe, West J Emerg Med 2016 (A61 a A64).
-- 1 decisão da coordenação: P23, aviso ao cirurgião antes da chegada (30/11/2026).
+- Decisões da coordenação: P23, aviso ao cirurgião antes da chegada (30/11/2026); P24 a P30, adaptação local da criança e da gestante (03/12/2026). Mais D140 do ATLS 11 (frequência cardíaca fetal por ultrassom ou Doppler).
 - Buscas complementares no PubMed de 03/12/2026: criança e gestante (132 registros) e liderança (88), em `docs/BUSCAS_PUBMED_150_temas.txt`.
 
 ## O que mudou nas peças
@@ -38,7 +38,7 @@ T1-Graduação-5, T1-R1-5, T2-R1-7, T3-Graduação-8, T3-R2-8, T4-R2-8, T4-R+-8,
 
 ## Pendências
 
-- Perguntas de adaptação local 13.1 a 13.8 (`conteudo/T001/perguntas_coordenacao.md`).
+- Adaptação local da criança e da gestante respondida pela coordenação em 03/12 (P24 a P30, `conteudo/T001/respostas_coordenacao.md`). Ficam como recursos a resolver na implantação: cardiotocógrafo para a monitorização fetal de 6 horas e imunoglobulina anti-Rh e Kleihauer-Betke disponíveis 24 horas.
 - Gerar de novo o áudio do podcast depois de publicar o roteiro.
 - As questões antigas do T001 com pistas de tamanho e de termo absoluto continuam como estavam (decisão pendente desde 24/11).
 

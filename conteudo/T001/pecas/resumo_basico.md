@@ -43,7 +43,7 @@ A ordem xABCDE vale para as duas; mudam a fisiologia e alguns gestos.
 - A partir da 18ª semana, deitada de costas, o útero comprime a cava e o débito cardíaco cai até 30% [D123]. Desloque o útero com a mão para a esquerda; sem mãos livres e com a coluna protegida, incline a prancha 15 a 30 graus para a esquerda [D124].
 - Ela pode perder 1.200 a 1.500 mL sem sinais, e o feto já sofre [D120]. Transfusão maciça cedo, de preferência com O negativo, e vasopressor não é primeira linha [D129, D130]. Acesso acima do diafragma; intraósseo no úmero [D128].
 - A via aérea é difícil por definição: intubação cedo, pelo mais qualificado, tubo 6 ou 7 [D125]. No fim da gestação, PaCO2 de 40 mmHg é sinal de alerta [D126]. O dreno torácico vai mais alto, no segundo ou terceiro espaço intercostal [D127].
-- A obstetrícia é avisada junto com a equipe de trauma acima de 20 semanas [D131]; o FAST fetal não atrasa a mãe instável [D132]. Rh negativo: imunoglobulina anti-Rh em até 72 horas, mesmo com Kleihauer-Betke negativo [D134]. Monitorização fetal por pelo menos 6 horas [D133]. Pergunte por violência do parceiro [D136].
+- A obstetrícia é avisada junto com a equipe de trauma acima de 20 semanas [D131]; na UE, em toda gestante [P26]; o FAST fetal não atrasa a mãe instável [D132]. Rh negativo: imunoglobulina anti-Rh em até 72 horas, mesmo com Kleihauer-Betke negativo [D134]. Monitorização fetal por pelo menos 6 horas [D133]; sem cardiotocógrafo, a frequência cardíaca fetal é medida por ultrassom ou Doppler [D140, P27]. Pergunte por violência do parceiro [D136].
 
 ## A equipe
 

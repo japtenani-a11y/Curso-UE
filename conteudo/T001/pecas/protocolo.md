@@ -4,7 +4,7 @@
 
 Diretriz clínica, fluxo de atendimento e regulação, qualidade e segurança do paciente.
 
-Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (UE-HCFMRP), com a adaptação local preenchida pela coordenação em 19/11/2026.
+Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (UE-HCFMRP), com a adaptação local preenchida pela coordenação em 19/11/2026 e 03/12/2026.
 
 > RASCUNHO para revisão (versão 2.5, 03/12/2026). Guia do curso CUT, adaptável a cada serviço. A força e a certeza de cada recomendação são propostas do grupo de elaboração e precisam ser conferidas pelos revisores contra a graduação publicada nas diretrizes de origem.
 
@@ -12,7 +12,7 @@ Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculda
 
 **Pergunta clínica.** Como organizar e conduzir os primeiros minutos do atendimento ao traumatizado na sala de trauma para identificar e tratar primeiro o que mata primeiro [D1], de forma padronizada e registrada.
 
-**Incluídos.** Toda vítima de trauma admitida na sala de trauma (sala vermelha), por qualquer mecanismo, com ou sem aviso prévio do atendimento pré-hospitalar. Criança e gestante entram na avaliação primária, com as adaptações da recomendação 13; depois dela, seguem T121 (trauma na criança) e T119 (trauma na gestante).
+**Incluídos.** Toda vítima de trauma admitida na sala de trauma (sala vermelha), por qualquer mecanismo, com ou sem aviso prévio do atendimento pré-hospitalar. Criança (atendida na sala própria da pediatria [P24]) e gestante entram na avaliação primária, com as adaptações da recomendação 13; depois dela, seguem T121 (trauma na criança) e T119 (trauma na gestante).
 
 **Fora desta diretriz** (seguem a diretriz do próprio tema, a partir da avaliação primária):
 - idoso e anticoagulado: ver T007;
@@ -112,10 +112,10 @@ Na prática: reexame completo e revisão das imagens em até 24 horas [D30].
 
 **Recomendação 13.** Na criança e na gestante, seguir a mesma sequência xABCDE, com as adaptações de fisiologia e de técnica de cada uma.
 Força: forte | Certeza: baixa
-Origem: adotada do ATLS 11 [D105 a D137]; critérios de sinais vitais da criança com dado de registro [A60].
+Origem: adotada do ATLS 11 [D105 a D140]; critérios de sinais vitais da criança com dado de registro [A60]; pontos locais por decisão da coordenação [P24 a P30].
 Justificativa: na criança, a hipóxia é a causa mais comum de morte evitável [D105] e a pressão cai tarde [D109, D110]; na gestante, o útero comprime a cava a partir da 18ª semana [D123], e tratar a mãe é tratar o feto [D122].
-Na prática: **Criança:** peso pelos pais, pela fita de reanimação ou por (2 × idade) + 10 [D112]; coxim sob o tronco [D106]; bolsa-máscara pediátrica abaixo de 30 kg [D117]; intubação pelo mais experiente [D107]; taquicardia e perfusão valem mais que a pressão [D108]; 20 mL/kg de cristaloide e, sem resposta sustentada, 10 mL/kg de hemácias ou sangue total, ou sangue desde o início se estiver na sala [D113, D114]; transfusão maciça pediátrica com 10 a 20 mL/kg de cada componente [D115]; intraósseo na tíbia proximal [D116]; atenção a sinais de maus-tratos [D118]. Quem é chamado e o material pediátrico da sala: adaptação local, perguntas 13.1 a 13.3. **Gestante:** mãe primeiro, feto antes da avaliação secundária [D121]; útero deslocado com a mão para a esquerda, ou prancha inclinada 15 a 30 graus [D124]; via aérea difícil prevista, intubação cedo pelo mais qualificado, tubo 6 ou 7 [D125]; dreno torácico no segundo ou terceiro espaço [D127]; acesso acima do diafragma [D128]; transfusão maciça cedo, O negativo de preferência, sem vasopressor como primeira linha [D129, D130]; obstetrícia avisada junto com a equipe acima de 20 semanas [D131]; monitorização fetal por 6 horas [D133]; imunoglobulina anti-Rh na Rh negativo em até 72 horas [D134]; cesárea ressuscitativa na parada sem retorno após 5 minutos com útero na altura do umbigo ou acima [D135]. Quem é chamado, onde a gestante fica monitorada e quem faz a cesárea ressuscitativa: adaptação local, perguntas 13.4 a 13.8.
-Divergência: sem divergência entre as fontes do tema; não se sabe se o ácido tranexâmico reduz a mortalidade da gestante [D137].
+Na prática: **Criança:** peso pelos pais, pela fita de reanimação ou por (2 × idade) + 10 [D112]; coxim sob o tronco [D106]; bolsa-máscara pediátrica abaixo de 30 kg [D117]; intubação pelo mais experiente [D107]; taquicardia e perfusão valem mais que a pressão [D108]; 20 mL/kg de cristaloide e, sem resposta sustentada, 10 mL/kg de hemácias ou sangue total, ou sangue desde o início se estiver na sala [D113, D114]; transfusão maciça pediátrica com 10 a 20 mL/kg de cada componente [D115]; intraósseo na tíbia proximal [D116]; atenção a sinais de maus-tratos [D118]. Na UE, a criança é atendida em sala própria da pediatria, com o pediatra junto e a UTI pediátrica de retaguarda; a sala tem o material pediátrico [P24]. Sem protocolo pediátrico, a transfusão maciça segue o do adulto, com volumes por peso [P25]. **Gestante:** mãe primeiro, feto antes da avaliação secundária [D121]; útero deslocado com a mão para a esquerda, ou prancha inclinada 15 a 30 graus [D124]; via aérea difícil prevista, intubação cedo pelo mais qualificado, tubo 6 ou 7 [D125]; dreno torácico no segundo ou terceiro espaço [D127]; acesso acima do diafragma [D128]; transfusão maciça cedo, O negativo de preferência (disponível na UE [P29]), sem vasopressor como primeira linha [D129, D130]; obstetrícia, presencial na UE, avisada junto com a equipe de trauma em toda gestante [P26]; monitorização fetal por 6 horas [D133]: na UE, a gestante fica na sala de urgência e não há cardiotocógrafo [P27], então a frequência cardíaca fetal é medida por ultrassom ou Doppler [D140]; imunoglobulina anti-Rh na Rh negativo em até 72 horas, prescrita pela ginecologia e obstetrícia [D134, P28]; cesárea ressuscitativa na parada sem retorno após 5 minutos com útero na altura do umbigo ou acima [D135]. Na UE, a cesárea ressuscitativa é feita pelo cirurgião do trauma e pelo obstetra juntos, com a caixa de toracotomia de reanimação; se houver tempo, no centro cirúrgico [P30].
+Divergência: o ATLS 11 sugere avisar a obstetrícia a partir de 20 semanas [D131]; na UE, o aviso é em toda gestante (decisão da coordenação) [P26]. Não se sabe se o ácido tranexâmico reduz a mortalidade da gestante [D137].
 
 ## Fluxograma
 
@@ -265,8 +265,8 @@ Preenchida para a UE-HCFMRP pela coordenação em 19/11/2026. Outro serviço que
 | Acionamento máximo | Critérios do guia aceitos pela coordenação. Chama centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência |
 | Acionamento parcial | Critérios do guia aceitos pela coordenação. Chama medicina de emergência, cirurgia do trauma e quem mais for necessário para o caso |
 | Chegada do cirurgião | Não há registro do horário; considera-se igual ao horário de entrada do paciente na sala. O indicador é o aviso ao cirurgião antes da chegada, com o horário tirado da central de bips (decisão da coordenação de 30/11/2026) [P23] |
-| Criança (R13) | A definir pela coordenação: perguntas 13.1 a 13.3 |
-| Gestante (R13) | A definir pela coordenação: perguntas 13.4 a 13.8 |
+| Criança (R13) | Atendida em sala própria da pediatria, com o pediatra junto; UTI pediátrica de retaguarda; material pediátrico na sala; transfusão maciça pelo protocolo do adulto, por peso [P24, P25] |
+| Gestante (R13) | Obstetrícia presencial, avisada junto com a equipe de trauma em toda gestante; monitorização na sala de urgência, sem cardiotocógrafo; anti-Rh e Kleihauer-Betke sem disponibilidade 24 horas, anti-Rh prescrita pela ginecologia e obstetrícia; O negativo disponível; cesárea ressuscitativa por cirurgião do trauma e obstetra, com a caixa de toracotomia, ou no centro cirúrgico se houver tempo [P26 a P30] |
 | Aviso prévio | NIR informa o paciente regulado e o tempo previsto de chegada; bip para a equipe de trauma na regulação e na chegada |
 | Entrada | Central de regulação de urgência, CROSS e contato direto |
 | Vagas de UTI, centro cirúrgico e enfermaria | NIR, em sistema próprio; UTI pela ficha de pedido de UTI, com critérios de priorização, selecionada pelo NIR com o intensivista |
@@ -481,13 +481,14 @@ A cirurgia de urgência e trauma conduz a validação. As demais equipes validam
 - A recomendação 3 (via aérea primeiro na obstrução ou hipóxia grave) não tem trecho do ATLS 11 citável: a tradução disponível é automática e o texto em duas colunas sai embaralhado nesse ponto. A ancoragem fica no consenso de 2025 [G4].
 - O protocolo de imagem do serviço ainda está em validação [P1], e a meta de porta-tomografia está pendente [P14].
 - Critérios de admissão na UTI sem fonte carregada: precisam ser validados com a UTI.
-- A recomendação 13 se apoia no ATLS 11, em tradução automática, sem diretriz específica de criança ou gestante carregada; os pontos locais aguardam as perguntas 13.1 a 13.8.
+- A recomendação 13 se apoia no ATLS 11, em tradução automática, sem diretriz específica de criança ou gestante carregada.
+- Sem cardiotocógrafo na UE, a monitorização fetal eletrônica de 6 horas que o ATLS 11 indica não é feita [D133, P27]; a imunoglobulina anti-Rh e o Kleihauer-Betke não ficam disponíveis 24 horas [P28]. Os dois são recursos a resolver na implantação.
 - **Perguntas para pesquisa:** o efeito do briefing com funções definidas sobre o tempo até a intervenção no serviço; a adesão à avaliação terciária e o número de lesões não identificadas antes e depois da diretriz; o desempenho do escore ABC contra o julgamento do líder no acionamento da transfusão maciça.
 
 ## Revisão
 
 - Situação: proposta; entregue à diretoria em [data]; validação pelas equipes: a iniciar; adoção pelo serviço: pendente.
-- Versão 2.5, 03/12/2026: escopo ampliado à criança e à gestante na avaliação primária (recomendação 13, a partir do ATLS 11) e à liderança da equipe (estilo diretivo ou que delega); indicador de chegada do cirurgião trocado pelo aviso antes da chegada (decisão de 30/11/2026); indicador de imunoglobulina anti-Rh; obstetrícia e pediatria entre as equipes de validação.
+- Versão 2.5, 03/12/2026: adaptação local da criança e da gestante preenchida pela coordenação; escopo ampliado à criança e à gestante na avaliação primária (recomendação 13, a partir do ATLS 11) e à liderança da equipe (estilo diretivo ou que delega); indicador de chegada do cirurgião trocado pelo aviso antes da chegada (decisão de 30/11/2026); indicador de imunoglobulina anti-Rh; obstetrícia e pediatria entre as equipes de validação.
 - Versão 2.4, 19/11/2026: execução passo a passo da implantação estendida do nível 0 ao nível 5, com a manutenção do nível 5.
 - Versão 2.3, 19/11/2026: conferida contra o ATLS 11 (xABCDE no lugar de CAB, torniquete, cristaloide, ácido tranexâmico, índice de choque, cinta e intraósseo); critérios de acionamento da equipe de trauma em níveis, a partir dos padrões de 2022 do ACS, com dois indicadores novos; Ficha 1 tratada como proposta ainda não implantada; transfusão maciça sem citar outros serviços.
 - Versões 2.0 e 2.1, 19/11/2026: reescrita no padrão de diretriz clínica e ampliação para guia de atendimento; a versão anterior fica arquivada pela coordenação do curso.

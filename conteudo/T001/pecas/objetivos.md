@@ -43,7 +43,7 @@ Cada objetivo tem verbo observável, condição (em que situação o aluno mostr
 4. (R) **Justificar** a indicação de TC de corpo inteiro [A48, A49, P2], em caso escrito, citando o resultado do ensaio randomizado e o grupo de critérios do protocolo que se aplica.
 5. (A) **Conduzir** o debriefing da equipe [A18, D73] após atendimento real ou simulado, em formato não punitivo, com pelo menos um ponto de melhoria acordado.
 6. (R, aula) **Decidir** o momento da intubação no paciente exsanguinante [D47, G1, G7], na discussão do caso, pesando o risco de colapso na indução e dizendo quando a via aérea continua em primeiro lugar.
-7. (H) **Adaptar** os procedimentos da avaliação primária à criança e à gestante [D106, D107, D116, D125, D127, D131], em simulação, dizendo a adaptação antes de fazer: coxim sob o tronco e intraósseo na tíbia na criança; via aérea difícil prevista, dreno no segundo ou terceiro espaço e obstetrícia avisada na gestante.
+7. (H) **Adaptar** os procedimentos da avaliação primária à criança e à gestante [D106, D107, D116, D125, D127, D131], em simulação, dizendo a adaptação antes de fazer: coxim sob o tronco e intraósseo na tíbia na criança; via aérea difícil prevista, dreno no segundo ou terceiro espaço e obstetrícia avisada em toda gestante (decisão da coordenação [P26]).
 8. (A) **Ajustar** o estilo de liderança à gravidade do paciente e à experiência da equipe [A61, D138], em simulação, dirigindo quando o caso é grave ou a equipe inexperiente e delegando com supervisão nos demais.
 
 ## R+ (R4 a R6, egressos e preceptores)

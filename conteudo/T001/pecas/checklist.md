@@ -4,7 +4,7 @@ Para uso à beira do leito. Derivado das recomendações fortes do guia de atend
 
 **Antes da chegada**
 - [ ] Acionar a equipe no nível certo pelos critérios escritos; no acionamento máximo, avisar o cirurgião do trauma antes da chegada (R1) [G13, P23]
-- [ ] Se gestante de 20 semanas ou mais: avisar a obstetrícia junto com a equipe de trauma (R13) [D131]
+- [ ] Se gestante, em qualquer idade gestacional: avisar a obstetrícia junto com a equipe de trauma (R13; decisão da coordenação) [P26]
 - [ ] Definir o líder e distribuir as posições A, B e C (R1) [A21, P18]
 - [ ] Combinar o plano B em voz alta [D71]
 - [ ] Aquecer a sala [A36]

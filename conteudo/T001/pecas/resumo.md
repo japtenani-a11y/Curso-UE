@@ -32,7 +32,7 @@ O objetivo é identificar e tratar rapidamente o que ameaça a vida [D1], e a fi
 10. Destino: instável vai ao controle do sangramento, não à tomografia [D52, D40].
 11. Secundária com AMPLA; terciária depois [D21, D31].
 12. Criança: peso pelos pais ou pela fita; coxim sob o tronco; 20 mL/kg de cristaloide e, sem resposta, 10 mL/kg de hemácias ou sangue total; intraósseo na tíbia proximal [D106, D112, D113, D116].
-13. Gestante: útero para a esquerda; acesso acima do diafragma; transfusão maciça cedo, sem vasopressor de primeira linha; obstetrícia avisada acima de 20 semanas; dreno no segundo ou terceiro espaço; anti-Rh na Rh negativo [D124, D127, D128, D129, D131, D134].
+13. Gestante: útero para a esquerda; acesso acima do diafragma; transfusão maciça cedo, sem vasopressor de primeira linha; obstetrícia avisada junto com a equipe (na UE, em toda gestante [P26]); dreno no segundo ou terceiro espaço; anti-Rh na Rh negativo [D124, D127, D128, D129, D131, D134].
 
 ## 4. O que dá errado
 
