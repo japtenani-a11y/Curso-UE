@@ -1,6 +1,6 @@
 # CUT · Decisões vigentes da coordenação
 
-Fonte única das decisões que valem para todos os agentes, skills e conversas. Atualizado em 24/11/2026.
+Fonte única das decisões que valem para todos os agentes, skills e conversas. Atualizado em 03/12/2026.
 
 Como usar:
 - Leia este arquivo antes de trabalhar. Ele fica em `referencia/decisoes_vigentes.md` na pasta CUT_coordenacao (a ponte copia do repositório a cada rodada) e em `docs/decisoes_vigentes.md` no repositório.
@@ -20,6 +20,9 @@ Como usar:
 | — | Não reproduzir a tabela de códigos AIS. Texto integral de livro ou artigo não vai para o GitHub. |
 | 19/11/2026 | Códigos de tema seguem a renumeração de 19/11/2026 (`renumeracao_temas_2026-11-19.csv`). Código antigo é erro a corrigir. |
 | 19/11/2026 | Programa: 150 temas em 32 módulos; 39 nucleares, com aula em 2027 e 2028 (trocas T029/T017, T007/T041, T069/T010, T050/T030 aprovadas). |
+| 03/12/2026 | O programa de Cirurgia do Trauma do HC-FMRP tem 2 anos (R4 e R5). O perfil R+ do CUT corresponde ao R4 e ao R5. |
+| 03/12/2026 | Prevenção do trauma fica fora do curso. |
+| 03/12/2026 | Referência curricular: matriz CNRM de Cirurgia Geral (Res. 48/2018), matriz CNRM de Cirurgia do Trauma (Res. 11/2022), edital do título de Cirurgia Geral do CBC e edital da área de atuação em Cirurgia do Trauma (CBC, SBAIT, AMB). Cruzamento no doc "CUT · Cruzamento com as matrizes de residência". |
 
 ## Fontes
 
@@ -39,6 +42,7 @@ Como usar:
 | 16/11/2026 | Antes da aula: toda a teoria de base. Aula: não repete a teoria; aprofunda em caso com pontos de decisão, técnica do procedimento central, anatomia cirúrgica e complicações. Depois da aula: consolida e leva ao plantão. |
 | — | Prazos: produção pronta 6 semanas antes da aula; revisão concluída 3 semanas antes; pré-teste 1 abre 15 dias antes. |
 | 24/11/2026 | Encontro de 60 minutos: aula do residente 20, caso 15, votação 10, síntese do R+ 5, fechamento do preceptor 5. |
+| 03/12/2026 | Ao produzir cada tema, conferir contra o texto se ele cobre os itens das matrizes atribuídos a ele no cruzamento. |
 | — | Podcast: voz sintética local, declarada no áudio e na página; nunca imitar voz de pessoa real. |
 
 ## Guia de atendimento (peça protocolo)
@@ -58,6 +62,7 @@ Como usar:
 | 24/11/2026 | A correta não se destaca: quem marcar sempre a alternativa mais longa não pode acertar mais que 30% do banco; correta até 15% maior que a média das erradas; termo absoluto (sempre, nunca, apenas, só) não aparece só nas erradas. O importador avisa. |
 | 19/11/2026 | Letra certa sorteada em cada teste, as cinco letras em quantidades iguais, sem sequência repetida entre perfis. |
 | 19/11/2026 | Cada explicação de alternativa errada nomeia o erro e diz o que a fonte afirma. |
+| 03/12/2026 | Perfis ligados à matriz: R1, R2 e R3 aos itens de Cirurgia Geral do mesmo ano (Res. CNRM 48/2018); R+ aos itens da matriz de Cirurgia do Trauma (Res. CNRM 11/2022). |
 
 ## Plataforma
 
