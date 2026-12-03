@@ -157,7 +157,7 @@ O limite de 3 tentativas não obriga a tentar três vezes: cada tentativa aument
 
 **Um pouco de história.** A operação foi condenada por Jackson em 1921. Brantigan e Grow reabriram a discussão em 1976, com 655 pacientes e 6,1% de complicações [H1].
 
-**Criança.** A idade mínima é controversa: as referências vão de 5 a 12 anos [D92]. A regra do curso, decidida pela coordenação, é a do Mattox: a cricotireoidostomia cirúrgica é contraindicada abaixo de 12 anos [D8], e o resgate de escolha nessa faixa é a cricotireoidostomia por agulha [D62]. Outras fontes trazem 10 anos [D7] ou 6 anos como contraindicação relativa [A25]. A via aérea pediátrica é tratada em tema próprio.
+**Criança.** A idade mínima é controversa: as referências vão de 5 a 12 anos [D92]. A regra do curso, decidida pela coordenação, é a do Mattox: a cricotireoidostomia cirúrgica é contraindicada abaixo de 12 anos [D8], e o resgate de escolha nessa faixa é a cricotireoidostomia por agulha [D62]. Outras fontes trazem 10 anos [D7] ou 6 anos como contraindicação relativa [A25]. A via aérea pediátrica é tratada em tema próprio. Na UE, a criança segue o mesmo fluxo do adulto para quem intuba, com o pediatra no lugar do emergencista (decisão da coordenação) [P2].
 
 ## 10. Situações que mudam o plano
 
@@ -168,6 +168,8 @@ O limite de 3 tentativas não obriga a tentar três vezes: cada tentativa aument
 **Lesão inalatória.** Edema supraglótico indica intubação, mesmo leve, porque a progressão pode ser rápida e oculta [D38]. Em coorte japonesa, a avaliação endoscópica flexível teve papel central e pode evitar intubações desnecessárias [A8]. As duas ideias se completam: olhar a via aérea decide melhor do que os sintomas isolados. O tratamento fica no T077.
 
 **Depois do resgate.** A via aérea de emergência precisa de destino definido. No politrauma, a traqueostomia antes de 10 dias pode ter pouco ou nenhum efeito sobre a mortalidade em comparação com a tardia, com evidência muito incerta [A9]. A técnica fica no T099.
+
+**Gestante.** O fluxo é o mesmo do adulto (decisão da coordenação) [P1]; mudam a anatomia e a reserva. Hiperemia e edema tornam a intubação mais difícil [D103], e o ATLS 11 trata toda via aérea da gestante como difícil, com intubação cedo e tubo 6 ou 7 [D104]. Ela dessatura mais depressa [D105]: pré-oxigenação completa e SpO2 de 95% ou mais [D107]. No fim da gestação, a PaCO2 normal fica perto de 30 mmHg; 40 mmHg é sinal de alerta [D106].
 
 **Toracotomia de emergência.** A via aérea disputa espaço com o tórax aberto. Revisão narrativa recomenda que o operador mais experiente intube, de preferência com videolaringoscópio [A38]. A técnica da toracotomia fica no T019.
 

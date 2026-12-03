@@ -1,4 +1,4 @@
-> RASCUNHO para revisão (versão 1.1, 19/11/2026). Guia do curso CUT, adaptável a cada serviço. A força e a certeza de cada recomendação são propostas do grupo de elaboração e precisam ser conferidas pelos revisores contra a graduação publicada em cada diretriz de origem.
+> RASCUNHO para revisão (versão 1.2, 03/12/2026). Guia do curso CUT, adaptável a cada serviço. A força e a certeza de cada recomendação são propostas do grupo de elaboração e precisam ser conferidas pelos revisores contra a graduação publicada em cada diretriz de origem.
 
 # T002 — Proposta de guia de atendimento: via aérea definitiva no traumatizado na sala de trauma
 
@@ -16,7 +16,7 @@ Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculda
 
 **Fora desta diretriz** (seguem o tema próprio, a partir do que este guia define):
 - avaliação inicial e acionamento da equipe: T001;
-- criança: T121 e T108 (este guia só define o limite de idade da cricotireoidostomia cirúrgica);
+- criança: T121 e T108 (este guia define só quem intuba, pelo mesmo fluxo do adulto, e o limite de idade da cricotireoidostomia cirúrgica);
 - lesão cervical penetrante e de estruturas aerodigestivas: T044;
 - trauma de face: T043; lesão inalatória: T077;
 - TCE grave, metas de PIC e PPC: T040;
@@ -249,6 +249,8 @@ Para a UE-HCFMRP, com as respostas da coordenação de 19/11/2026. Outro serviç
 | Ponto | UE-HCFMRP hoje | Proposta do curso |
 |---|---|---|
 | Quem intuba | Residente da emergência ou da cirurgia, em rodízio, na primeira tentativa; chefe da emergência ou da cirurgia da segunda em diante | Na via aérea difícil prevista (sangue ou deformidade da face, edema, lesão inalatória, choque com índice acima de 0,8, obesidade, LEMON positivo), a primeira tentativa é do R3, residente mais experiente da sala [D81, D9]; na via aérea prevista sem dificuldade, segue o rodízio, com o chefe na sala; da segunda tentativa em diante, o chefe (decisão da coordenação de 19/11/2026) |
+| Criança | Mesmo fluxo do adulto, com o pediatra no lugar do emergencista; atendida na sala própria da pediatria (decisão da coordenação de 03/12/2026) [P2] | — |
+| Gestante | Mesmo fluxo do adulto; o guia só aponta as diferenças da gestação (decisão da coordenação de 03/12/2026) [P1] | — |
 | Quem faz a cricotireoidostomia | Equipe de cirurgia (residente e preceptor) | Mantida; o cirurgião que fará o pescoço participa da pausa pré-intubação (R1) |
 | Anestesiologia | 24 horas no centro cirúrgico; chamada por telefone depois que os chefes da emergência e do trauma não conseguem | Na via aérea difícil prevista (a da primeira tentativa pelo R3), o anestesista é avisado logo após a primeira falha, sem mudar quem intuba (decisão da coordenação de 19/11/2026) |
 | Material na sala 24 horas | Videolaringoscópio (diversas marcas), bougie, máscara laríngea e ultrassom: sim. I-gel, capnógrafo em forma de onda e endoscópio flexível: não disponíveis para a sala | Capnógrafo em forma de onda na sala como requisito do nível 1 (R8); hoje não há detector colorimétrico, e a confirmação é por ausculta e saturação |
@@ -357,7 +359,8 @@ Proposta do curso para a UE-HCFMRP, em substituição ao checklist atual. Preenc
 - **Trauma de face com sangue que não se aspira:** a via cirúrgica pode vir já após a primeira falha [G7]; T043.
 - **TCE grave:** metas de PIC e PPC no T040; aqui, eucapnia e normoxia depois do tubo [A34].
 - **Toracotomia de reanimação:** o operador mais experiente intuba, de preferência com videolaringoscópio [A38]; T019.
-- **Criança:** limite de 12 anos para a via cirúrgica [D8]; T121.
+- **Gestante:** mesmo fluxo do adulto, inclusive quem intuba e quando chamar o anestesista (decisão da coordenação) [P1]. Diferenças da gestação: hiperemia e edema tornam a intubação mais difícil [D103], e o ATLS 11 trata toda via aérea da gestante como difícil, com intubação cedo e tubo 6 ou 7 [D104]; ela dessatura mais depressa [D105]; manter SpO2 de 95% ou mais [D107]; no fim da gestação, PaCO2 de 40 mmHg é sinal de alerta [D106]. Resto no T001 (recomendação 13) e no T119.
+- **Criança:** mesmo fluxo do adulto, com o pediatra no lugar do emergencista (decisão da coordenação) [P2]; o ATLS 11 indica o médico mais experiente disponível [D108]. Limite de 12 anos para a via cirúrgica [D8]; T121.
 
 ## Base legal e ética
 
@@ -405,7 +408,7 @@ Proposta do curso para a UE-HCFMRP, em substituição ao checklist atual. Preenc
 
 **Livros-texto**
 
-8\. AMERICAN COLLEGE OF SURGEONS. Committee on Trauma. **ATLS: Advanced Trauma Life Support**. 11. ed., tradução para o português. Chicago: American College of Surgeons, 2026. Tradução automática. Capítulo citado: 4 (avaliação e manejo das vias aéreas), p. 53-58. [D81 a D91, D101]
+8\. AMERICAN COLLEGE OF SURGEONS. Committee on Trauma. **ATLS: Advanced Trauma Life Support**. 11. ed., tradução para o português. Chicago: American College of Surgeons, 2026. Tradução automática. Capítulos citados: 4 (avaliação e manejo das vias aéreas), p. 53-58; 11 (trauma pediátrico), p. 194; 13 (trauma na gestante), p. 227-229 (páginas do PDF da tradução). [D81 a D91, D101, D103 a D108]
 
 9\. FELICIANO, D. V.; MATTOX, K. L.; MOORE, E. E. (ed.). **Trauma**. 9. ed. New York: McGraw-Hill, 2021. Capítulo citado: 14 (manejo da via aérea). [D8, D62 a D80]
 
@@ -519,6 +522,7 @@ A cirurgia de urgência e trauma conduz a validação. As demais equipes validam
 ## Revisão
 
 - Situação: proposta; entregue à diretoria em [data]; validação pelas equipes: a iniciar; adoção pelo serviço: pendente.
+- Versão 1.2, 03/12/2026: gestante e criança nas exceções, com o mesmo fluxo do adulto (decisões da coordenação de 03/12/2026): diferenças da via aérea na gestação pelo ATLS 11; na criança, o pediatra no lugar do emergencista.
 - Versão 1.1, 19/11/2026 (18h05): primeira tentativa pelo R3 na via aérea difícil prevista; anestesista avisado após a primeira falha; sem detector colorimétrico, ultrassom somado à ausculta.
 - Versão 1.1, 19/11/2026: "Adaptação local" preenchida com as respostas da coordenação; ficha proposta de checklist e registro; capnógrafo e rocurônio na sala como requisitos do nível 1.
 - Versão 1.0, 19/11/2026: primeira versão, no padrão de guia de atendimento do curso (19 seções e implantação do nível 0 ao nível 5).
