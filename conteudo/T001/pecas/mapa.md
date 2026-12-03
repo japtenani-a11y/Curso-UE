@@ -49,6 +49,17 @@ mindmap
       Alça fechada D70
       Passagem MIST em 1 minuto D23 D24
       Líder cirurgião associado a menos lesões perdidas A21
+      Estilo diretivo no caso grave A61
+    Criança
+      Hipóxia mata primeiro D105
+      Pressão cai tarde D109 D110
+      20 mL/kg e depois sangue D113
+      Peso pelos pais D112
+    Gestante
+      Mãe primeiro D121
+      Útero para a esquerda D123
+      Sem vasopressor de primeira linha D129
+      Anti-Rh na Rh negativo D134
     Erros que matam
       Falha de via aérea mata A51
       Atraso no controle do sangramento A51

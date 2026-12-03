@@ -240,6 +240,44 @@
     ]
   },
   {
+    "id": "T1-Graduação-5",
+    "fixa": false,
+    "perfil": "Graduação",
+    "teste": 1,
+    "grau": 2,
+    "taxa_esperada": "75% a 90%",
+    "enunciado": "Gestante de 30 semanas, vítima de colisão de carro, chega imobilizada em prancha, deitada de costas. Está consciente, PA 86/50, FC 112. Antes de qualquer exame, qual medida simples pode melhorar a pressão?",
+    "alternativas": [
+      "Deslocar o útero com a mão para a esquerda",
+      "Elevar os membros inferiores sobre travesseiros",
+      "Colocar a paciente sentada a 45 graus na maca",
+      "Iniciar noradrenalina em bomba de infusão",
+      "Aguardar a obstetrícia antes de mexer nela"
+    ],
+    "correta": "A",
+    "justificativas": [
+      "Correta: a partir da 18ª semana, o útero comprime a cava em decúbito dorsal e reduz o débito cardíaco em até 30%; deslocá-lo para a esquerda melhora a hemodinâmica [D123, D124].",
+      "Erro de conduta: elevar as pernas não alivia a compressão da cava pelo útero, que é a causa tratável aqui; o ATLS 11 indica deslocar o útero para a esquerda [D123, D124].",
+      "Erro técnico: sentar a paciente imobilizada não alivia a cava; a fonte pede deslocamento manual do útero ou inclinação lateral de 15 a 30 graus, mantendo a restrição da coluna [D124].",
+      "Erro de indicação: vasopressor não é primeira linha no choque hemorrágico da gestante, porque reduz o fluxo uterino [D129].",
+      "Erro de conduta: a obstetrícia é avisada junto com a equipe, mas a mãe é tratada primeiro, sem espera [D121, D131]."
+    ],
+    "categorias": [
+      "correta",
+      "erro de conduta",
+      "erro técnico",
+      "erro de indicação",
+      "erro de conduta"
+    ],
+    "ancoras": [
+      "D123",
+      "D124",
+      "D129",
+      "D121",
+      "D131"
+    ]
+  },
+  {
     "id": "T1-R1-1",
     "fixa": false,
     "perfil": "R1",
@@ -381,6 +419,40 @@
       "D18",
       "D19",
       "D9"
+    ]
+  },
+  {
+    "id": "T1-R1-5",
+    "fixa": false,
+    "perfil": "R1",
+    "teste": 1,
+    "grau": 2,
+    "taxa_esperada": "75% a 90%",
+    "enunciado": "Menino de 4 anos, atropelado, chega com a mãe. FC 150, pele fria, enchimento capilar de 4 segundos. A equipe precisa do peso para calcular volume e medicamentos. Qual é o primeiro recurso para obter o peso?",
+    "alternativas": [
+      "Calcular pela fórmula com a idade em anos",
+      "Estimar pelo aspecto da criança na maca",
+      "Medir com a fita de reanimação pelo comprimento",
+      "Pesar a criança na balança da triagem",
+      "Perguntar o peso à mãe, que está presente"
+    ],
+    "correta": "E",
+    "justificativas": [
+      "Erro de conduta: a fórmula (2 × idade) + 10 é o último recurso, quando não há pais nem fita [D112].",
+      "Erro conceitual: a estimativa pelo aspecto não é o método indicado; a fonte manda perguntar aos pais, depois usar a fita e, por último, a fórmula [D112].",
+      "Erro de conduta: a fita serve quando os pais não estão; com a mãe presente, perguntar é mais simples e rápido [D112].",
+      "Erro técnico: pesar na balança não é o recurso da sala de trauma; o ATLS 11 manda perguntar aos pais, depois usar a fita, depois a fórmula [D112].",
+      "Correta: o método mais simples e rápido de saber o peso da criança com precisão é perguntar aos pais ou responsáveis [D112]."
+    ],
+    "categorias": [
+      "erro de conduta",
+      "erro conceitual",
+      "erro de conduta",
+      "erro técnico",
+      "correta"
+    ],
+    "ancoras": [
+      "D112"
     ]
   },
   {
@@ -1245,6 +1317,41 @@
     ],
     "ancoras": [
       "D25"
+    ]
+  },
+  {
+    "id": "T2-R1-7",
+    "fixa": false,
+    "perfil": "R1",
+    "teste": 2,
+    "grau": 3,
+    "taxa_esperada": "50% a 75%",
+    "enunciado": "Menina de 6 anos, 20 kg, queda de laje. FC 160, pele fria, PA 92/60. Recebeu 400 mL de cristaloide em bolus; a FC melhorou por alguns minutos e voltou a subir. A agência transfusional já liberou concentrado de hemácias. Qual é a próxima reposição?",
+    "alternativas": [
+      "Novo bolus de 20 mL/kg de cristaloide",
+      "Albumina a 5% na dose de 10 mL/kg",
+      "Concentrado de hemácias, 10 mL/kg",
+      "Noradrenalina até normalizar a FC",
+      "Soro de manutenção e nova avaliação"
+    ],
+    "correta": "C",
+    "justificativas": [
+      "Erro de conduta: sem resposta sustentada ao primeiro bolus, a fonte manda dar 10 mL/kg de hemácias ou sangue total em vez de mais cristaloide [D113].",
+      "Erro conceitual: coloide não está na sequência do ATLS 11; depois do cristaloide vêm hemácias ou sangue total, 10 mL/kg [D113].",
+      "Correta: bolus de 20 mL/kg de cristaloide e, sem resposta sustentada, 10 mL/kg de concentrado de hemácias ou sangue total [D113].",
+      "Erro de indicação: a taquicardia da criança é pista de hipovolemia, tratada com volume e sangue, não com vasopressor [D108, D113].",
+      "Erro de conduta: a piora depois de melhora breve pede sangue agora, não manutenção e espera [D113]."
+    ],
+    "categorias": [
+      "erro de conduta",
+      "erro conceitual",
+      "correta",
+      "erro de indicação",
+      "erro de conduta"
+    ],
+    "ancoras": [
+      "D113",
+      "D108"
     ]
   },
   {
@@ -6218,6 +6325,40 @@
     "teste": 3
   },
   {
+    "id": "T3-Graduação-8",
+    "fixa": false,
+    "perfil": "Graduação",
+    "teste": 3,
+    "grau": 2,
+    "taxa_esperada": "75% a 90%",
+    "enunciado": "Bebê de 10 meses, queda da cama de um adulto, sonolento. Deitado de costas na prancha, com a coluna protegida, ronca e tem retração. Qual ajuste de posição desobstrui a via aérea?",
+    "alternativas": [
+      "Pôr um travesseiro alto sob a cabeça",
+      "Virar o bebê de lado sobre a prancha",
+      "Pôr um coxim fino sob o tronco",
+      "Elevar a cabeceira da maca a 30 graus",
+      "Hiperestender o pescoço com as mãos"
+    ],
+    "correta": "C",
+    "justificativas": [
+      "Erro técnico: travesseiro sob a cabeça acentua a flexão do pescoço que o occipício grande já causa; o coxim vai sob o tronco [D106].",
+      "Erro de conduta: a causa é a flexão do pescoço pelo occipício grande; a correção indicada é o coxim sob o tronco, com a coluna imobilizada [D106].",
+      "Correta: o occipício proporcionalmente grande flexiona o pescoço em decúbito dorsal; um coxim sob o tronco, com a coluna imobilizada, alivia a obstrução [D106].",
+      "Erro técnico: elevar a cabeceira não corrige a flexão do pescoço; o ajuste da fonte é o coxim sob o tronco [D106].",
+      "Erro técnico: mexer no pescoço não é o ajuste indicado; o coxim sob o tronco alinha a via aérea mantendo a coluna imobilizada [D106]."
+    ],
+    "categorias": [
+      "erro técnico",
+      "erro de conduta",
+      "correta",
+      "erro técnico",
+      "erro técnico"
+    ],
+    "ancoras": [
+      "D106"
+    ]
+  },
+  {
     "id": "T4-Graduação-7",
     "fixa": false,
     "grau": 2,
@@ -6421,6 +6562,40 @@
     "teste": 5
   },
   {
+    "id": "T5-R1-8",
+    "fixa": false,
+    "perfil": "R1",
+    "teste": 5,
+    "grau": 4,
+    "taxa_esperada": "30% a 50%",
+    "enunciado": "Gestante de 16 semanas, tipo sanguíneo O negativo, queda de bicicleta com contusão abdominal leve. Está estável, e o teste de Kleihauer-Betke veio negativo. O que fazer com a imunoglobulina anti-Rh?",
+    "alternativas": [
+      "Não dar, porque o Kleihauer-Betke foi negativo",
+      "Dar se aparecer sangramento vaginal",
+      "Dar a partir de 20 semanas de gestação",
+      "Repetir o teste em 72 horas e então decidir",
+      "Dar uma dose agora, dentro de 72 horas"
+    ],
+    "correta": "E",
+    "justificativas": [
+      "Erro conceitual: toda gestante Rh negativo com trauma recebe ao menos uma dose, mesmo com Kleihauer-Betke negativo [D134].",
+      "Erro de indicação: a indicação é a gestante Rh negativo com trauma, sem depender de sangramento visível [D134].",
+      "Erro de indicação: a recomendação vale para toda gestante Rh negativo com trauma, sem corte de 20 semanas [D134].",
+      "Erro de conduta: a janela é de até 72 horas; repetir o teste e esperar perde a janela [D134].",
+      "Correta: toda gestante Rh negativo com trauma recebe ao menos uma dose de imunoglobulina anti-Rh, em até 72 horas, mesmo com Kleihauer-Betke negativo [D134]."
+    ],
+    "categorias": [
+      "erro conceitual",
+      "erro de indicação",
+      "erro de indicação",
+      "erro de conduta",
+      "correta"
+    ],
+    "ancoras": [
+      "D134"
+    ]
+  },
+  {
     "id": "T6-R1-7",
     "fixa": false,
     "grau": 2,
@@ -6487,6 +6662,44 @@
     "teste": 3
   },
   {
+    "id": "T3-R2-8",
+    "fixa": false,
+    "perfil": "R2",
+    "teste": 3,
+    "grau": 4,
+    "taxa_esperada": "30% a 50%",
+    "enunciado": "Menino de 5 anos, atropelado há 40 minutos. Chora, FC 155, extremidades frias, enchimento capilar de 4 segundos, PA 100/64; a sistólica média esperada para a idade é 90 + 2 × idade. Como classificar a circulação dele?",
+    "alternativas": [
+      "Normal, porque a sistólica está na faixa esperada",
+      "Taquicardia por dor e medo, sem choque",
+      "Choque descompensado pela taquicardia",
+      "Hipovolemia leve, para reavaliar em uma hora",
+      "Choque compensado, mesmo com pressão normal"
+    ],
+    "correta": "E",
+    "justificativas": [
+      "Erro conceitual: a criança pode perder até 30% do volume sem a sistólica cair; pressão normal não exclui choque [D109].",
+      "Erro conceitual: dor e medo podem elevar a FC, mas pele fria e enchimento lento indicam má perfusão, a melhor pista de hipovolemia na criança [D108].",
+      "Erro conceitual: o choque descompensado é marcado pela hipotensão, que indica perda acima de 45%; aqui a pressão está preservada [D110].",
+      "Erro de conduta: taquicardia com má perfusão pede reposição agora, não reavaliação tardia [D108, D113].",
+      "Correta: taquicardia e má perfusão da pele são as melhores pistas de hipovolemia na criança [D108], e a sistólica só cai depois de perda de até 30% do volume [D109, D111]."
+    ],
+    "categorias": [
+      "erro conceitual",
+      "erro conceitual",
+      "erro conceitual",
+      "erro de conduta",
+      "correta"
+    ],
+    "ancoras": [
+      "D108",
+      "D109",
+      "D110",
+      "D111",
+      "D113"
+    ]
+  },
+  {
     "id": "T4-R2-7",
     "fixa": false,
     "grau": 4,
@@ -6519,6 +6732,44 @@
     ],
     "perfil": "R2",
     "teste": 4
+  },
+  {
+    "id": "T4-R2-8",
+    "fixa": false,
+    "perfil": "R2",
+    "teste": 4,
+    "grau": 4,
+    "taxa_esperada": "30% a 50%",
+    "enunciado": "Gestante de 32 semanas, colisão moto-carro, útero já deslocado para a esquerda. PA 78/40, FC 128, FAST com líquido livre. Recebeu 1 L de cristaloide sem resposta. O que fazer agora na circulação?",
+    "alternativas": [
+      "Noradrenalina para manter a PAS acima de 90",
+      "Segundo litro de cristaloide antes do sangue",
+      "Aguardar a tipagem para dar sangue Rh negativo",
+      "FAST fetal completo antes de decidir o destino",
+      "Ativar a transfusão maciça e dar O negativo"
+    ],
+    "correta": "E",
+    "justificativas": [
+      "Erro de indicação: vasopressor não é primeira linha no choque hemorrágico da gestante, porque reduz o fluxo uterino [D129].",
+      "Erro de conduta: a gestante perde muito sangue antes de mostrar sinais; sem resposta, a transfusão maciça é ativada cedo [D120, D130].",
+      "Erro de conduta: O negativo é o preferido, mas sem ele o Rh positivo ABO compatível é melhor que ressuscitar mal; não se espera a tipagem [D130].",
+      "Erro de conduta: com a mãe instável, o FAST fetal não pode atrasar as intervenções maternas [D132].",
+      "Correta: no risco de choque hemorrágico, a transfusão maciça é ativada cedo, de preferência com O negativo [D130]; tratar a mãe é tratar o feto [D122]."
+    ],
+    "categorias": [
+      "erro de indicação",
+      "erro de conduta",
+      "erro de conduta",
+      "erro de conduta",
+      "correta"
+    ],
+    "ancoras": [
+      "D129",
+      "D120",
+      "D130",
+      "D132",
+      "D122"
+    ]
   },
   {
     "id": "T5-R2-7",
@@ -6699,6 +6950,40 @@
     "teste": 5
   },
   {
+    "id": "T5-R3-8",
+    "fixa": false,
+    "perfil": "R3",
+    "teste": 5,
+    "grau": 5,
+    "taxa_esperada": "15% a 30%",
+    "enunciado": "Gestante de 35 semanas, ferida por faca no hemitórax direito. Murmúrio abolido à direita, SpO2 88%. Você vai passar o dreno de tórax. Em que espaço intercostal?",
+    "alternativas": [
+      "No segundo ou terceiro espaço intercostal",
+      "No quinto espaço, na linha axilar média",
+      "No sexto espaço, para drenar o sangue",
+      "No quarto espaço, como na não gestante",
+      "No sétimo espaço, abaixo da ponta da escápula"
+    ],
+    "correta": "A",
+    "justificativas": [
+      "Correta: no fim da gestação o diafragma sobe até 4 cm, e o dreno vai mais alto que o quarto espaço usual, idealmente no segundo ou terceiro [D127].",
+      "Erro técnico: no fim da gestação o diafragma está mais alto, e o quinto espaço arrisca a posição intra-abdominal [D127].",
+      "Erro técnico: drenar mais baixo aumenta o risco de entrar no abdome com o diafragma elevado [D127].",
+      "Erro técnico: o quarto espaço é o local usual; na gestação avançada, a fonte manda subir [D127].",
+      "Erro técnico: abaixo da escápula fica ainda mais perto do diafragma elevado [D127]."
+    ],
+    "categorias": [
+      "correta",
+      "erro técnico",
+      "erro técnico",
+      "erro técnico",
+      "erro técnico"
+    ],
+    "ancoras": [
+      "D127"
+    ]
+  },
+  {
     "id": "T6-R3-7",
     "fixa": false,
     "grau": 4,
@@ -6733,6 +7018,44 @@
     ],
     "perfil": "R3",
     "teste": 6
+  },
+  {
+    "id": "T6-R3-8",
+    "fixa": false,
+    "perfil": "R3",
+    "teste": 6,
+    "grau": 5,
+    "taxa_esperada": "15% a 30%",
+    "enunciado": "Politraumatizado grave chega em choque; na sala estão dois R1 no primeiro mês de residência e uma enfermeira recém-contratada. Você é o R3 que lidera. Que estilo de liderança a evidência favorece neste atendimento?",
+    "alternativas": [
+      "Delegar as decisões e supervisionar à distância",
+      "Diretivo, com ordens nominais e alça fechada",
+      "Buscar o consenso da equipe antes de cada passo",
+      "Revezar a liderança entre os residentes",
+      "Assumir pessoalmente os procedimentos"
+    ],
+    "correta": "B",
+    "justificativas": [
+      "Erro conceitual: a liderança que delega funcionou melhor com ISS baixo ou equipe experiente; aqui é o oposto [A61].",
+      "Correta: a liderança diretiva foi mais eficaz com ISS alto ou equipe inexperiente [A61]; ordens pelo nome e repetidas por quem recebe fecham a alça [D70, D138].",
+      "Erro de conduta: buscar consenso a cada passo é o oposto do estilo diretivo, que funcionou melhor com ISS alto e equipe inexperiente [A61].",
+      "Erro de conduta: o líder é definido antes da chegada e fica com a visão do todo; revezar desfaz esse papel [D43, P22].",
+      "Erro de conduta: o líder coordena com a visão do todo, em geral ao pé da maca, e distribui as tarefas [D43]."
+    ],
+    "categorias": [
+      "erro conceitual",
+      "correta",
+      "erro de conduta",
+      "erro de conduta",
+      "erro de conduta"
+    ],
+    "ancoras": [
+      "A61",
+      "D70",
+      "D138",
+      "D43",
+      "P22"
+    ]
   },
   {
     "id": "T3-R+-7",
@@ -6803,6 +7126,41 @@
     "teste": 4
   },
   {
+    "id": "T4-R+-8",
+    "fixa": false,
+    "perfil": "R+",
+    "teste": 4,
+    "grau": 5,
+    "taxa_esperada": "15% a 30%",
+    "enunciado": "Num registro com cerca de 70 mil crianças com trauma grave, os critérios de sinais vitais do ATLS tiveram sensibilidade de 54,5% e especificidade de 72,9% para trauma maior; os do PALS, 88,4% e 25,1%. Qual leitura é correta para a triagem da criança?",
+    "alternativas": [
+      "O ATLS deve substituir o PALS, por ser mais específico",
+      "O PALS é o melhor critério, por ser mais sensível",
+      "Pelo ATLS, perto de metade do trauma grave passa",
+      "Os dois critérios têm desempenho equivalente",
+      "A especificidade baixa do PALS reduz a supertriagem"
+    ],
+    "correta": "C",
+    "justificativas": [
+      "Erro conceitual: especificidade maior não compensa a sensibilidade de 54,5%, que deixa passar perto de metade do trauma grave [A60].",
+      "Erro conceitual: a sensibilidade alta do PALS vem com especificidade de 25,1%, isto é, muita supertriagem; nenhum dos dois separa bem [A60].",
+      "Correta: sensibilidade de 54,5% significa que perto de metade das crianças com trauma maior não é identificada pelos critérios do ATLS [A60]; por isso taquicardia e perfusão pesam mais que a pressão isolada [D108].",
+      "Erro conceitual: os dois têm perfis opostos, um sensível e pouco específico, o outro específico e pouco sensível [A60].",
+      "Erro conceitual: especificidade baixa aumenta os falsos positivos, isto é, a supertriagem [A60]."
+    ],
+    "categorias": [
+      "erro conceitual",
+      "erro conceitual",
+      "correta",
+      "erro conceitual",
+      "erro conceitual"
+    ],
+    "ancoras": [
+      "A60",
+      "D108"
+    ]
+  },
+  {
     "id": "T5-R+-7",
     "fixa": false,
     "grau": 5,
@@ -6868,5 +7226,39 @@
     ],
     "perfil": "R+",
     "teste": 6
+  },
+  {
+    "id": "T6-R+-8",
+    "fixa": false,
+    "perfil": "R+",
+    "teste": 6,
+    "grau": 6,
+    "taxa_esperada": "abaixo de 15%",
+    "enunciado": "Gestante de cerca de 30 semanas, útero acima do umbigo, em parada cardíaca após colisão. A equipe faz reanimação adequada, com o útero deslocado com a mão, e há 5 minutos não há retorno da circulação. O hospital tem centro cirúrgico. Qual é a conduta?",
+    "alternativas": [
+      "Continuar a reanimação sem outra medida até 15 minutos",
+      "Inclinar a paciente 30 graus e manter as compressões",
+      "Fazer a cesárea se houver batimento fetal",
+      "Suspender a reanimação e declarar o óbito materno",
+      "Considerar a cesárea ressuscitativa agora"
+    ],
+    "correta": "E",
+    "justificativas": [
+      "Erro de conduta: com útero na altura do umbigo ou acima e sem retorno após 5 minutos de reanimação adequada, a cesárea ressuscitativa deve ser considerada [D135].",
+      "Erro técnico: na parada, a gestante fica em decúbito dorsal com deslocamento manual do útero, não inclinada [D135].",
+      "Erro de indicação: a indicação independe da atividade cardíaca fetal [D135].",
+      "Erro de conduta: os 5 minutos sem retorno são o gatilho para a cesárea ressuscitativa, não para encerrar a reanimação [D135].",
+      "Correta: em hospital com capacidade cirúrgica, a cesárea ressuscitativa é considerada com útero na altura do umbigo ou acima e sem retorno da circulação após 5 minutos de reanimação adequada [D135]."
+    ],
+    "categorias": [
+      "erro de conduta",
+      "erro técnico",
+      "erro de indicação",
+      "erro de conduta",
+      "correta"
+    ],
+    "ancoras": [
+      "D135"
+    ]
   }
 ]

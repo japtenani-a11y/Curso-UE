@@ -1,6 +1,6 @@
-# T001 — Flashcards (30)
+# T001 — Flashcards (40)
 
-Cartões de conduta para o plantão. Os cinco marcados R+ trazem evidência para discussão.
+Cartões de conduta para o plantão. Os marcados R+ trazem evidência para discussão.
 
 | # | Frente | Verso |
 |---|---|---|
@@ -36,3 +36,11 @@ Cartões de conduta para o plantão. Os cinco marcados R+ trazem evidência para
 | 30 | A partir de quantos pontos o escore ABC prevê transfusão maciça? | 2 pontos ou mais (sensibilidade 75%, especificidade 86%) [H1]. |
 | 31 | Cite quatro critérios obrigatórios de acionamento máximo da equipe de trauma. | Quatro destes: PAS confirmada < 90 mmHg; tiro no pescoço, tórax ou abdome; Glasgow < 9; intubado no pré-hospitalar; comprometimento respiratório ou via aérea de emergência; transferido com transfusão ou problema respiratório; decisão do emergencista [G13]. |
 | 32 | No acionamento máximo, em quanto tempo o cirurgião do trauma deve estar à beira do leito? | Em até 15 minutos, em pelo menos 80% das vezes, pelos padrões do ACS [G14]. |
+| 33 | Na criança traumatizada, qual é a causa mais comum de morte evitável? | Falta de oxigenação e ventilação, ao contrário do adulto [D105]. |
+| 34 | Criança com FC alta, pele fria e pressão normal: está em choque? | Pode estar: ela perde até 30% do volume sem a sistólica cair; hipotensão já é choque descompensado [D109, D110]. |
+| 35 | Qual é a reposição inicial na criança em choque? | 20 mL/kg de cristaloide; sem resposta sustentada, 10 mL/kg de hemácias ou sangue total, ou sangue desde o início se estiver na sala [D113, D114]. |
+| 36 | Como estimar o peso da criança na sala de trauma? | Perguntar aos pais; sem eles, fita de reanimação pelo comprimento; por último, (2 × idade em anos) + 10 [D112]. |
+| 37 | A partir de quando o útero comprime a cava, e o que fazer? | A partir da 18ª semana; deslocar o útero com a mão para a esquerda ou inclinar a prancha 15 a 30 graus [D123, D124]. |
+| 38 | Gestante Rh negativo com trauma e Kleihauer-Betke negativo: dar imunoglobulina anti-Rh? | Sim, ao menos uma dose, em até 72 horas [D134]. |
+| 39 | Onde passar o dreno torácico no fim da gestação? | Mais alto, no segundo ou terceiro espaço intercostal: o diafragma sobe até 4 cm [D127]. |
+| 40 | R+ · Que estilo de liderança funciona melhor no paciente grave com equipe inexperiente? | O diretivo; com equipe experiente e caso menos grave, o que delega [A61]. O ganho medido é de processo [A64]. |

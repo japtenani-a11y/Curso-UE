@@ -1,6 +1,6 @@
 # T001 — Resumo básico: avaliação inicial do traumatizado
 
-Tempo de leitura: cerca de 5 minutos. Para quem chega ao tema sem base. Este texto é a teoria do tema: a aula não vai repeti-lo, vai partir dele.
+Tempo de leitura: cerca de 8 minutos. Para quem chega ao tema sem base. Este texto é a teoria do tema: a aula não vai repeti-lo, vai partir dele.
 
 ## Para que serve
 
@@ -27,11 +27,31 @@ Na prática, uma equipe faz várias etapas ao mesmo tempo [D5, D42].
 
 A avaliação secundária é a história (AMPLA: alergias, medicamentos, passado médico e prenhez, líquidos e alimentos ingeridos (última refeição), ambiente e eventos) e o exame da cabeça aos pés [D20, D21]. O paciente instável não vai à tomografia [D52]. Mais tarde, com o paciente estabilizado, vem a avaliação terciária, que busca o que passou despercebido [D31]. Mesmo com tomografia, há lesões que só são descobertas depois [A42].
 
+## Criança e gestante
+
+A ordem xABCDE vale para as duas; mudam a fisiologia e alguns gestos.
+
+**Criança.**
+- Ao contrário do adulto, o que mais mata de forma evitável é a falta de oxigenação e ventilação [D105]. O occipício grande flexiona o pescoço com a criança deitada; um coxim sob o tronco, com a coluna protegida, desobstrui a via aérea [D106]. Abaixo de 30 kg, bolsa-máscara pediátrica [D117]; quem intuba é o médico mais experiente disponível [D107].
+- A pressão engana: a criança pode perder até 30% do volume sem a sistólica cair [D109]. Taquicardia e pele mal perfundida são as melhores pistas [D108]; hipotensão já é choque descompensado, com perda acima de 45% [D110]. Referência: sistólica média de 90 mmHg mais duas vezes a idade em anos, até 120 [D111].
+- Peso: pergunte aos pais; sem eles, a fita de reanimação pelo comprimento; por último, (2 × idade) + 10 [D112]. Reposição: 20 mL/kg de cristaloide e, sem resposta sustentada, 10 mL/kg de hemácias ou sangue total; com sangue na sala e suspeita de hemorragia, pode começar pelo sangue [D113, D114].
+- Sem veia periférica, intraósseo na tíbia proximal, abaixo da tuberosidade, nunca no membro fraturado [D116]. O cirurgião avalia cedo [D119].
+- Pense em maus-tratos diante de história implausível, chegada tardia, lesões repetidas, lesão incompatível com a idade ou lesão perineal [D118].
+
+**Gestante.**
+- Tratar a mãe é tratar o feto: avaliar e ressuscitar a mãe primeiro e o feto depois, antes da avaliação secundária [D121, D122].
+- A partir da 18ª semana, deitada de costas, o útero comprime a cava e o débito cardíaco cai até 30% [D123]. Desloque o útero com a mão para a esquerda; sem mãos livres e com a coluna protegida, incline a prancha 15 a 30 graus para a esquerda [D124].
+- Ela pode perder 1.200 a 1.500 mL sem sinais, e o feto já sofre [D120]. Transfusão maciça cedo, de preferência com O negativo, e vasopressor não é primeira linha [D129, D130]. Acesso acima do diafragma; intraósseo no úmero [D128].
+- A via aérea é difícil por definição: intubação cedo, pelo mais qualificado, tubo 6 ou 7 [D125]. No fim da gestação, PaCO2 de 40 mmHg é sinal de alerta [D126]. O dreno torácico vai mais alto, no segundo ou terceiro espaço intercostal [D127].
+- A obstetrícia é avisada junto com a equipe de trauma acima de 20 semanas [D131]; o FAST fetal não atrasa a mãe instável [D132]. Rh negativo: imunoglobulina anti-Rh em até 72 horas, mesmo com Kleihauer-Betke negativo [D134]. Monitorização fetal por pelo menos 6 horas [D133]. Pergunte por violência do parceiro [D136].
+
 ## A equipe
 
 A equipe é chamada por critérios escritos, em níveis. O acionamento máximo, pelos padrões do Colégio Americano de Cirurgiões, inclui sempre: PAS confirmada abaixo de 90 mmHg, tiro no pescoço, no tórax ou no abdome, Glasgow abaixo de 9, intubado no pré-hospitalar, comprometimento respiratório ou via aérea de emergência, transferido que precisa de transfusão ou com problema respiratório em curso, e a decisão do emergencista [G12, G13]. Nesse nível, o cirurgião deve chegar à beira do leito em até 15 minutos [G14]. Quem tem critério e não é acionado morre mais [A54].
 
 Um líder coordena e fica com a visão do todo [D43]. Na UE, é o cirurgião do trauma; enquanto ele não chega, lidera o emergencista da sala vermelha, até o cirurgião assumir [D22, P22]. Quando há aviso antes da chegada, a equipe faz o briefing: cada um diz o nome, combina-se o plano e o que fazer se o paciente chegar mais grave [D71]. A equipe do pré-hospitalar passa o caso em menos de um minuto, num formato fixo como o MIST: mecanismo, lesões, sinais vitais e sintomas, tratamentos já feitos [D23, D24]. Quem recebe uma ordem a repete em voz alta e avisa quando terminou [D70]. Fichas e checklists ajudam a não esquecer etapas [A8, A13].
+
+O estilo de liderar muda com o caso: com paciente grave ou equipe inexperiente, o líder dirige; com equipe experiente e caso menos grave, delega e supervisiona [A61]. Liderança forte deixa a primária e a secundária mais rápidas e completas [A63]. Pausas táticas, alça fechada e liberdade para qualquer um alertar mantêm todos com o mesmo quadro na cabeça [D138, D139].
 
 ## Leve para o plantão
 
@@ -40,3 +60,5 @@ Um líder coordena e fica com a visão do todo [D43]. Na UE, é o cirurgião do 
 3. Tratar cada problema assim que aparece.
 4. Despir e aquecer.
 5. Reavaliar sempre: lesão escondida aparece depois.
+6. Criança: a hipóxia mata primeiro, e taquicardia com pele fria é choque mesmo com pressão normal.
+7. Gestante: útero para a esquerda, mãe primeiro, anti-Rh na Rh negativo.

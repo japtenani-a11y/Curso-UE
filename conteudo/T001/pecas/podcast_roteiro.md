@@ -114,6 +114,14 @@ Formato: duas vozes — PRECEPTOR e RESIDENTE. Duração estimada: 10 a 12 minut
 
 **PRECEPTOR:** Num estudo antes e depois, o treino mensal no próprio local de trabalho, com debriefing em vídeo, associou-se a menor tempo entre a chegada e a tomografia [A18]. E quando o líder era cirurgião, houve menos lesões não identificadas [A21].
 
+**RESIDENTE:** E quando quem chega é uma criança ou uma gestante?
+
+**PRECEPTOR:** A ordem é a mesma. Na criança, o que mais mata de forma evitável é a falta de oxigênio e de ventilação. E a pressão engana: ela pode perder até trinta por cento do sangue sem a pressão cair. Taquicardia e pele fria já são choque [D105, D109, D108].
+
+**RESIDENTE:** E na gestante?
+
+**PRECEPTOR:** Tratar a mãe é tratar o feto. A partir da décima oitava semana, deitada de costas, o útero aperta a veia cava: desloque o útero com a mão para a esquerda. E avise a obstetrícia junto com a equipe de trauma [D122, D123, D124, D131].
+
 **RESIDENTE:** Posso tentar resumir em cinco frases?
 
 **PRECEPTOR:** Por favor.

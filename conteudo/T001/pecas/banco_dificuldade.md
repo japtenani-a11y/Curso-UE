@@ -20,24 +20,24 @@ Cada teste tem as 3 âncoras do tema, iguais para todos os perfis, mais as quest
 
 | Perfil | Pré-teste inicial | Pré-teste 2 | Pós D0 | Pós D+15 | Pós D+45 | Pós D+90 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Graduação | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
-| R1 | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
-| R2 | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
-| R3 | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
-| R+ | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
+| Graduação | 8 (3 + 5) | 9 (3 + 6) | 11 (3 + 8) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) |
+| R1 | 8 (3 + 5) | 10 (3 + 7) | 10 (3 + 7) | 10 (3 + 7) | 11 (3 + 8) | 10 (3 + 7) |
+| R2 | 7 (3 + 4) | 9 (3 + 6) | 11 (3 + 8) | 11 (3 + 8) | 10 (3 + 7) | 10 (3 + 7) |
+| R3 | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 10 (3 + 7) | 11 (3 + 8) | 11 (3 + 8) |
+| R+ | 7 (3 + 4) | 9 (3 + 6) | 10 (3 + 7) | 11 (3 + 8) | 10 (3 + 7) | 11 (3 + 8) |
 
-Somando os 30 testes (5 perfis × 6 ondas), são 280 questões aplicadas; cada aluno responde as do seu perfil, 56 em seis testes. Cada questão de caso aparece em um só teste; as âncoras se repetem em todas as ondas, para medir a retenção. Fora das âncoras, evita-se cobrar o mesmo fato, com a mesma resposta, do mesmo perfil em ondas diferentes; as repetições que restarem não entram na comparação entre ondas.
+Somando os 30 testes (5 perfis × 6 ondas), são 291 questões aplicadas; cada aluno responde as do seu perfil, de 58 a 59 em seis testes. Cada questão de caso aparece em um só teste; as âncoras se repetem em todas as ondas, para medir a retenção. Fora das âncoras, evita-se cobrar o mesmo fato, com a mesma resposta, do mesmo perfil em ondas diferentes; as repetições que restarem não entram na comparação entre ondas.
 
 ## Questões de caso por grau
 
 | Grau | Taxa de acerto esperada (meta de desenho, a calibrar com os dados das ondas) | Questões no banco |
 | --- | --- | --- |
 | Muito fácil | 90% ou mais | 8 |
-| Fácil | de 75% a menos de 90% | 28 |
-| Média | de 50% a menos de 75% | 49 |
-| Difícil | de 30% a menos de 50% | 55 |
-| Muito difícil | de 15% a menos de 30% | 42 |
-| Extrema | menos de 15% | 8 |
+| Fácil | de 75% a menos de 90% | 31 |
+| Média | de 50% a menos de 75% | 50 |
+| Difícil | de 30% a menos de 50% | 58 |
+| Muito difícil | de 15% a menos de 30% | 45 |
+| Extrema | menos de 15% | 9 |
 
 Total: 190 questões de caso e 3 âncoras. O simulado opcional de cada aluno é formado pelas questões dos outros perfis, que ele não recebe nos testes.
 
