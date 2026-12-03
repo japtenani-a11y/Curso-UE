@@ -1,5 +1,7 @@
 # Fila de produção dos 150 temas
 
+> Retrato de 13/11/2026, superado. A fila viva fica no aplicativo (Dados → Fila de produção). Os 39 temas principais vigentes estão em `docs/calendario_aulas_2027_2028.md` (revisão de 03/12/2026).
+
 Versão gerada em 13/11/2026. Os temas marcados "fundido" saíram do programa em 18/11/2026 (147 temas). A fila **viva** fica no aplicativo, em Dados → Fila de produção, e se reordena sozinha.
 
 **Critérios, em ordem:**

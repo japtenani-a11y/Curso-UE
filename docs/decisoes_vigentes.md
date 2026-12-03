@@ -22,6 +22,8 @@ Como usar:
 | 19/11/2026 | Programa: 150 temas em 32 módulos; 39 nucleares, com aula em 2027 e 2028 (trocas T029/T017, T007/T041, T069/T010, T050/T030 aprovadas). |
 | 03/12/2026 | O programa de Cirurgia do Trauma do HC-FMRP tem 2 anos (R4 e R5). O perfil R+ do CUT corresponde ao R4 e ao R5. |
 | 03/12/2026 | Prevenção do trauma fica fora do curso. |
+| 03/12/2026 | Reorganização pelas matrizes (`docs/reorganizacao_matrizes_2026-12-03.md`): entram no núcleo T111 (aula 12) e T080 (aula 39); T014 e T094 passam a complementares; T089 vira trauma pélvico e perineal (módulo de extremidade, pelve e vascular); 19 títulos com escopo ampliado; T021, T022, T027, T043, T076, T079, T119 e T121 passam a complementares. Total: 39 nucleares, 50 complementares, 61 eletivos. |
+| 03/12/2026 | Seção acrescida a um nuclear tem objetivo de aprendizagem próprio e ao menos uma questão por teste. |
 | 03/12/2026 | Referência curricular: matriz CNRM de Cirurgia Geral (Res. 48/2018), matriz CNRM de Cirurgia do Trauma (Res. 11/2022), edital do título de Cirurgia Geral do CBC e edital da área de atuação em Cirurgia do Trauma (CBC, SBAIT, AMB). Cruzamento no doc "CUT · Cruzamento com as matrizes de residência". |
 
 ## Fontes

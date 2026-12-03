@@ -1,34 +1,34 @@
 codigo_novo;codigo_antigo;titulo;modulo;papel;situacao
-T001;T001;Avaliação inicial do traumatizado: o que mudou no xABCDE e acionamento da equipe de trauma;Reanimação e via aérea no trauma;nuclear;mantido
+T001;T001;Avaliação inicial do traumatizado: o que mudou no xABCDE, populações especiais e acionamento e liderança da equipe de trauma;Reanimação e via aérea no trauma;nuclear;escopo ampliado
 T002;T002;Via aérea no trauma: falha, cricotireoidostomia e via aérea cirúrgica;Reanimação e via aérea no trauma;nuclear;mantido
 T003;T003;Exames adjuntos ao trauma: laboratório, TC e FAST;Reanimação e via aérea no trauma;nuclear;mantido
-T004;T004;Choque hemorrágico: fisiologia e metas de ressuscitação;Reanimação e via aérea no trauma;nuclear;mantido
+T004;T004;Choque hemorrágico e resposta endócrino-metabólica ao trauma: fisiologia e metas de ressuscitação;Reanimação e via aérea no trauma;nuclear;escopo ampliado
 T005;T005;Coagulopatia do trauma, diamante letal, TXA e transfusão: sangue total, ROTEM/TEG e fibrinogênio;Reanimação e via aérea no trauma;nuclear;mantido
 T006;T006;Tromboembolismo venoso no trauma e no paciente cirúrgico: profilaxia, diagnóstico e tratamento do TEP;Reanimação e via aérea no trauma;eletivo;mantido
-T007;T137;Trauma no idoso e no paciente anticoagulado: queda da própria altura, reversão e limites de investimento;Reanimação e via aérea no trauma;complementar;mantido
+T007;T137;Trauma no idoso e no paciente anticoagulado: queda da própria altura, reversão e limites de investimento;Reanimação e via aérea no trauma;nuclear;mantido
 T008;T158;Lesões ambientais: hipotermia acidental, afogamento e lesão por frio;Reanimação e via aérea no trauma;eletivo;mantido
-T009;T007;Cirurgia de controle de danos no trauma e na cirurgia de urgência não traumática: indicação e timing de reoperação;Controle de danos e abdome aberto;nuclear;escopo ampliado
-T010;T008;Síndrome compartimental abdominal;Controle de danos e abdome aberto;nuclear;mantido
+T009;T007;Cirurgia de controle de danos no trauma e na cirurgia de urgência não traumática: indicação, timing de reoperação e síndrome compartimental abdominal;Controle de danos e abdome aberto;nuclear;escopo ampliado
+T010;T008;Síndrome compartimental abdominal;Controle de danos e abdome aberto;complementar;mantido
 T011;T009;Peritoneostomia: instalação, cuidados, fechamento mediado por tela, abdome aberto prolongado e retirada;Controle de danos e abdome aberto;eletivo;mantido
 T012;T010;Fístula enteroatmosférica e hipertensão intra-abdominal;Controle de danos e abdome aberto;eletivo;mantido
-T013;T011;Trauma torácico fechado: contusão pulmonar e insuficiência respiratória;Trauma de parede torácica e pleural;nuclear;mantido
-T014;T012;Fratura de arcos costais: analgesia, ventilação e fixação;Trauma de parede torácica e pleural;nuclear;mantido
-T015;T013;Pneumotórax traumático e espontâneo e drenagem torácica: técnica e manejo do dreno;Trauma de parede torácica e pleural;nuclear;mantido
+T013;T011;Trauma torácico fechado: contusão pulmonar, fratura de arcos costais e insuficiência respiratória;Trauma de parede torácica e pleural;nuclear;escopo ampliado
+T014;T012;Fratura de arcos costais: analgesia, ventilação e fixação;Trauma de parede torácica e pleural;complementar;mantido
+T015;T013;Pneumotórax traumático e espontâneo e drenagem torácica: técnica, manejo do dreno e fuga aérea persistente;Trauma de parede torácica e pleural;nuclear;escopo ampliado
 T016;T014;Hemotórax retido: VATS, fibrinólise e timing;Trauma de parede torácica e pleural;eletivo;mantido
-T017;T018;Lesão em transição toracoabdominal e lesão de diafragma;Trauma de parede torácica e pleural;nuclear;mantido
+T017;T018;Lesão em transição toracoabdominal e lesão de diafragma;Trauma de parede torácica e pleural;complementar;mantido
 T018;T020;Empiema, decorticação pulmonar e hemoptise maciça: indicação cirúrgica e pleurostomia;Trauma de parede torácica e pleural;eletivo;mantido
 T019;T015;Toracotomia de reanimação: indicação, técnica e desfechos;Trauma cardíaco e de grandes vasos;nuclear;mantido
-T020;T016;Trauma cardíaco: janela pericárdica, sutura e tamponamento;Trauma cardíaco e de grandes vasos;nuclear;mantido
-T021;T017;Trauma de grandes vasos torácicos;Trauma cardíaco e de grandes vasos;eletivo;mantido
-T022;T019;Trauma esofágico: cervical, torácico e abdominal;Trauma cardíaco e de grandes vasos;eletivo;mantido
-T023;T021;Trauma abdominal fechado: laparotomia versus manejo não operatório;Trauma abdominal;nuclear;mantido
+T020;T016;Trauma cardíaco e de grandes vasos torácicos: janela pericárdica, sutura, tamponamento e controle inicial;Trauma cardíaco e de grandes vasos;nuclear;escopo ampliado
+T021;T017;Trauma de grandes vasos torácicos;Trauma cardíaco e de grandes vasos;complementar;mantido
+T022;T019;Trauma esofágico e traqueobrônquico: cervical, torácico e abdominal;Trauma cardíaco e de grandes vasos;complementar;escopo ampliado
+T023;T021;Trauma abdominal fechado: laparotomia versus manejo não operatório, inclusive do rim;Trauma abdominal;nuclear;escopo ampliado
 T024;T022;Trauma hepático e de via biliar: graus, packing e complicações;Trauma abdominal;nuclear;mantido
 T025;T023;Trauma esplênico: preservação, embolização seletiva, seguimento e esplenectomia;Trauma abdominal;nuclear;mantido
-T026;T024;Trauma de víscera oca: estômago, duodeno, delgado, cólon e reto;Trauma abdominal;nuclear;mantido
-T027;T025;Trauma de pâncreas e duodeno: exposição retroperitoneal, diagnóstico e reconstrução;Trauma abdominal;eletivo;mantido
+T026;T024;Trauma de víscera oca e do complexo duodenopancreático: rafia, ressecção, anastomose e ostomia;Trauma abdominal;nuclear;escopo ampliado
+T027;T025;Trauma de pâncreas e duodeno: exposição retroperitoneal, diagnóstico e reconstrução;Trauma abdominal;complementar;mantido
 T028;T026;Trauma vascular abdominal: zonas retroperitoneais I, II e III, REBOA e endovascular;Trauma abdominal;nuclear;mantido
-T029;T136;Trauma penetrante e por explosão: balística, ferimento por arma branca, lesões por explosão e manejo não operatório seletivo;Trauma abdominal;complementar;mantido
-T030;T027;Trauma vascular cervical;Interfaces, urgência vascular e isquemia visceral;nuclear;mantido
+T029;T136;Mecanismo de trauma e trauma penetrante: cinemática do trauma fechado, balística, arma branca, explosão, lesão de diafragma, laparoscopia diagnóstica e manejo não operatório seletivo;Trauma abdominal;nuclear;escopo ampliado
+T030;T027;Trauma vascular cervical;Interfaces, urgência vascular e isquemia visceral;complementar;mantido
 T031;T104;Interface com radiologia intervencionista: quando embolização, drenagem e stent são primeira escolha;Interfaces, urgência vascular e isquemia visceral;complementar;mantido
 T032;T107;Cirurgia endócrina na urgência;Interfaces, urgência vascular e isquemia visceral;eletivo;mantido
 T033;T111;Epistaxe grave, hematoma de septo e obstrução de via aérea alta;Interfaces, urgência vascular e isquemia visceral;eletivo;mantido
@@ -39,16 +39,16 @@ T037;T028;Trauma vascular periférico: salvageability, síndrome compartimental,
 T038;T029;Fratura exposta, MESS, amputação primária e Morel-Lavallée;Trauma de extremidade, pelve e vascular;nuclear;mantido
 T039;T030;Trauma ortopédico e controle de danos ortopédico;Trauma de extremidade, pelve e vascular;eletivo;mantido
 T040;T031;TCE grave: metas de PIC, PPC e manejo de primeira e segunda linha;Neurotrauma;nuclear;mantido
-T041;T032;Trauma raquimedular: estabilização, timing e prognóstico;Neurotrauma;nuclear;mantido
+T041;T032;Trauma raquimedular: estabilização, timing e prognóstico;Neurotrauma;complementar;mantido
 T042;T105;Neurocirurgia de urgência para o cirurgião geral;Neurotrauma;eletivo;mantido
-T043;T033;Trauma de face, ocular e otorrinolaringológico: prioridades e quando não operar;Cabeça e pescoço;eletivo;mantido
-T044;T034;Trauma cervical penetrante e lesão de estruturas aerodigestivas;Cabeça e pescoço;nuclear;mantido
+T043;T033;Trauma de face, ocular e otorrinolaringológico: prioridades e quando não operar;Cabeça e pescoço;complementar;mantido
+T044;T034;Trauma cervical penetrante: lesões vasculares e de estruturas aerodigestivas;Cabeça e pescoço;nuclear;escopo ampliado
 T045;T035;Infecção cervical profunda e mediastinite descendente;Cabeça e pescoço;eletivo;mantido
 T046;T036;Apendicite aguda: antibiótico versus cirurgia;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T047;T037;Colecistite aguda: timing e via de acesso;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T048;T038;Pancreatite aguda grave: estratificação e momento da intervenção;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T049;T039;Icterícia obstrutiva e colangite: drenagem e timing;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
-T050;T040;Diverticulite complicada: abscesso, peritonite e cirurgia;Abdome agudo inflamatório e obstrutivo;eletivo;mantido
+T050;T040;Diverticulite complicada: abscesso, peritonite e cirurgia;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T051;T041;Abdome agudo obstrutivo: aderência, hérnia, volvo e critérios de cirurgia;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T052;T042;Abdome agudo perfurativo: úlcera, lavado e fechamento;Abdome agudo inflamatório e obstrutivo;nuclear;mantido
 T053;T043;Hérnia inguinal e femoral encarcerada e estrangulada: via e momento;Hérnias e parede abdominal;nuclear;mantido
@@ -62,23 +62,23 @@ T060;T047;Sangramento digestivo em uso de anticoagulante e antiagregante;Hemorra
 T061;T048;Coloproctologia urgente: doença hemorroidária, abscesso, fissura e corpo estranho retal;Hemorragia digestiva e colorretal;eletivo;mantido
 T062;T049;Síndrome de Fournier e urgências orifiais;Hemorragia digestiva e colorretal;complementar;mantido
 T063;T066;Urgências oncológicas e abdome agudo no imunossuprimido (neutropenia e transplante);Hemorragia digestiva e colorretal;eletivo;mantido
-T064;T067;Neoplasia colorretal na urgência e complicações de estomas;Hemorragia digestiva e colorretal;eletivo;mantido
+T064;T067;Neoplasia colorretal na urgência e estomas: confecção e complicações;Hemorragia digestiva e colorretal;eletivo;escopo ampliado
 T065;T152;Colite grave: C. difficile fulminante, colite ulcerativa grave e megacólon tóxico;Hemorragia digestiva e colorretal;complementar;mantido
 T066;T050;Sepse e choque séptico no paciente cirúrgico: foco abdominal, controle do foco e ressuscitação;Infecção e sepse cirúrgica;nuclear;escopo ampliado
 T067;T051;Infecções de pele e partes moles: fasceíte necrotizante;Infecção e sepse cirúrgica;nuclear;mantido
 T068;T052;Peritonite terciária e falência de controle do foco;Infecção e sepse cirúrgica;eletivo;mantido
-T069;T155;Deiscência de anastomose e fístula digestiva pós-operatória: diagnóstico, drenagem, desvio e reoperação;Infecção e sepse cirúrgica;complementar;mantido
+T069;T155;Deiscência de anastomose e fístula digestiva pós-operatória: diagnóstico, drenagem, desvio e reoperação;Infecção e sepse cirúrgica;nuclear;mantido
 T070;;Hemorragia pós-operatória e reoperação não planejada: reconhecimento, imagem, embolização ou reoperação;Infecção e sepse cirúrgica;complementar;novo
 T071;T053;Ventilação mecânica no pós-operatório;Intensivismo cirúrgico;eletivo;mantido
 T072;T054;SDRA no paciente cirúrgico e ECMO;Intensivismo cirúrgico;eletivo;mantido
 T073;T055;Suporte hemodinâmico: vasopressor e responsividade;Intensivismo cirúrgico;eletivo;mantido
 T074;T056;Lesão renal aguda perioperatória: nefroproteção, terapia substitutiva e diálise de urgência;Intensivismo cirúrgico;eletivo;mantido
-T075;T058;Delirium, sedação e analgesia, inclusive sedação para procedimento e bloqueios regionais;Intensivismo cirúrgico;complementar;mantido
-T076;T059;Reposição volêmica, internação e escarotomia;Queimaduras;eletivo;mantido
+T075;T058;Delirium, sedação e analgesia e bases de anestesia local, locorregional e geral, inclusive sedação para procedimento e bloqueios regionais;Intensivismo cirúrgico;complementar;escopo ampliado
+T076;T059;Reposição volêmica, internação e escarotomia;Queimaduras;complementar;mantido
 T077;T060;Queimadura de via aérea e lesão inalatória;Queimaduras;eletivo;mantido
-T078;T061;Queimadura elétrica, ferimentos de partes moles e mordeduras: fechamento e profilaxia de tétano e raiva;Queimaduras;eletivo;mantido
-T079;T062;Trauma renal;Urologia e geniturinário;eletivo;mantido
-T080;T063;Trauma geniturinário: bexiga, uretra, ureter, pênis e testículo;Urologia e geniturinário;eletivo;mantido
+T078;T061;Ferimentos de partes moles e cicatrização, queimadura elétrica e mordeduras: fechamento e profilaxia de tétano e raiva;Queimaduras;eletivo;escopo ampliado
+T079;T062;Trauma renal;Urologia e geniturinário;complementar;mantido
+T080;T063;Trauma geniturinário: bexiga, uretra, ureter, pênis e testículo;Urologia e geniturinário;nuclear;mantido
 T081;T064;Escroto agudo;Urologia e geniturinário;eletivo;mantido
 T082;T065;Urolitíase na urgência;Urologia e geniturinário;eletivo;mantido
 T083;T068;Psiquiatria e cirurgia de urgência e trauma;Fim de vida e decisão compartilhada;eletivo;mantido
@@ -86,13 +86,13 @@ T084;T069;Cuidados paliativos na cirurgia de urgência e trauma: comunicação d
 T085;T070;Morte encefálica e doação de órgãos;Fim de vida e decisão compartilhada;eletivo;mantido
 T086;T156;Violência interpessoal: maus-tratos à criança, violência doméstica e ao idoso, violência sexual e notificação compulsória;Fim de vida e decisão compartilhada;eletivo;mantido
 T087;T157;Consentimento e aspectos médico-legais na urgência: paciente incapaz, menor, recusa de transfusão e documentação;Fim de vida e decisão compartilhada;eletivo;mantido
-T088;T071;Politrauma com TCE e hemorragia: o conflito de metas;Casos integradores e fechamento;nuclear;mantido
-T089;T072;Pelve instável com fratura exposta: qual sangramento primeiro;Casos integradores e fechamento;nuclear;mantido
+T088;T071;Politrauma com TCE, trauma raquimedular e hemorragia: o conflito de metas;Casos integradores e fechamento;nuclear;escopo ampliado
+T089;T072;Trauma pélvico e perineal: fratura instável, tamponamento pré-peritoneal, angioembolização, REBOA, lesão de bexiga e uretra e ferida perineal;Trauma de extremidade, pelve e vascular;nuclear;escopo ampliado
 T090;T073;Abdome agudo em anticoagulado;Casos integradores e fechamento;complementar;mantido
 T091;T074;Hérnia encarcerada com isquemia;Casos integradores e fechamento;complementar;mantido
 T092;T075;Trauma de face com via aérea ameaçada;Casos integradores e fechamento;eletivo;mantido
 T093;T076;Grande queimado com trauma associado;Casos integradores e fechamento;eletivo;mantido
-T094;T077;Caso integrador transversal: consolidação do bloco de trauma e fechamento do ciclo clínico;Casos integradores e fechamento;nuclear;mantido
+T094;T077;Caso integrador transversal: consolidação do bloco de trauma e fechamento do ciclo clínico;Casos integradores e fechamento;complementar;mantido
 T095;T079;Ultrassom point-of-care do cirurgião: pulmonar, cardíaco focado, vascular, eFAST seriado, RUSH, volemia e decisão cirúrgica;Imagem pelo cirurgião;complementar;mantido
 T096;T110;Radiologia de urgência interpretada pelo cirurgião: leitura sistemática;Imagem pelo cirurgião;eletivo;mantido
 T097;T081;Procedimentos à beira-leito com métrica de aquisição: toracostomia, cricotireoidostomia, acessos, drenagens, toracocentese, paracentese e retirada de dreno;Procedimentos à beira-leito;complementar;mantido
@@ -109,17 +109,17 @@ T107;T087;Cuidados perioperatórios no paciente idoso: fragilidade, polifarmáci
 T108;T088;Cuidados perioperatórios no paciente pediátrico;Avaliação de risco perioperatório;eletivo;mantido
 T109;T091;Cardiopatia no paciente cirúrgico de urgência;Avaliação de risco perioperatório;complementar;mantido
 T110;T151;Paciente cirrótico na cirurgia de urgência: estratificação (Child, MELD), coagulopatia, ascite e quando não operar;Avaliação de risco perioperatório;complementar;mantido
-T111;T089;Fluidoterapia, eletrólitos, equilíbrio ácido-base e distúrbios metabólicos no perioperatório;Suporte perioperatório e farmacologia;complementar;mantido
+T111;T089;Fluidoterapia, eletrólitos, equilíbrio ácido-base e distúrbios metabólicos no perioperatório;Suporte perioperatório e farmacologia;nuclear;mantido
 T112;T090;Nutrição enteral e parenteral no paciente cirúrgico e síndrome de realimentação;Suporte perioperatório e farmacologia;eletivo;mantido
 T113;T093;Antibioticoterapia racional e stewardship em cirurgia de urgência;Suporte perioperatório e farmacologia;complementar;mantido
-T114;T094;Farmacologia do paciente cirúrgico de urgência: anticoagulação, antiagregação e reversão;Suporte perioperatório e farmacologia;complementar;mantido
+T114;T094;Farmacologia do paciente cirúrgico de urgência: anticoagulação, antiagregação, reversão e distúrbios da hemostasia;Suporte perioperatório e farmacologia;complementar;escopo ampliado
 T115;T095;Abdome agudo na gestante: diagnóstico diferencial, imagem e preservação do binômio;Ginecologia e obstetrícia na urgência;complementar;mantido
 T116;T096;Emergências obstétricas hemorrágicas: reconhecimento do choque e ativação da obstetrícia;Ginecologia e obstetrícia na urgência;eletivo;mantido
 T117;T097;Ectópica rota e hemoperitônio: diagnóstico e preservação reprodutiva;Ginecologia e obstetrícia na urgência;eletivo;mantido
 T118;T098;Emergências ginecológicas não obstétricas: torção anexial e abscesso tubo-ovariano;Ginecologia e obstetrícia na urgência;eletivo;mantido
-T119;T138;Trauma na gestante: prioridades maternas, avaliação fetal e cesárea perimortem;Ginecologia e obstetrícia na urgência;eletivo;mantido
+T119;T138;Trauma na gestante: prioridades maternas, avaliação fetal e cesárea perimortem;Ginecologia e obstetrícia na urgência;complementar;mantido
 T120;T099;Abdome agudo no lactente e na criança: apendicite, intussuscepção, Meckel e hérnia encarcerada;Cirurgia pediátrica de urgência;eletivo;mantido
-T121;T100;Trauma na criança: particularidades anatômicas e manejo não operatório;Cirurgia pediátrica de urgência;eletivo;mantido
+T121;T100;Trauma na criança: particularidades anatômicas e manejo não operatório;Cirurgia pediátrica de urgência;complementar;mantido
 T122;T101;Endoscopia digestiva alta diagnóstica e terapêutica na urgência;Endoscopia digestiva na urgência;complementar;mantido
 T123;T102;Colonoscopia diagnóstica e terapêutica na urgência;Endoscopia digestiva na urgência;eletivo;mantido
 T124;T103;Complicações de procedimentos endoscópicos;Endoscopia digestiva na urgência;eletivo;mantido
@@ -130,9 +130,9 @@ T128;T109;Laparoscopia no abdome agudo não traumático e videolaparoscopia no t
 T129;T113;Sistemas de trauma, triagem, incidente com múltiplas vítimas e incidente químico, biológico, radiológico e nuclear;Auditoria, governança e sistemas;complementar;mantido
 T130;T114;Auditoria de protocolos, indicadores de qualidade das diretrizes e escores de trauma e de cirurgia de urgência (RTS, ISS, TRISS, AAST);Auditoria, governança e sistemas;complementar;escopo ampliado
 T131;T115;Revisão de mortalidade e morbidade: método, condução e aprendizado institucional;Auditoria, governança e sistemas;complementar;mantido
-T132;T116;Telemedicina, regulação e transferência inter-hospitalar em trauma;Auditoria, governança e sistemas;complementar;mantido
+T132;T116;Pré-hospitalar, imobilização e transporte, telemedicina, regulação e transferência inter-hospitalar em trauma;Auditoria, governança e sistemas;complementar;escopo ampliado
 T133;;Registro de trauma, vigilância e painéis de desempenho do serviço: da ficha ao indicador;Auditoria, governança e sistemas;complementar;novo
-T134;;Custos e economia em saúde na urgência: custo-efetividade de protocolos, desperdício e o argumento financeiro de uma diretriz;Auditoria, governança e sistemas;eletivo;novo
+T134;;SUS e economia em saúde na urgência: financiamento, regulação, assistência farmacêutica, custos e custo-efetividade de protocolos;Auditoria, governança e sistemas;eletivo;escopo ampliado
 T135;T117;A pergunta clínica estruturada: PICO, PECO e a construção da pergunta que a literatura pode responder;Medicina baseada em evidências — ler e entender;eletivo;mantido
 T136;T118;Desenhos de estudo em cirurgia: ensaio clínico, coorte, caso-controle, série de casos e registro;Medicina baseada em evidências — ler e entender;eletivo;mantido
 T137;T119;Medidas de efeito e de erro: risco relativo, razão de chances, hazard ratio, NNT, intervalo de confiança, poder, valor de p e vieses da literatura cirúrgica;Medicina baseada em evidências — ler e entender;eletivo;mantido

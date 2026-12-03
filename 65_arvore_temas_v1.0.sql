@@ -30,7 +30,7 @@ INSERT INTO req VALUES
 ('T058','T057'), ('T059','T057'), ('T060','T057 T114'), ('T062','T067'), ('T063','T066'), ('T064','T051 T059'),
 ('T065','T066 T059'), ('T066','T052'), ('T067','T066'), ('T068','T066 T011'), ('T069','T066'), ('T070','T031'),
 ('T071','T013'), ('T072','T071'), ('T073','T004'), ('T074','T073'), ('T076','T001'), ('T077','T076 T002'),
-('T078','T076'), ('T079','T023'), ('T080','T079'), ('T085','T040'), ('T086','T001'), ('T088','T040 T005'),
+('T078','T076'), ('T079','T023'), ('T080','T023 T089'), ('T085','T040'), ('T086','T001'), ('T088','T040 T005'),
 ('T089','T038 T005'), ('T090','T114'), ('T091','T053'), ('T092','T043'), ('T093','T077'), ('T094','T088 T089 T028 T019'),
 ('T095','T003'), ('T096','T003'), ('T097','T015 T002'), ('T098','T097'), ('T099','T097'), ('T101','T113'),
 ('T102','T100'), ('T103','T001'), ('T104','T130'), ('T105','T100'), ('T107','T106'), ('T108','T106'),
@@ -43,6 +43,7 @@ INSERT INTO req VALUES
 ('T149','T132'), ('T150','T149')
 ;
 -- 19/11/2026, revisao dos 39 temas: T044 <- T002 T004 (antes T030) e T069 <- T066 (antes T068).
+-- 03/12/2026, T080 entra no nucleo: T080 <- T023 T089 (antes T079, que nao e principal).
 -- Enxugada em 19/11/2026 (aprovada pela coordenacao): 29 mudancas, 161 relacoes, cadeia maxima 6;
 --  ver docs/arvore_dependencias_proposta_2026-11-19.md. Avulsos (sem mae nem filho): T006, T032, T034, T055, T061, T075, T081, T082, T083, T084, T087.
 -- Revisao da coordenacao em 15/11/2026: 150 temas confirmados; sugestoes S1-S5 aplicadas (169 relacoes):

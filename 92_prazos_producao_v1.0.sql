@@ -32,7 +32,7 @@ SELECT t.tema_id, v.ordem, v.data
   (9, 'T-007', DATE '2027-05-13'),
   (10, 'T-009', DATE '2027-05-20'),
   (11, 'T-013', DATE '2027-06-03'),
-  (12, 'T-014', DATE '2027-06-10'),
+  (12, 'T-111', DATE '2027-06-10'),
   (13, 'T-026', DATE '2027-06-17'),
   (14, 'T-038', DATE '2027-06-24'),
   (15, 'T-049', DATE '2027-07-01'),
@@ -59,7 +59,7 @@ SELECT t.tema_id, v.ordem, v.data
   (36, 'T-035', DATE '2028-02-03'),
   (37, 'T-088', DATE '2028-02-10'),
   (38, 'T-089', DATE '2028-02-17'),
-  (39, 'T-094', DATE '2028-02-24')) v(ordem, codigo, data)
+  (39, 'T-080', DATE '2028-02-24')) v(ordem, codigo, data)
   JOIN app.tema t ON t.codigo = v.codigo
 ON CONFLICT (tema_id) DO UPDATE SET ordem = EXCLUDED.ordem, data = EXCLUDED.data;
 -- Revisao dos 39 temas (19/11/2026): tema que deixou de ser principal sai do calendario de producao.
