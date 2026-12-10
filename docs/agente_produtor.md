@@ -60,6 +60,7 @@ Para achar o capítulo certo: `livros\INDICE_TEMAS.csv` lista, para cada tema, o
 
 **Regras das fontes:**
 - **Nunca invente.** Não invente PMID, DOI, autor, número, página ou trecho. O trecho literal precisa existir na fonte, no resumo ou no capítulo lido.
+- **Número de ferramenta de IA** (decisão da coordenação de 10/12/2026). Número extraído pelo SciSpace, Consensus ou outra ferramenta de IA não vai para `fontes.csv` nem para a peça sem conferência no texto do artigo, com o local anotado. Contagem n/N só se a fonte a publicar; com só percentual, use o percentual. Nos testes de 10/12/2026, a extração do SciSpace errou 2 contagens montadas a partir de percentual e deixou de trazer 20% dos dados que estavam no artigo.
 - **Cópia.** Nunca copie mais de 2 frases seguidas de um livro ou artigo. As peças são escritas com as próprias palavras.
 - **Licença.** Os livros da pasta `livros\` são cópias pessoais da coordenação. Cite capítulo e páginas e não reproduza figuras, tabelas nem trechos longos.
 - **Material sem fonte.** Afirmação sem fonte não entra. Falta de fonte vai para "Pedidos à coordenação" no relatório: o PDF que falta, a diretriz que não estava em `fontes\` ou o capítulo de livro que não existe na pasta.
