@@ -21,7 +21,7 @@ publicoExtraRouter.get('/agenda/:token', async (req, res, next) => {
     const token = String(req.params.token).replace(/\.ics$/, '');
     const ev = await withMaestro(null, async (x) => (await x.query('SELECT * FROM app.agenda_por_token($1)', [token])).rows as
       { uid: string; inicio: Date; titulo: string; descricao: string; link: string | null }[]);
-    const durMin = 90;
+    const durMin = 60;
     const linhas = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Programa CUT//Agenda//PT', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:CUT · Curso de Cirurgia Geral, Urgência e Trauma', 'X-WR-TIMEZONE:America/Sao_Paulo'];
     for (const e of ev) {

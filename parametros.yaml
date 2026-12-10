@@ -1,0 +1,65 @@
+# parametros.yaml: fonte única dos parâmetros do curso CUT.
+# Criado em 30/11/2026 (Projeto 2, rodada A), conforme as decisões da coordenação nessa data.
+#
+# Como ler este arquivo:
+#   - No fim de cada linha com valor há "# fonte: arquivo:linha", que diz onde o valor aparece hoje no repositório.
+#   - Nesta rodada o arquivo NÃO alimenta nenhum script: só ferramentas/parametros.py o lê (modos --verificar e --gerar).
+#   - O link do Meet NÃO entra aqui: fica só no banco (decisão de 30/11/2026).
+#   - A duração do encontro vale 60 minutos. O banco ainda guarda 90 em app.config_curso (duracao_aula_min):
+#     a troca no banco é feita por script separado, depois de backup, e não por este arquivo.
+#   - Os números da lista de ondas precisam concordar com os de "prazos"; o --verificar confere.
+
+curso:
+  nome: "CUT · Curso de Cirurgia Geral, Urgência e Trauma"   # fonte: modelos/acabamento_v1.0/pwa/index.html:14
+  nome_sem_acento: "Curso de Cirurgia Geral, Urgencia e Trauma"   # fonte: 01_instalar_v4.4_linhas:4
+  sigla: "CUT"   # fonte: modelos/acabamento_v1.0/pwa/public/manifest.webmanifest:3
+  nomes_antigos: ["Programa de Cirurgia de Urgência e Trauma", "UE TRAUMA"]   # fonte: T001_podcast_roteiro.md:9; 83_ajustes_v2p_v1.0.sql:123
+
+programa:
+  total_temas: 150   # fonte: docs/decisoes_vigentes.md:22
+  modulos: 32   # fonte: docs/decisoes_vigentes.md:22
+  principais: 39   # fonte: docs/decisoes_vigentes.md:22
+  eletivos: 70   # fonte: 53_temas_programa_v1.0.sql:30-179
+  complementares: 41   # fonte: 53_temas_programa_v1.0.sql:30-179
+
+encontro:
+  dia: "quinta"   # fonte: docs/calendario_aulas_2027_2028.md:3
+  hora: "20:00"   # fonte: 48_agenda_aulas_v1.0.sql:113
+  fuso: "America/Sao_Paulo"   # fonte: 48_agenda_aulas_v1.0.sql:76
+  plataforma: "Google Meet"   # fonte: docs/calendario_aulas_2027_2028.md:3
+  duracao_min: 60   # fonte: docs/decisoes_vigentes.md:41
+  formato_min: {aula: 20, caso: 15, votacao: 10, sintese: 5, fechamento: 5}   # fonte: docs/decisoes_vigentes.md:41
+  # folga_atrasos_min: decisão de 30/11/2026; a linha 41 de docs/decisoes_vigentes.md traz os blocos e os 60 min, mas não cita a folga
+  folga_atrasos_min: 5   # fonte: docs/decisoes_vigentes.md:41
+
+ciclo:
+  inicio: "2027-03-04"   # fonte: 48_agenda_aulas_v1.0.sql:113
+  fim: "2028-02-24"   # fonte: 48_agenda_aulas_v1.0.sql:113
+  recesso: {inicio: "2027-11-17", fim: "2028-01-07"}   # fonte: 48_agenda_aulas_v1.0.sql:113
+
+ondas:
+  por_tema: 6   # fonte: 43_calendario_lembretes_v1.0.sql:2
+  # abre_dias: dias a partir do dia da aula (meia-noite do fuso do curso); POS-D0 abre na hora da aula.
+  lista:
+    - {n: 1, codigo: "PRE1", abre_dias: -15, fecha_dias: 180}   # fonte: 43_calendario_lembretes_v1.0.sql:36
+    - {n: 2, codigo: "PRE2", abre_dias: -15, fecha_horas_antes_da_aula: 1}   # fonte: 43_calendario_lembretes_v1.0.sql:37
+    - {n: 3, codigo: "POS-D0", abre_dias: 0, fecha_dias: 180}   # fonte: 43_calendario_lembretes_v1.0.sql:38
+    - {n: 4, codigo: "POS-D15", abre_dias: 15, fecha_dias: 180}   # fonte: 43_calendario_lembretes_v1.0.sql:39
+    - {n: 5, codigo: "POS-D45", abre_dias: 45, fecha_dias: 180}   # fonte: 43_calendario_lembretes_v1.0.sql:40
+    - {n: 6, codigo: "POS-D90", abre_dias: 90, fecha_dias: 180}   # fonte: 43_calendario_lembretes_v1.0.sql:41
+
+prazos:
+  producao_semanas_antes: 6   # fonte: docs/decisoes_vigentes.md:40
+  revisao_semanas_antes: 3   # fonte: docs/decisoes_vigentes.md:40
+  pretest1_dias_antes: 15   # fonte: docs/decisoes_vigentes.md:40
+  duvida_horas: 24   # fonte: docs/decisoes_vigentes.md:70
+  testes_fecham_dias_depois: 180   # fonte: 43_calendario_lembretes_v1.0.sql:36
+
+presenca:
+  minima_pct: 50   # fonte: 66_mural_presenca_v1.0.sql:21
+  horas_por_tema: 4   # fonte: 66_mural_presenca_v1.0.sql:20
+
+# Ocorrências que o --verificar mostra como "exceção registrada" (não contam como divergência).
+# Cada uma precisa conferir com o arquivo citado: o --verificar acusa a exceção que deixar de valer.
+excecoes:
+  - {arquivo: "docs/padrao_sintese_evidencia_v1.1.md", linha: 29, valor: 147, motivo: "nome de um arquivo externo do Drive (TEMPLATE_PRODUCAO_TEMA_147_temas.txt), não é a contagem de temas"}   # fonte: docs/padrao_sintese_evidencia_v1.1.md:29
