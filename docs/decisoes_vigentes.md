@@ -45,6 +45,7 @@ Como usar:
 | 16/11/2026 | Antes da aula: toda a teoria de base. Aula: não repete a teoria; aprofunda em caso com pontos de decisão, técnica do procedimento central, anatomia cirúrgica e complicações. Depois da aula: consolida e leva ao plantão. |
 | — | Prazos: produção pronta 6 semanas antes da aula; revisão concluída 3 semanas antes; pré-teste 1 abre 15 dias antes. |
 | 24/11/2026 | Encontro de 60 minutos: aula do residente 20, caso 15, votação 10, síntese do R+ 5, fechamento do preceptor 5. |
+| 30/11/2026 | Folga de 5 minutos para atrasos dentro do encontro de 60: blocos 55 + folga 5 (`parametros.yaml`). |
 | 03/12/2026 | Ao produzir cada tema, conferir contra o texto se ele cobre os itens das matrizes atribuídos a ele no cruzamento. |
 | — | Podcast: voz sintética local, declarada no áudio e na página; nunca imitar voz de pessoa real. |
 
@@ -76,6 +77,8 @@ Como usar:
 | 19/11/2026 | CRM e UF no cadastro do aluno. |
 | 19/11/2026 | Simulado do estudo dirigido: questões das ondas feitas e dos temas fechados. |
 | — | Resposta a dúvida de aluno em até 24 horas. |
+| 10/12/2026 | Ramo único do repositório: `main`. O executor-v2 (v2z43 a v2z46) e o rodada-f-2026-11-30 (Projeto 2, `parametros.yaml`) foram juntados nele; trabalho novo vai para o `main`, só com commits normais. |
+| 10/12/2026 | Pastas no Ubuntu: `~/Curso-UE` é a instalação (aplicativo, banco e ponte); a cópia ligada ao git fica em `~/Curso-UE_copia_git_NAO_e_a_instalacao` e não se instala a partir dela. |
 
 ## Decisões de tema
 

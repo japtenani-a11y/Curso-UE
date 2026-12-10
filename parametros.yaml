@@ -19,8 +19,8 @@ programa:
   total_temas: 150   # fonte: docs/decisoes_vigentes.md:22
   modulos: 32   # fonte: docs/decisoes_vigentes.md:22
   principais: 39   # fonte: docs/decisoes_vigentes.md:22
-  eletivos: 70   # fonte: 53_temas_programa_v1.0.sql:30-179
-  complementares: 41   # fonte: 53_temas_programa_v1.0.sql:30-179
+  eletivos: 61   # fonte: 53_temas_programa_v1.0.sql:30-179
+  complementares: 50   # fonte: 53_temas_programa_v1.0.sql:30-179
 
 encontro:
   dia: "quinta"   # fonte: docs/calendario_aulas_2027_2028.md:3

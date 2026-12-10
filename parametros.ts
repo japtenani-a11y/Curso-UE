@@ -14,8 +14,8 @@ export const PARAMETROS = {
     "total_temas": 150,
     "modulos": 32,
     "principais": 39,
-    "eletivos": 70,
-    "complementares": 41
+    "eletivos": 61,
+    "complementares": 50
   },
   "encontro": {
     "dia": "quinta",
