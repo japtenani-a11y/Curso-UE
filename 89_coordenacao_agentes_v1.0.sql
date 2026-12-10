@@ -323,12 +323,19 @@ DECLARE
   x JSONB;
   n INT := 0;
 BEGIN
-  IF ag IS NULL OR ag NOT IN ('duvidas', 'pecas', 'conteudo', 'atrasados', 'indicadores', 'fontes') OR jsonb_typeof(p -> 'propostas') <> 'array' THEN
+  -- 10/12/2026: aceita tambem os agentes do SQL 106 (planejador, ondas, supervisor); antes eles eram recusados aqui
+  IF ag IS NULL OR ag NOT IN ('duvidas', 'pecas', 'conteudo', 'atrasados', 'indicadores', 'fontes', 'planejador', 'ondas', 'supervisor')
+     OR jsonb_typeof(p -> 'propostas') <> 'array' THEN
     RAISE EXCEPTION 'arquivo_de_propostas_invalido: agente desconhecido ou sem a lista "propostas"';
   END IF;
   FOR x IN SELECT * FROM jsonb_array_elements(p -> 'propostas') LOOP
     IF NOT app.coord_tipo_valido(ag, x ->> 'tipo') THEN RAISE EXCEPTION 'tipo_invalido: % / %', ag, x ->> 'tipo'; END IF;
-    IF coalesce(x ->> 'titulo', '') = '' OR jsonb_typeof(x -> 'proposta') <> 'object' THEN RAISE EXCEPTION 'proposta_sem_titulo_ou_conteudo'; END IF;
+    IF jsonb_typeof(x -> 'proposta') IS DISTINCT FROM 'object' THEN RAISE EXCEPTION 'proposta_sem_titulo_ou_conteudo'; END IF;
+    -- 10/12/2026: sem titulo, monta um a partir do agente, do tipo e do alvo (a skill do planejador nao pede titulo)
+    IF coalesce(btrim(x ->> 'titulo'), '') = '' THEN
+      x := x || jsonb_build_object('titulo', initcap(ag) || ' · ' || (x ->> 'tipo')
+             || coalesce(' · ' || coalesce(x -> 'alvo' ->> 'tema', x -> 'alvo' ->> 'semana', x -> 'alvo' ->> 'mes'), ''));
+    END IF;
     -- nova proposta para o mesmo alvo substitui a que ainda aguardava
     UPDATE app.proposta_agente SET status = 'substituida'
      WHERE agente = ag AND tipo = x ->> 'tipo' AND alvo = coalesce(x -> 'alvo', '{}'::jsonb) AND status = 'aguardando';
