@@ -22,14 +22,15 @@
 12.20 Nível 0.
 12.21 Banco interno do serviço, desatualizado (dados até 2021).
 
-Respostas de 19/11/2026 (acionamento da equipe de trauma):
+## Respostas da coordenação (30/11/2026)
 
-12.22 Acionamento máximo: centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência. Acionamento parcial: medicina de emergência, cirurgia do trauma e quem mais for necessário para o caso.
-12.23 Sim, os critérios propostos servem.
-12.24 Não há registro do horário de chegada do cirurgião; ele chega sempre junto com a equipe de trauma.
-Outras decisões: sem questões novas de acionamento nas ondas; G16 a G18 ficam sem trecho literal; P18 a P21 são da Ficha 1 proposta do HC-FMRP.
+12.22 Acionamento máximo: centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência. Acionamento parcial: medicina de emergência, trauma e quem mais for necessário. (Decisão de tema T001 de 19/11/2026, registrada em decisoes_vigentes.md; transcrita aqui a pedido da coordenação em 30/11/2026.)
+12.23 Acionamento máximo pelos 8 critérios do ACS; parcial pelos critérios publicados (afirmações G15 a G18). (Mesma decisão de 19/11/2026.)
+12.24 Hoje o horário de chegada do cirurgião do trauma à sala não fica anotado. Considerar o horário de chegada do cirurgião como o mesmo da entrada do paciente na sala.
+12.24 (complemento, 30/11/2026) Indicador "cirurgião à beira do leito em até 15 minutos no acionamento máximo" substituído por "cirurgião avisado antes da chegada do paciente" (medido pelo aviso por bip no pré-aviso do NIR). Decisão da coordenação.
+12.24 (fonte do dado, 30/11/2026) O horário do aviso por bip ao cirurgião fica registrado na central de bips; é a fonte do indicador "cirurgião avisado antes da chegada do paciente". Decisão da coordenação.
 
-Respostas de 03/12/2026 (criança e gestante, recomendação 13):
+## Respostas da coordenação (03/12/2026): criança e gestante, recomendação 13
 
 13.1 A criança é atendida em local próprio na pediatria, com o pediatra junto; UTI pediátrica de retaguarda.
 13.2 Sim, há o material pediátrico.
