@@ -1,6 +1,6 @@
 # CUT · Decisões vigentes da coordenação
 
-Fonte única das decisões que valem para todos os agentes, skills e conversas. Atualizado em 24/11/2026.
+Fonte única das decisões que valem para todos os agentes, skills e conversas. Atualizado em 10/12/2026.
 
 Como usar:
 - Leia este arquivo antes de trabalhar. Ele fica em `referencia/decisoes_vigentes.md` na pasta CUT_coordenacao (a ponte copia do repositório a cada rodada) e em `docs/decisoes_vigentes.md` no repositório.
@@ -31,6 +31,7 @@ Como usar:
 | 22/11/2026 | Livro Minimally Invasive Surgery Trauma (Cezillo e Pereira, Springer, 2026) entra como livro (`livros/MIST`). |
 | 22/11/2026 | Diretrizes ACS TQP (Best Practices Guidelines), inclusive as que proíbem uso em IA (transfusão, coluna, geniturinário, parede torácica), seguem o fluxo normal de fontes. |
 | 16/11/2026 | A proposta do triador de fontes é aprovada automaticamente. |
+| 10/12/2026 | Número extraído por ferramenta de IA (SciSpace, Consensus ou outra) só entra depois de conferido no texto do artigo, com o local anotado. Contagem n/N só entra se a fonte a publicar; quando o artigo dá só percentual, registra-se o percentual. "Não encontrado" de ferramenta de IA não vale como falta na fonte. |
 
 ## Produção de tema
 
