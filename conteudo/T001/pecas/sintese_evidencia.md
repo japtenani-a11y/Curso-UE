@@ -1,6 +1,6 @@
 # T001 — Síntese de evidência: consenso, disputa, lacunas e controvérsias
 
-Tempo de leitura: cerca de 12 minutos. Entre parênteses, no início de cada item da disputa, o desenho do estudo que sustenta o dado. Códigos: [D#] livro-texto (camada 2: Mattox, Trauma 9ª ed., capítulos 10, 13, 14, 18, 28, 39, 44, 45 e 57, e o manual do European Trauma Course); [P#] protocolo e ficha do serviço (camada 3); [A#] artigos (camada 4: A1 a A58); [G#] diretriz ou consenso (camada 5). Em "Consenso" estão os pontos em que livro-texto, protocolo e diretriz concordam; o nível de evidência de cada um vai entre parênteses quando não é só doutrina.
+Tempo de leitura: cerca de 14 minutos. Entre parênteses, no início de cada item da disputa, o desenho do estudo que sustenta o dado. Códigos: [D#] livro-texto (camada 2: Mattox, Trauma 9ª ed., capítulos 10, 13, 14, 18, 28, 39, 44, 45 e 57, e o manual do European Trauma Course); [P#] protocolo e ficha do serviço (camada 3); [A#] artigos (camada 4: A1 a A58); [G#] diretriz ou consenso (camada 5). Em "Consenso" estão os pontos em que livro-texto, protocolo e diretriz concordam; o nível de evidência de cada um vai entre parênteses quando não é só doutrina.
 
 ## Consenso
 
@@ -12,7 +12,9 @@ Tempo de leitura: cerca de 12 minutos. Entre parênteses, no início de cada ite
 - **Neurológico e exposição.** Glasgow na chegada e repetido [D16]; agitação também é sinal de choque classe III e IV [D17]. Despir por completo [D18] e, terminado o exame, aquecer: mantas, ar forçado e fluidos aquecidos [D19].
 - **Avaliação secundária e terciária.** A secundária é história (AMPLA) e exame completos para achar todas as demais lesões [D20, D21]. A terciária é feita depois da ressuscitação e das cirurgias [D31] e, com a revisão das imagens, reduz lesões não identificadas [D30].
 - **Adjuntos e destino.** Os adjuntos da primária são radiografia de tórax e pelve, FAST ou eFAST e aspiração peritoneal [D53]. O instável não vai à tomografia [D52].
-- **Equipe.** A ressuscitação horizontal, com tarefas simultâneas, é a preferida [D42]. No centro de trauma, o líder é o cirurgião do trauma [D22]; treinandos podem liderar sob supervisão próxima [D29]. A passagem do pré-hospitalar é estruturada (MIST) [D23] e dura no máximo 45 segundos a 1 minuto [D24].
+- **Equipe.** A ressuscitação horizontal, com tarefas simultâneas, é a preferida [D42]. No centro de trauma, o líder é o cirurgião do trauma [D22]; treinandos podem liderar sob supervisão próxima [D29]. A passagem do pré-hospitalar é estruturada (MIST) [D23] e dura no máximo 45 segundos a 1 minuto [D24]. Alça fechada, pausas táticas e assertividade graduada sustentam o modelo mental compartilhado [D138, D139]. (Revisão de 16 estudos.) Liderança forte melhora a rapidez e a completude das avaliações primária e secundária [A63]; a liderança diretiva funciona melhor no paciente grave ou com equipe inexperiente, e a que delega, no caso menos grave com equipe experiente [A61]; os programas de treinamento com aula e simulação melhoraram o desempenho da equipe [A62].
+- **Criança** (ATLS 11). A hipóxia é a causa mais comum de morte evitável [D105]. A pressão cai tarde: até 30% de perda sem queda da sistólica [D109]; taquicardia e perfusão da pele são as pistas [D108]; hipotensão é choque descompensado [D110]. Reposição de 20 mL/kg de cristaloide e depois 10 mL/kg de hemácias ou sangue total, ou sangue desde o início se disponível [D113, D114]. Intraósseo na tíbia proximal [D116].
+- **Gestante** (ATLS 11). Mãe primeiro, feto depois, antes da secundária [D121]. Deslocamento uterino para a esquerda a partir da 18ª semana [D123, D124]. Perda de 1.200 a 1.500 mL sem sinais [D120]; transfusão maciça cedo e sem vasopressor como primeira linha [D129, D130]; obstetrícia avisada junto com a equipe acima de 20 semanas [D131]; anti-Rh na Rh negativo [D134]; cesárea ressuscitativa na parada sem retorno após 5 minutos com útero na altura do umbigo ou acima [D135].
 - **Estrutura melhora o processo** (revisões e ensaio randomizado por conglomerados). Checklist pode melhorar a adesão ao ATLS e o fluxo [A8, A11]; o formulário de admissão melhorou 14 de 16 indicadores [A13] e levou o registro da via aérea de 72,9% para 98,4% [A14], em ensaio randomizado por conglomerados em hospitais não terciários de Gana [A45].
 
 ## Disputa
@@ -41,6 +43,9 @@ Tempo de leitura: cerca de 12 minutos. Entre parênteses, no início de cada ite
 - (Revisão.) Não há abordagem baseada em evidência para a hipotermia no trauma [A37], que atinge até dois terços dos graves [A36].
 - (Duas coortes retrospectivas.) Lesões com diagnóstico tardio persistem: 13,9% mesmo com TC de corpo inteiro [A42]; lesão potencialmente letal após a terciária em 0,26% [A41].
 - (Estudo prospectivo observacional multicêntrico.) Na parada traumática, a adrenalina associou-se a menor sobrevida em 7 dias (OR 0,20), em dado observacional [A31].
+- (Coorte retrospectiva de registro.) Na criança, os critérios de sinais vitais do ATLS tiveram sensibilidade de 54,5% para trauma maior, e os do PALS, especificidade de 25,1% [A60]: nenhum dos dois separa bem quem tem lesão grave.
+- (Livro-texto, ATLS 11.) Não se sabe se o ácido tranexâmico reduz a mortalidade da gestante com trauma [D137].
+- (Revisão.) O efeito da liderança foi medido no processo; falta mostrar o efeito no desfecho do paciente [A64].
 
 ## Controvérsias para a aula
 
@@ -58,5 +63,6 @@ Para quem quiser seguir o caminho da pesquisa. Cada ideia nasce de uma disputa o
 3. **Estudo prospectivo de acurácia diagnóstica.** Ultrassom à beira do leito (eFAST) para pneumotórax no trauma fechado e penetrante, com a tomografia como padrão de referência [A29, A30, A47].
 4. **Estudo de intervenção educacional (quase-experimental, antes e depois).** Retenção do conhecimento da avaliação inicial em residentes com pós-testes espaçados (D+15, D+45 e D+90), usando os dados do próprio programa. Este só com autorização da coordenação do curso e aprovação do comitê de ética, porque usa dados dos alunos.
 5. **Coorte prospectiva (observacional).** Hipotermia na chegada e durante a primeira hora no trauma grave: incidência, medidas de aquecimento realmente aplicadas e associação com coagulopatia e mortalidade [A36, A37].
+6. **Estudo de acurácia diagnóstica (retrospectivo).** Desempenho dos critérios de sinais vitais do ATLS e do PALS para identificar trauma grave nas crianças atendidas na UE-HCFMRP [A60].
 6. **Auditoria (coorte retrospectiva).** Adesão aos critérios de acionamento do time de trauma no serviço e desfecho dos subtriados [A53, A54].
 7. **Coorte prospectiva.** Momento da intubação no paciente com hemorragia exsanguinante (antes ou depois do início da transfusão) e colapso após a indução [G2, G3, D47].

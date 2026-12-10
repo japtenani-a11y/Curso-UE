@@ -6,6 +6,14 @@ Entradas marcadas [FUNDIDO] ou repetidas sob o mesmo codigo: a busca do tema que
 CUT - Curso de Cirurgia Geral, Urgencia e Trauma - 150 temas - 32 modulos (fusao e temas novos em 18/11/2026, no fim do arquivo)
 Atualizada em 13/11/2026 (substitui BUSCAS_PUBMED_147_temas e as partes 1 a 4)
 
+EDICAO DE 03/12/2026 (cruzamento com as matrizes CNRM, CBC e SBAIT; decisao da coordenacao)
+- 19 temas tiveram o titulo atualizado (escopo ampliado); o titulo anterior fica anotado no proprio tema.
+- As linhas antigas NAO mudaram. Cada secao nova ganhou uma busca complementar, logo abaixo da linha do tema:
+  13 buscas novas, validadas no PubMed em 03/12/2026 (88 a 1.549 registros), e 8 secoes que reaproveitam a
+  linha de outro tema (ex.: a secao de sindrome compartimental de T009 usa a linha de T010).
+- Nucleo: entram T080 e T111; T014 e T094 passam a complementares; T089 vira trauma pelvico e perineal.
+- Ver docs/reorganizacao_matrizes_2026-12-03.md.
+
 O QUE MUDOU NESTA EDICAO
 - Entraram 3 temas: T136 (modulo 5), T137 (modulo 1) e T138 (modulo 16).
 - As 147 buscas anteriores foram mantidas sem alteracao (a linha nao muda entre edicoes).
@@ -62,10 +70,18 @@ AS 150 BUSCAS: nenhuma acima de 10.000, nenhuma abaixo de 80. Faixa 122 a 9.601.
 MODULO 1 - REANIMACAO E VIA AEREA NO TRAUMA
 estabilizar o doente nas primeiras horas
 
-T001 Avaliacao inicial do traumatizado: o que mudou no xABCDE
+T001 Avaliacao inicial do traumatizado: o que mudou no xABCDE, populacoes especiais e acionamento e lideranca da equipe de trauma   [titulo atualizado em 03/12/2026; antes: Avaliacao inicial do traumatizado: o que mudou no xABCDE]
 Grau 1 - 510 registros
 
 ("advanced trauma life support"[tiab] OR "ATLS"[tiab] OR "primary survey"[tiab] OR "xABCDE"[tiab] OR "ABCDE approach"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao populacoes especiais: crianca e gestante - 132 registros
+
+("pediatric trauma"[tiab] OR "injured children"[tiab] OR "trauma in pregnancy"[tiab] OR "pregnant trauma"[tiab] OR "injured pregnant"[tiab]) AND ("primary survey"[tiab] OR "initial assessment"[tiab] OR "trauma resuscitation"[tiab] OR "initial management"[tiab] OR "trauma team activation"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao lideranca da equipe de trauma - 88 registros
+
+("trauma team leader"[tiab] OR "trauma team leadership"[tiab] OR "team leader"[tiab] OR leadership[tiab]) AND ("trauma team"[tiab] OR "trauma resuscitation"[tiab] OR "trauma bay"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 T002 Via aerea no trauma: falha, cricotireoidostomia e via aerea cirurgica
 Grau 2 - 3208 registros
@@ -77,10 +93,14 @@ Grau 2 - 145 registros
 
 ("focused assessment with sonography"[tiab] OR eFAST[tiab] OR FAST[ti] OR "computed tomography"[ti]) AND ("abdominal trauma"[tiab] OR "blunt abdominal trauma"[tiab] OR "multiple trauma"[mh]) AND (diagnosis[ti] OR "diagnostic imaging"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T004 Choque hemorragico: fisiologia e metas de ressuscitacao
+T004 Choque hemorragico e resposta endocrino-metabolica ao trauma: fisiologia e metas de ressuscitacao   [titulo atualizado em 03/12/2026; antes: Choque hemorragico: fisiologia e metas de ressuscitacao]
 Grau 3 - 5361 registros
 
 ("hemorrhagic shock"[mh] OR "hemorrhagic shock"[tiab] OR "damage control resuscitation"[tiab] OR "permissive hypotension"[tiab] OR "resuscitation"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao resposta endocrino-metabolica ao trauma - 687 registros
+
+("metabolic response to injury"[tiab] OR "stress response"[tiab] OR hypermetabolism[tiab] OR "endocrine response"[tiab] OR catabolism[tiab]) AND (trauma[ti] OR injury[ti] OR injured[ti] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 T005 Coagulopatia do trauma, diamante letal, TXA e transfusao
 Grau 3 - 4732 registros
@@ -101,10 +121,12 @@ Grau 3 - 847 registros
 MODULO 2 - CONTROLE DE DANOS E ABDOME ABERTO
 abreviar a cirurgia e conduzir o abdome que nao fecha
 
-T009 Cirurgia de controle de danos: indicacao e timing de reoperacao
+T009 Cirurgia de controle de danos no trauma e na cirurgia de urgencia nao traumatica: indicacao, timing de reoperacao e sindrome compartimental abdominal   [titulo atualizado em 03/12/2026; antes: Cirurgia de controle de danos: indicacao e timing de reoperacao]
 Grau 3 - 1095 registros
 
 ("damage control"[tiab] OR "damage control surgery"[tiab] OR "planned reoperation"[tiab] OR "abbreviated laparotomy"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao sindrome compartimental abdominal: rodar tambem a linha de T010 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T010 Sindrome compartimental abdominal
 Grau 3 - 1323 registros
@@ -125,20 +147,26 @@ Grau 3 - 554 registros
 MODULO 3 - TRAUMA DE PAREDE TORACICA E PLEURAL
 drenar e manejar o espaco pleural
 
-T013 Trauma toracico fechado: contusao pulmonar e insuficiencia respiratoria
+T013 Trauma toracico fechado: contusao pulmonar, fratura de arcos costais e insuficiencia respiratoria   [titulo atualizado em 03/12/2026; antes: Trauma toracico fechado: contusao pulmonar e insuficiencia respiratoria]
 Grau 3 - 299 registros
 
 ("lung contusion"[tiab] OR "pulmonary contusion"[tiab] OR "blunt chest trauma"[tiab] OR "chest trauma"[tiab]) AND (respiratory[tiab] OR "respiratory insufficiency"[tiab] OR ventilation[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao fratura de arcos costais: rodar tambem a linha de T014 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T014 Fratura de arcos costais: analgesia, ventilacao e fixacao
 Grau 3 - 1753 registros
 
 ("rib fractures"[mh] OR "rib fracture"[tiab] OR "flail chest"[tiab] OR "rib fixation"[tiab] OR "surgical stabilization of rib fractures"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T015 Pneumotorax e drenagem toracica: tecnica e manejo do dreno
+T015 Pneumotorax traumatico e espontaneo e drenagem toracica: tecnica, manejo do dreno e fuga aerea persistente   [titulo atualizado em 03/12/2026; antes: Pneumotorax e drenagem toracica: tecnica e manejo do dreno]
 Grau 2 - 8876 registros
 
 ("pneumothorax"[mh] OR pneumothorax[tiab] OR "chest tube"[tiab] OR "thoracostomy"[tiab] OR "tube thoracostomy"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao lesao traqueobronquica e fuga aerea persistente - 142 registros
+
+("tracheobronchial injury"[tiab] OR "tracheobronchial injuries"[tiab] OR "bronchial rupture"[tiab] OR "tracheal injury"[tiab] OR "tracheal injuries"[tiab] OR "persistent air leak"[tiab]) AND (trauma[tiab] OR traumatic[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 T016 Hemotorax retido: VATS, fibrinolise e timing
 Grau 3 - 132 registros
@@ -164,29 +192,37 @@ Grau 5 - 283 registros
 
 ("resuscitative thoracotomy"[tiab] OR "emergency department thoracotomy"[tiab] OR "thoracotomy"[tiab]) AND (resuscitation[tiab] OR "cardiac arrest"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T020 Trauma cardiaco: janela pericardica, sutura e tamponamento
+T020 Trauma cardiaco e de grandes vasos toracicos: janela pericardica, sutura, tamponamento e controle inicial   [titulo atualizado em 03/12/2026; antes: Trauma cardiaco: janela pericardica, sutura e tamponamento]
 Grau 4 - 851 registros
 
 ("cardiac injury"[tiab] OR "cardiac tamponade"[tiab] OR "penetrating cardiac"[tiab] OR "blunt cardiac injury"[tiab] OR "pericardial window"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao grandes vasos toracicos: rodar tambem a linha de T021 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T021 Trauma de grandes vasos toracicos
 Grau 4 - 795 registros
 
 ("thoracic aorta"[tiab] OR "aortic injury"[tiab] OR "great vessel"[tiab] OR "traumatic aortic rupture"[tiab] OR "subclavian artery"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T022 Trauma esofagico: cervical, toracico e abdominal
+T022 Trauma esofagico e traqueobronquico: cervical, toracico e abdominal   [titulo atualizado em 03/12/2026; antes: Trauma esofagico: cervical, toracico e abdominal]
 Grau 4 - 1147 registros
 
 ("esophageal injury"[tiab] OR "esophageal perforation"[tiab] OR "esophageal trauma"[tiab] OR "oesophageal"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh] OR perforation[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao lesao traqueobronquica e fuga aerea persistente - 142 registros
+
+("tracheobronchial injury"[tiab] OR "tracheobronchial injuries"[tiab] OR "bronchial rupture"[tiab] OR "tracheal injury"[tiab] OR "tracheal injuries"[tiab] OR "persistent air leak"[tiab]) AND (trauma[tiab] OR traumatic[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 5 - TRAUMA ABDOMINAL
 decidir operar ou observar o abdome traumatizado
 
-T023 Trauma abdominal fechado: laparotomia versus manejo nao operatorio
+T023 Trauma abdominal fechado: laparotomia versus manejo nao operatorio, inclusive do rim   [titulo atualizado em 03/12/2026; antes: Trauma abdominal fechado: laparotomia versus manejo nao operatorio]
 Grau 4 - 3852 registros
 
 ("abdominal trauma"[tiab] OR "blunt abdominal trauma"[tiab] OR "nonoperative management"[tiab] OR "laparotomy"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao trauma renal: rodar tambem a linha de T079 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T024 Trauma hepatico e de via biliar: graus, packing e complicacoes
 Grau 4 - 477 registros
@@ -198,10 +234,12 @@ Grau 4 - 1062 registros
 
 ("splenic injury"[tiab] OR "spleen trauma"[tiab] OR "splenic trauma"[tiab] OR "angioembolization"[tiab] OR splenectomy[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T026 Trauma de viscera oca: estomago, duodeno, delgado, colon e reto
+T026 Trauma de viscera oca e do complexo duodenopancreatico: rafia, resseccao, anastomose e ostomia   [titulo atualizado em 03/12/2026; antes: Trauma de viscera oca: estomago, duodeno, delgado, colon e reto]
 Grau 3 - 475 registros
 
 ("hollow viscus"[tiab] OR "bowel injury"[tiab] OR "intestinal injury"[tiab] OR "colon injury"[tiab] OR "rectal injury"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao pancreas e duodeno: rodar tambem a linha de T027 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T027 Trauma de pancreas e duodeno: exposicao retroperitoneal e reconstrucao
 Grau 4 - 245 registros
@@ -213,10 +251,20 @@ Grau 5 - 537 registros
 
 ("abdominal vascular injury"[tiab] OR "retroperitoneal hematoma"[tiab] OR "REBOA"[tiab] OR "resuscitative endovascular balloon occlusion"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T029 Trauma penetrante: balistica, ferimento por arma branca e manejo nao operatorio seletivo
+T029 Mecanismo de trauma e trauma penetrante: cinematica do trauma fechado, balistica, arma branca, explosao, lesao de diafragma, laparoscopia diagnostica e manejo nao operatorio seletivo   [titulo atualizado em 03/12/2026; antes: Trauma penetrante: balistica, ferimento por arma branca e manejo nao operatorio seletivo]
 Grau 4 - 421 registros
 
 ("penetrating trauma"[tiab] OR "gunshot wound"[tiab] OR "stab wound"[tiab] OR "ballistic"[tiab]) AND (abdominal[tiab] OR "selective nonoperative"[tiab] OR "nonoperative management"[tiab] OR laparotomy[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao cinematica do trauma fechado - 1549 registros
+
+("mechanism of injury"[tiab] OR "injury mechanism"[tiab] OR kinematics[tiab] OR "high-energy"[tiab] OR "motor vehicle collision"[tiab] OR "fall from height"[tiab]) AND ("blunt trauma"[tiab] OR "blunt injury"[tiab] OR "trauma triage"[tiab] OR "injury severity"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao laparoscopia e toracoscopia diagnosticas no penetrante - 108 registros
+
+("diagnostic laparoscopy"[tiab] OR "laparoscopy"[ti] OR "thoracoscopy"[tiab] OR "video-assisted thoracoscopic"[tiab]) AND ("penetrating"[tiab] OR "thoracoabdominal"[tiab] OR "stab wound"[tiab] OR "gunshot"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao lesao de diafragma: rodar tambem a linha de T017 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 
 MODULO 6 - TRAUMA DE EXTREMIDADE, PELVE E VASCULAR
@@ -265,10 +313,12 @@ Grau 3 - 2954 registros
 
 ("facial injury"[tiab] OR "facial trauma"[tiab] OR "maxillofacial trauma"[tiab] OR "ocular trauma"[tiab] OR "orbital fracture"[tiab]) AND (trauma[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T044 Trauma cervical penetrante e lesao de estruturas aerodigestivas
+T044 Trauma cervical penetrante: lesoes vasculares e de estruturas aerodigestivas   [titulo atualizado em 03/12/2026; antes: Trauma cervical penetrante e lesao de estruturas aerodigestivas]
 Grau 4 - 2002 registros
 
 ("penetrating neck trauma"[tiab] OR "cervical trauma"[tiab] OR "aerodigestive"[tiab] OR "tracheal injury"[tiab] OR "pharyngoesophageal"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao lesao vascular cervical: rodar tambem a linha de T030 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
 T045 Infeccao cervical profunda e mediastinite descendente
 Grau 4 - 687 registros
@@ -377,10 +427,14 @@ Grau 3 - 171 registros
 
 ("oncologic emergency"[tiab] OR "oncological emergency"[tiab] OR "malignant obstruction"[tiab] OR "cancer emergency"[tiab]) AND (surgery[tiab] OR acute[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T064 Neoplasia colorretal na urgencia
+T064 Neoplasia colorretal na urgencia e estomas: confeccao e complicacoes   [titulo atualizado em 03/12/2026; antes: Neoplasia colorretal na urgencia]
 Grau 3 - 2927 registros
 
 ("colorectal neoplasms"[mh] OR "colorectal cancer"[tiab]) AND (obstruction[tiab] OR perforation[tiab] OR emergency[tiab] OR stent[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao confeccao de estomas na urgencia - 297 registros
+
+(ileostomy[tiab] OR colostomy[tiab] OR "stoma creation"[tiab] OR "stoma construction"[tiab] OR "diverting stoma"[tiab]) AND (emergency[tiab] OR urgent[tiab] OR trauma[tiab]) AND (technique[tiab] OR complications[tiab] OR "site marking"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 12 - INFECCAO E SEPSE CIRURGICA
@@ -430,10 +484,14 @@ Grau 3 - 3235 registros
 
 ("refeeding syndrome"[tiab] OR "nutritional support"[tiab] OR "enteral nutrition"[tiab] OR "parenteral nutrition"[tiab]) AND (surgical[tiab] OR critical[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T075 Delirium, sedacao e analgesia
+T075 Delirium, sedacao e analgesia e bases de anestesia local, locorregional e geral, inclusive sedacao para procedimento e bloqueios regionais   [titulo atualizado em 03/12/2026; antes: Delirium, sedacao e analgesia]
 Grau 3 - 617 registros
 
 ("delirium"[mh] OR delirium[ti]) AND (surgery[ti] OR postoperative[ti] OR "intensive care"[ti]) AND (prevention[ti] OR risk[ti] OR outcome[ti]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao bases de anestesia local, locorregional e geral - 345 registros
+
+("local anesthesia"[tiab] OR "local anaesthetic"[tiab] OR "local anesthetic"[tiab] OR "regional anesthesia"[tiab] OR "general anesthesia"[tiab] OR "local anesthetic systemic toxicity"[tiab]) AND ("emergency surgery"[tiab] OR "emergency general surgery"[tiab] OR trauma[ti] OR surgeon[ti] OR surgeons[ti]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 14 - QUEIMADURAS
@@ -449,10 +507,14 @@ Grau 4 - 451 registros
 
 ("inhalation injury"[mh] OR "inhalation injury"[tiab] OR "airway burn"[tiab]) AND (burns[tiab] OR intubation[tiab] OR management[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T078 Queimadura eletrica e trauma de partes moles
+T078 Ferimentos de partes moles e cicatrizacao, queimadura eletrica e mordeduras: fechamento e profilaxia de tetano e raiva   [titulo atualizado em 03/12/2026; antes: Queimadura eletrica e trauma de partes moles]
 Grau 5 - 1058 registros
 
 ("electric burns"[mh] OR "electrical injury"[tiab] OR "electrical burn"[tiab] OR "high-voltage"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao cicatrizacao de feridas - 824 registros
+
+("wound healing"[mh] OR "wound healing"[ti] OR "delayed primary closure"[tiab] OR "secondary intention"[tiab]) AND (laceration*[tiab] OR "traumatic wound"[tiab] OR "traumatic wounds"[tiab] OR "surgical wound"[tiab] OR "acute wound"[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 15 - UROLOGIA E GENITURINARIO
@@ -694,10 +756,14 @@ Grau 3 - 3404 registros
 
 ("antimicrobial stewardship"[tiab] OR "antibiotic prophylaxis"[tiab] OR "antibiotic stewardship"[tiab]) AND (surgery[tiab] OR emergency[tiab] OR surgical[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T114 Farmacologia do paciente cirurgico de urgencia: anticoagulacao, antiagregacao e reversao
+T114 Farmacologia do paciente cirurgico de urgencia: anticoagulacao, antiagregacao, reversao e disturbios da hemostasia   [titulo atualizado em 03/12/2026; antes: Farmacologia do paciente cirurgico de urgencia: anticoagulacao, antiagregacao e reversao]
 Grau 4 - 2455 registros
 
 ("anticoagulation reversal"[tiab] OR "andexanet"[tiab] OR "idarucizumab"[tiab] OR "prothrombin complex concentrate"[tiab] OR "vitamin K antagonists"[tiab]) AND (surgery[tiab] OR emergency[tiab] OR bleeding[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao disturbios da hemostasia nao traumaticos - 415 registros
+
+(hemophilia[tiab] OR "von Willebrand"[tiab] OR thrombocytopenia[tiab] OR "bleeding disorder"[tiab] OR "bleeding disorders"[tiab]) AND ("emergency surgery"[tiab] OR "urgent surgery"[tiab] OR perioperative[tiab] OR trauma[ti]) AND (management[tiab] OR transfusion[tiab] OR reversal[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 25 - FIM DE VIDA E DECISAO COMPARTILHADA
@@ -746,15 +812,21 @@ Grau 3 - 1707 registros
 MODULO 27 - CASOS INTEGRADORES E FECHAMENTO
 resolver o paciente com prioridades concorrentes
 
-T088 Politrauma com TCE e hemorragia: o conflito de metas
+T088 Politrauma com TCE, trauma raquimedular e hemorragia: o conflito de metas   [titulo atualizado em 03/12/2026; antes: Politrauma com TCE e hemorragia: o conflito de metas]
 Grau 5 - 243 registros
 
 ("polytrauma"[tiab] OR "multiple trauma"[tiab]) AND ("traumatic brain injury"[tiab] OR "hemorrhage"[tiab]) AND (priorities[tiab] OR management[tiab] OR outcome[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - secao trauma raquimedular: rodar tambem a linha de T041 (acima ou abaixo neste arquivo)
 ------------------------------------------------------------------------------
-T089 Pelve instavel com fratura exposta: qual sangramento primeiro
+T089 Trauma pelvico e perineal: fratura instavel, tamponamento pre-peritoneal, angioembolizacao, REBOA, lesao de bexiga e uretra e ferida perineal   [titulo atualizado em 03/12/2026; antes: Pelve instavel com fratura exposta: qual sangramento primeiro]
 Grau 5 - 219 registros
 
 ("pelvic fracture"[tiab] OR "pelvic ring"[tiab]) AND (hemorrhage[tiab] OR "open fracture"[tiab] OR angioembolization[tiab] OR preperitoneal packing[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao bexiga, uretra e perineo na fratura pelvica - 204 registros
+
+("pelvic fracture"[tiab] OR "pelvic fractures"[tiab] OR "pelvic ring"[tiab]) AND ("bladder injury"[tiab] OR "bladder rupture"[tiab] OR "urethral injury"[tiab] OR perineal[tiab] OR "open pelvic fracture"[tiab] OR colostomy[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 T090 Abdome agudo em anticoagulado
 Grau 4 - 178 registros
@@ -805,10 +877,14 @@ Grau 3 - 710 registros
 
 ("morbidity and mortality"[ti] OR "mortality review"[ti] OR "surgical audit"[ti] OR "audit"[ti]) AND (surgery[tiab] OR surgical[tiab]) AND (conference[tiab] OR learning[tiab] OR quality[tiab] OR review[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
-T132 Telemedicina, regulacao e transferencia inter-hospitalar em trauma
+T132 Pre-hospitalar, imobilizacao e transporte, telemedicina, regulacao e transferencia inter-hospitalar em trauma   [titulo atualizado em 03/12/2026; antes: Telemedicina, regulacao e transferencia inter-hospitalar em trauma]
 Grau 4 - 3741 registros
 
 ("telemedicine"[mh] OR telemedicine[tiab] OR teletrauma[tiab] OR "interhospital transfer"[tiab]) AND (trauma[tiab] OR emergency[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
+
+Busca complementar de 03/12/2026 - Secao imobilizacao e transporte - 463 registros
+
+("spinal motion restriction"[tiab] OR "spinal immobilization"[tiab] OR "cervical collar"[tiab] OR "pelvic binder"[tiab] OR "spine board"[tiab] OR "interfacility transport"[tiab] OR "interhospital transport"[tiab]) AND (trauma[tiab] OR prehospital[tiab] OR "wounds and injuries"[mh]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la]) AND humans[mh]
 ------------------------------------------------------------------------------
 
 MODULO 29 - GOVERNANCA COMPARTILHADA E SAUDE DO PROFISSIONAL
@@ -1004,10 +1080,14 @@ Grau 3 - 1627 registros
 
 ("trauma registry" OR "trauma quality improvement program") AND (dashboard OR "performance indicators" OR benchmarking) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la])
 ------------------------------------------------------------------------------
-T134 Custos e economia em saude na urgencia
+T134 SUS e economia em saude na urgencia: financiamento, regulacao, assistencia farmaceutica, custos e custo-efetividade de protocolos   [titulo atualizado em 03/12/2026; antes: Custos e economia em saude na urgencia]
 Grau 3 - 1622 registros
 
 ("cost-effectiveness" OR costs OR "economic evaluation") AND ("emergency general surgery" OR "trauma care") AND (protocol OR guideline) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la])
+
+Busca complementar de 03/12/2026 - Secao SUS: financiamento, regulacao e assistencia farmaceutica (sem o filtro humans, como as buscas de politica de saude) - 133 registros
+
+("Unified Health System"[tiab] OR "Sistema Unico de Saude"[tiab]) AND (financing[tiab] OR costs[tiab] OR "pharmaceutical services"[tiab] OR "pharmaceutical assistance"[tiab] OR "high-cost medicines"[tiab] OR regulation[tiab]) AND (hospital[tiab] OR surgery[tiab] OR surgical[tiab] OR emergency[tiab] OR trauma[tiab]) AND (2016:2026[dp]) AND (english[la] OR portuguese[la] OR spanish[la])
 ------------------------------------------------------------------------------
 T141 Do tema ao projeto de pesquisa
 Grau 3 - 44 registros

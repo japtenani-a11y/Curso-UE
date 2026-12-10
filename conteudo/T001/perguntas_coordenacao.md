@@ -39,3 +39,17 @@ Perguntas acrescentadas na revisão de 19/11/2026 (acionamento da equipe de trau
 12.22 Quem compõe a equipe no acionamento máximo e no acionamento parcial na UE (cirurgião do trauma, emergencista, anestesista, enfermagem, residentes, radiologia)?
 12.23 Os critérios de acionamento máximo (oito critérios do ACS) e de acionamento parcial (diretriz alemã de 2025) propostos no guia servem para a UE, ou há critério a tirar ou a acrescentar?
 12.24 Hoje fica registrado em algum lugar o horário em que o cirurgião do trauma chega à sala? (O guia propõe o indicador "cirurgião à beira do leito em até 15 minutos no acionamento máximo".)
+
+Perguntas acrescentadas em 03/12/2026 (escopo ampliado do tema: criança e gestante na avaliação primária, recomendação 13 do guia, versão 2.5):
+
+## Criança
+13.1 A sala de trauma da UE recebe crianças traumatizadas? Até que idade o atendimento fica com a cirurgia do trauma, e quem mais é chamado (cirurgia pediátrica, pediatria, UTI pediátrica)? → define o fluxo e a matriz de responsabilidades da criança.
+13.2 Há na sala material pediátrico próprio: fita de reanimação pelo comprimento, bolsa-máscara pediátrica, agulha intraóssea pediátrica, tubos de tamanhos pequenos? (sim / não / quais faltam) → entra na "Adaptação local" e no checklist.
+13.3 Existe protocolo de transfusão maciça pediátrica na UE, ou a criança usa o protocolo do adulto com volumes por peso? → completa a recomendação 13 (10 a 20 mL/kg de cada componente, pelo ATLS 11).
+
+## Gestante
+13.4 Há obstetrícia presencial na UE, ou ela vem de outra unidade? Como é acionada (bip, telefone) e a partir de quantas semanas a coordenação quer o aviso junto com a equipe de trauma (o ATLS 11 sugere 20 semanas)?
+13.5 Onde a gestante com 20 semanas ou mais fica para a monitorização fetal de pelo menos 6 horas (sala de trauma, centro obstétrico, outra unidade), e há cardiotocógrafo na UE?
+13.6 A imunoglobulina anti-Rh e o teste de Kleihauer-Betke (ou citometria de fluxo) estão disponíveis na UE 24 horas? Quem prescreve?
+13.7 A agência transfusional da UE tem concentrado de hemácias O negativo para liberação de emergência? → define a frase "O negativo de preferência" da recomendação 13.
+13.8 Na parada cardíaca materna com útero na altura do umbigo ou acima, quem faz a cesárea ressuscitativa na UE (cirurgião do trauma, obstetra) e há material de cesárea na sala?

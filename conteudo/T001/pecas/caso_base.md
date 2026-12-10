@@ -1,6 +1,6 @@
 # T001 — Caso base
 
-Tempo: cerca de 35 minutos (3 minutos por pergunta). Caso fictício para testar o que você leu no resumo básico; a aula retoma o caso com as decisões que vêm depois. Anote as suas respostas e confira no fim onde está cada uma.
+Tempo: cerca de 41 minutos (3 minutos por pergunta). Caso fictício para testar o que você leu no resumo básico; a aula retoma o caso com as decisões que vêm depois. Anote as suas respostas e confira no fim onde está cada uma.
 
 **Situação.** São 23h. A equipe do SAMU avisa por rádio: mulher de 27 anos, ciclista atropelada por carro, ferimento na coxa direita sangrando muito, consciente, chegada em 8 minutos. A sala de trauma tem um residente do segundo ano, um do primeiro ano, dois enfermeiros e o cirurgião assistente a caminho.
 
@@ -18,6 +18,8 @@ Tempo: cerca de 35 minutos (3 minutos por pergunta). Caso fictício para testar 
 8. Se ela piorar e alguém propuser intubar já, o que você pesaria antes?
 9. Você colocaria a cinta pélvica? Com base em quê?
 10. Ao despir a paciente, o que você examina e registra, e que história colhe dela?
+11. Se ela contasse que está grávida de cerca de 28 semanas, o que mudaria na avaliação primária e quem você chamaria?
+12. Se a vítima fosse uma menina de 6 anos com a mesma lesão, como estimaria o peso dela e quanto daria de volume inicial?
 
 **Onde está a resposta** (no resumo básico)
 
@@ -28,3 +30,5 @@ Tempo: cerca de 35 minutos (3 minutos por pergunta). Caso fictício para testar 
 - 8: "A ordem" e "Letra por letra", via aérea [G4, G7].
 - 9: "Letra por letra", sangramento externo [D9].
 - 10: "Letra por letra", exposição, e "Depois da primária" [D18, D19, D21].
+- 11: "Criança e gestante", gestante [D121, D123, D124, D131].
+- 12: "Criança e gestante", criança [D112, D113, D114].

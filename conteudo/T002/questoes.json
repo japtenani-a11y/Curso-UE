@@ -1354,6 +1354,43 @@
   ]
  },
  {
+  "id": "T2-R1-6",
+  "fixa": false,
+  "perfil": "R1",
+  "teste": 2,
+  "grau": 3,
+  "taxa_esperada": "50% a 75%",
+  "enunciado": "Gestante de 34 semanas, colisão de carro, Glasgow 7, vai precisar de via aérea definitiva. Comparado ao adulto não gestante, o que muda no preparo da intubação?",
+  "alternativas": [
+   "Dispensar a pré-oxigenação para proteger o feto",
+   "Usar tubo de 8,5 por causa do edema da glote",
+   "Adiar a intubação até a avaliação da obstetrícia",
+   "Aceitar SpO2 de 90% durante o preparo",
+   "Prever via aérea difícil e dessaturação rápida"
+  ],
+  "correta": "E",
+  "justificativas": [
+   "Erro de conduta: a gestante dessatura mais depressa e a meta é SpO2 de 95% ou mais; a pré-oxigenação é ainda mais necessária [D105, D107].",
+   "Erro técnico: o edema pede tubo menor, 6 ou 7, não maior [D103, D104].",
+   "Erro de conduta: a intubação indicada é feita cedo; a obstetrícia é avisada, mas não atrasa a via aérea [D104].",
+   "Erro conceitual: na gestante, a meta é SpO2 de 95% ou mais, porque a reserva é menor [D105, D107].",
+   "Correta: hiperemia e edema tornam a intubação mais difícil, e o ATLS 11 trata toda via aérea da gestante como difícil [D103, D104]; ela dessatura mais depressa [D105]."
+  ],
+  "categorias": [
+   "erro de conduta",
+   "erro técnico",
+   "erro de conduta",
+   "erro conceitual",
+   "correta"
+  ],
+  "ancoras": [
+   "D103",
+   "D104",
+   "D105",
+   "D107"
+  ]
+ },
+ {
   "id": "T2-R2-1",
   "fixa": false,
   "perfil": "R2",
@@ -3476,6 +3513,40 @@
   "ancoras": [
    "D91",
    "D29"
+  ]
+ },
+ {
+  "id": "T4-R3-6",
+  "fixa": false,
+  "perfil": "R3",
+  "teste": 4,
+  "grau": 5,
+  "taxa_esperada": "15% a 30%",
+  "enunciado": "Gestante de 32 semanas, intubada na sala de trauma por TCE, em ventilação mecânica. A gasometria mostra pH 7,36 e PaCO2 de 40 mmHg. Como interpretar a PaCO2?",
+  "alternativas": [
+   "Normal para a gestação, manter os parâmetros",
+   "Alcalose respiratória a corrigir no ventilador",
+   "Hiperventilação: reduzir a frequência",
+   "Hipoventilação relativa: ajustar a ventilação",
+   "Efeito do choque, sem relação com o ventilador"
+  ],
+  "correta": "D",
+  "justificativas": [
+   "Erro conceitual: no fim da gestação, a PaCO2 normal fica perto de 30 mmHg; 40 mmHg já é sinal de alerta [D106].",
+   "Erro conceitual: com PaCO2 de 40 mmHg na gestante, a alteração é acidose respiratória relativa, não alcalose [D106].",
+   "Erro de conduta: reduzir a frequência elevaria ainda mais a PaCO2, que já está alta para a gestação [D106].",
+   "Correta: na gestante, PaCO2 de 40 mmHg indica acidose respiratória relativa e insuficiência respiratória iminente; a ventilação precisa ser ajustada [D106].",
+   "Erro conceitual: a PaCO2 reflete a ventilação; para a gestação, 40 mmHg é acidose respiratória relativa [D106]."
+  ],
+  "categorias": [
+   "erro conceitual",
+   "erro conceitual",
+   "erro de conduta",
+   "correta",
+   "erro conceitual"
+  ],
+  "ancoras": [
+   "D106"
   ]
  },
  {

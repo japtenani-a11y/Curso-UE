@@ -4,19 +4,17 @@
 
 Diretriz clínica, fluxo de atendimento e regulação, qualidade e segurança do paciente.
 
-Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (UE-HCFMRP), com a adaptação local preenchida pela coordenação em 19/11/2026.
+Proposta dirigida à Unidade de Emergência do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (UE-HCFMRP), com a adaptação local preenchida pela coordenação em 19/11/2026 e 03/12/2026.
 
-> RASCUNHO para revisão (versão 2.4, 19/11/2026). Guia do curso CUT, adaptável a cada serviço. A força e a certeza de cada recomendação são propostas do grupo de elaboração e precisam ser conferidas pelos revisores contra a graduação publicada nas diretrizes de origem.
+> RASCUNHO para revisão (versão 2.5, 03/12/2026). Guia do curso CUT, adaptável a cada serviço. A força e a certeza de cada recomendação são propostas do grupo de elaboração e precisam ser conferidas pelos revisores contra a graduação publicada nas diretrizes de origem.
 
 ## Escopo e população
 
 **Pergunta clínica.** Como organizar e conduzir os primeiros minutos do atendimento ao traumatizado na sala de trauma para identificar e tratar primeiro o que mata primeiro [D1], de forma padronizada e registrada.
 
-**Incluídos.** Toda vítima de trauma admitida na sala de trauma (sala vermelha), adulta, por qualquer mecanismo, com ou sem aviso prévio do atendimento pré-hospitalar.
+**Incluídos.** Toda vítima de trauma admitida na sala de trauma (sala vermelha), por qualquer mecanismo, com ou sem aviso prévio do atendimento pré-hospitalar. Criança (atendida na sala própria da pediatria [P24]) e gestante entram na avaliação primária, com as adaptações da recomendação 13; depois dela, seguem T121 (trauma na criança) e T119 (trauma na gestante).
 
 **Fora desta diretriz** (seguem a diretriz do próprio tema, a partir da avaliação primária):
-- gestante: ver T119 (trauma na gestante);
-- criança: ver T121 (trauma na criança);
 - idoso e anticoagulado: ver T007;
 - grande queimado: ver T076.
 
@@ -42,7 +40,7 @@ Origem: critérios de acionamento máximo adaptados dos padrões de 2022 do Col�
 Justificativa: o trabalho simultâneo e coordenado encurta o tempo até as decisões que salvam vida; a evidência é sobretudo observacional e de opinião de especialistas.
 Na prática: Ponto de protocolo: o cirurgião do trauma lidera [D22]; enquanto ele não está na sala, lidera o emergencista da sala vermelha, presente 24 horas, até o cirurgião assumir [P22]. A equipe de trauma é avisada por bip quando o núcleo interno de regulação informa que o paciente foi regulado, com o tempo previsto de chegada, e de novo na chegada. Posições A (via aérea e neurológico), B (ventilação) e C (choque e hemorragia) [P18].
 
-Acionamento máximo (proposta do curso, a partir dos oito critérios obrigatórios do ACS [G13]), por qualquer um destes: PAS confirmada abaixo de 90 mmHg em qualquer momento; ferimento por arma de fogo no pescoço, no tórax ou no abdome; Glasgow abaixo de 9 por trauma; paciente transferido de outro serviço que precisa de transfusão contínua; paciente intubado no pré-hospitalar e trazido direto; comprometimento respiratório ou necessidade de via aérea de emergência; transferido com comprometimento respiratório em curso; decisão do emergencista da sala vermelha. Nível abaixo do máximo (acionamento parcial; proposta do curso a partir da diretriz alemã de 2025, revisão sistemática), por qualquer um destes, quando não houver critério de acionamento máximo: SpO2 abaixo de 90%; frequência respiratória abaixo de 10 ou acima de 29; FC acima de 120; índice de choque acima de 0,9; eFAST positivo; Glasgow 12 ou menos; temperatura abaixo de 35 °C [G15]; tórax instável, fratura de pelve instável, ferimento penetrante do tronco, amputação acima do punho ou do tornozelo, déficit por lesão raquimedular ou intervenção pré-hospitalar (descompressão torácica, catecolamina, torniquete) [G16]; mais de duas fraturas de ossos longos proximais, queimadura acima de 20%, queda de mais de 3 metros, ejeção do veículo [G17]; no idoso, também PAS abaixo de 100 mmHg, Glasgow 14 ou menos com suspeita de TCE ou lesão em duas ou mais regiões [G18]. Na UE, o acionamento máximo chama centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência; o parcial chama medicina de emergência, cirurgia do trauma e quem mais o caso pedir (ver "Adaptação local") [G12]. No acionamento máximo, a meta do ACS é o cirurgião do trauma à beira do leito em até 15 minutos da chegada em pelo menos 80% das vezes, sem contar a presença do residente [G14]. A adesão aos critérios é auditada, porque a subtriagem se associa a maior mortalidade [A53, A54]. Passagem do caso pelo atendimento pré-hospitalar em até 1 minuto, com mecanismo, lesões, sinais e tratamento [D23, D24].
+Acionamento máximo (proposta do curso, a partir dos oito critérios obrigatórios do ACS [G13]), por qualquer um destes: PAS confirmada abaixo de 90 mmHg em qualquer momento; ferimento por arma de fogo no pescoço, no tórax ou no abdome; Glasgow abaixo de 9 por trauma; paciente transferido de outro serviço que precisa de transfusão contínua; paciente intubado no pré-hospitalar e trazido direto; comprometimento respiratório ou necessidade de via aérea de emergência; transferido com comprometimento respiratório em curso; decisão do emergencista da sala vermelha. Nível abaixo do máximo (acionamento parcial; proposta do curso a partir da diretriz alemã de 2025, revisão sistemática), por qualquer um destes, quando não houver critério de acionamento máximo: SpO2 abaixo de 90%; frequência respiratória abaixo de 10 ou acima de 29; FC acima de 120; índice de choque acima de 0,9; eFAST positivo; Glasgow 12 ou menos; temperatura abaixo de 35 °C [G15]; tórax instável, fratura de pelve instável, ferimento penetrante do tronco, amputação acima do punho ou do tornozelo, déficit por lesão raquimedular ou intervenção pré-hospitalar (descompressão torácica, catecolamina, torniquete) [G16]; mais de duas fraturas de ossos longos proximais, queimadura acima de 20%, queda de mais de 3 metros, ejeção do veículo [G17]; no idoso, também PAS abaixo de 100 mmHg, Glasgow 14 ou menos com suspeita de TCE ou lesão em duas ou mais regiões [G18]. Na UE, o acionamento máximo chama centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência; o parcial chama medicina de emergência, cirurgia do trauma e quem mais o caso pedir (ver "Adaptação local") [G12]. No acionamento máximo, a meta do ACS é o cirurgião do trauma à beira do leito em até 15 minutos da chegada em pelo menos 80% das vezes, sem contar a presença do residente [G14]; na UE, como o horário de chegada do cirurgião não é anotado, o indicador é o cirurgião avisado antes da chegada do paciente [P23]. O líder dirige no caso grave ou com equipe inexperiente e delega nos demais [A61]. A adesão aos critérios é auditada, porque a subtriagem se associa a maior mortalidade [A53, A54]. Passagem do caso pelo atendimento pré-hospitalar em até 1 minuto, com mecanismo, lesões, sinais e tratamento [D23, D24].
 
 **Recomendação 2.** Na hemorragia externa exsanguinante, controlar o sangramento antes da via aérea.
 Força: forte | Certeza: baixa
@@ -112,6 +110,13 @@ Origem: própria, a partir dos livros-texto [D30, D31, D32, D88] e de [A42].
 Justificativa: as lesões não identificadas são a complicação mais comum do atendimento inicial [A42].
 Na prática: reexame completo e revisão das imagens em até 24 horas [D30].
 
+**Recomendação 13.** Na criança e na gestante, seguir a mesma sequência xABCDE, com as adaptações de fisiologia e de técnica de cada uma.
+Força: forte | Certeza: baixa
+Origem: adotada do ATLS 11 [D105 a D140]; critérios de sinais vitais da criança com dado de registro [A60]; pontos locais por decisão da coordenação [P24 a P30].
+Justificativa: na criança, a hipóxia é a causa mais comum de morte evitável [D105] e a pressão cai tarde [D109, D110]; na gestante, o útero comprime a cava a partir da 18ª semana [D123], e tratar a mãe é tratar o feto [D122].
+Na prática: **Criança:** peso pelos pais, pela fita de reanimação ou por (2 × idade) + 10 [D112]; coxim sob o tronco [D106]; bolsa-máscara pediátrica abaixo de 30 kg [D117]; intubação pelo mais experiente [D107]; taquicardia e perfusão valem mais que a pressão [D108]; 20 mL/kg de cristaloide e, sem resposta sustentada, 10 mL/kg de hemácias ou sangue total, ou sangue desde o início se estiver na sala [D113, D114]; transfusão maciça pediátrica com 10 a 20 mL/kg de cada componente [D115]; intraósseo na tíbia proximal [D116]; atenção a sinais de maus-tratos [D118]. Na UE, a criança é atendida em sala própria da pediatria, com o pediatra junto e a UTI pediátrica de retaguarda; a sala tem o material pediátrico [P24]. Sem protocolo pediátrico, a transfusão maciça segue o do adulto, com volumes por peso [P25]. **Gestante:** mãe primeiro, feto antes da avaliação secundária [D121]; útero deslocado com a mão para a esquerda, ou prancha inclinada 15 a 30 graus [D124]; via aérea difícil prevista, intubação cedo pelo mais qualificado, tubo 6 ou 7 [D125]; dreno torácico no segundo ou terceiro espaço [D127]; acesso acima do diafragma [D128]; transfusão maciça cedo, O negativo de preferência (disponível na UE [P29]), sem vasopressor como primeira linha [D129, D130]; obstetrícia, presencial na UE, avisada junto com a equipe de trauma em toda gestante [P26]; monitorização fetal por 6 horas [D133]: na UE, a gestante fica na sala de urgência e não há cardiotocógrafo [P27], então a frequência cardíaca fetal é medida por ultrassom ou Doppler [D140]; imunoglobulina anti-Rh na Rh negativo em até 72 horas, prescrita pela ginecologia e obstetrícia [D134, P28]; cesárea ressuscitativa na parada sem retorno após 5 minutos com útero na altura do umbigo ou acima [D135]. Na UE, a cesárea ressuscitativa é feita pelo cirurgião do trauma e pelo obstetra juntos, com a caixa de toracotomia de reanimação; se houver tempo, no centro cirúrgico [P30].
+Divergência: o ATLS 11 sugere avisar a obstetrícia a partir de 20 semanas [D131]; na UE, o aviso é em toda gestante (decisão da coordenação) [P26]. Não se sabe se o ácido tranexâmico reduz a mortalidade da gestante [D137].
+
 ## Fluxograma
 
 ```mermaid
@@ -154,6 +159,7 @@ flowchart TD
 | 10 | Instável não vai à tomografia | Forte | Baixa |
 | 11 | Pan-TC por critério no estável | Condicional | Baixa |
 | 12 | Avaliação terciária em todo internado | Forte | Baixa |
+| 13 | Criança e gestante: xABCDE com adaptações | Forte | Baixa |
 
 ## Fluxo de atendimento e regulação
 
@@ -207,7 +213,7 @@ Sempre como totais do mês, sem nenhum dado que identifique paciente. Metas com 
 | Indicador | Tipo | Numerador | Denominador | Meta | Fonte do dado | Periodicidade | Coleta | Análise |
 |---|---|---|---|---|---|---|---|---|
 | Acionamento máximo quando havia critério | Processo | Pacientes com critério de acionamento máximo que tiveram acionamento máximo | Pacientes com critério de acionamento máximo (R1) [G13] | Sem meta: linha de base de 3 meses [A53, A54] | Ficha 1 · Sala de trauma (campo a incluir) | Mensal | Enfermagem da sala | Coordenação do serviço |
-| Cirurgião à beira do leito em até 15 minutos | Processo | Acionamentos máximos com cirurgião do trauma presente em até 15 minutos da chegada | Acionamentos máximos | ≥ 80% [G14] | Ficha 1 · Sala de trauma (campo a incluir) | Mensal | Enfermagem da sala | Coordenação do serviço |
+| Cirurgião avisado antes da chegada | Processo | Acionamentos máximos com o cirurgião do trauma avisado antes da entrada do paciente na sala | Acionamentos máximos com aviso prévio | ≥ 90% (proposta) [P23] | Central de bips (horário do aviso) e Ficha 1 · Sala de trauma (horário de entrada) | Mensal | Enfermagem da sala | Coordenação do serviço |
 | Líder definido antes da chegada | Processo | Atendimentos com líder registrado antes da chegada | Atendimentos com aviso prévio | ≥ 90% (proposta) | Ficha 1 · Sala de trauma (campo a incluir) [P18] | Mensal | Enfermagem da sala | Coordenação do serviço |
 | Passagem estruturada do pré-hospitalar | Processo | Atendimentos com passagem MIST registrada | Atendimentos trazidos pelo pré-hospitalar | ≥ 90% (proposta) | Ficha 1 · Sala de trauma [D23] | Mensal | Enfermagem da sala | Coordenação do serviço |
 | Via aérea avaliada e registrada | Processo | Admissões com via aérea avaliada e registrada | Admissões de trauma na sala | ≥ 95% (proposta) | Ficha 1 · Sala de trauma [A14] | Mensal | Enfermagem da sala | Coordenação do serviço |
@@ -218,6 +224,7 @@ Sempre como totais do mês, sem nenhum dado que identifique paciente. Metas com 
 | Porta-tomografia | Processo | Pacientes estáveis com pan-TC em até 30 minutos; também mediana e percentil 90 do tempo | Pacientes estáveis com pan-TC | ≥ 80% (proposta; meta de 30 minutos pendente no serviço [P14]) | Movimentação de leito ou sistema da radiologia | Mensal | Radiologia | Comissão de qualidade |
 | Porta-centro cirúrgico no hipotenso | Processo | Pacientes com PAS < 90 mmHg na chegada que entram no centro cirúrgico em até 60 minutos; também a mediana | Pacientes com PAS < 90 mmHg na chegada levados ao centro cirúrgico | ≥ 80% (proposta do curso) (R10) [A59] | Ficha 1 · Sala de trauma e movimentação de leito | Mensal | Coordenação do serviço | Comissão de qualidade |
 | Pausa de segurança antes de sair da sala | Processo | Transferências com time out registrado | Transferências da sala para centro cirúrgico, UTI ou tomografia | ≥ 90% (proposta) | Ficha 1 · Sala de trauma (campo a incluir) [P21] | Mensal | Enfermagem da sala | Comissão de qualidade |
+| Imunoglobulina anti-Rh na gestante Rh negativo | Processo | Gestantes Rh negativo com trauma que receberam imunoglobulina anti-Rh em até 72 horas | Gestantes Rh negativo com trauma | ≥ 95% (proposta) (R13) [D134] | Prontuário e agência transfusional | Trimestral | Coordenação do serviço | Comissão de qualidade |
 | Avaliação terciária registrada | Processo | Internados com avaliação terciária em até 24 horas | Internados por trauma | ≥ 90% (proposta) | Prontuário [D30] | Mensal | Equipe de cirurgia | Coordenação do serviço |
 | Lesão com diagnóstico tardio | Resultado | Lesões diagnosticadas depois da avaliação secundária | Internados por trauma | Sem meta: acompanhar a tendência [A42] | Revisão de casos | Trimestral | Coordenação do serviço | Reunião de morbimortalidade |
 | Mortalidade ajustada pela gravidade | Resultado | Óbitos observados; razão observado/esperado e estatística W pelo TRISS | Óbitos esperados (soma de 1 − probabilidade de sobrevida) | Sem meta: acompanhar a tendência e comparar com a referência externa (nível 4 da implantação) | Codificação das lesões (ISS) e ficha de atendimento inicial (RTS) | Trimestral | Registro de trauma | Comissão de qualidade |
@@ -257,7 +264,9 @@ Preenchida para a UE-HCFMRP pela coordenação em 19/11/2026. Outro serviço que
 | Equipe | Emergência: residentes do 1º ao 3º ano e chefe da emergência, na sala. Trauma: residentes do 1º ao 5º ano, chefe da cirurgia e enfermagem do trauma, no hospital 24 horas |
 | Acionamento máximo | Critérios do guia aceitos pela coordenação. Chama centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência |
 | Acionamento parcial | Critérios do guia aceitos pela coordenação. Chama medicina de emergência, cirurgia do trauma e quem mais for necessário para o caso |
-| Chegada do cirurgião | Não há registro do horário; segundo a coordenação, o cirurgião chega junto com a equipe de trauma. O campo do horário entra na Ficha 1 para medir o indicador de 15 minutos |
+| Chegada do cirurgião | Não há registro do horário; considera-se igual ao horário de entrada do paciente na sala. O indicador é o aviso ao cirurgião antes da chegada, com o horário tirado da central de bips (decisão da coordenação de 30/11/2026) [P23] |
+| Criança (R13) | Atendida em sala própria da pediatria, com o pediatra junto; UTI pediátrica de retaguarda; material pediátrico na sala; transfusão maciça pelo protocolo do adulto, por peso [P24, P25] |
+| Gestante (R13) | Obstetrícia presencial, avisada junto com a equipe de trauma em toda gestante; monitorização na sala de urgência, sem cardiotocógrafo; anti-Rh e Kleihauer-Betke sem disponibilidade 24 horas, anti-Rh prescrita pela ginecologia e obstetrícia; O negativo disponível; cesárea ressuscitativa por cirurgião do trauma e obstetra, com a caixa de toracotomia, ou no centro cirúrgico se houver tempo [P26 a P30] |
 | Aviso prévio | NIR informa o paciente regulado e o tempo previsto de chegada; bip para a equipe de trauma na regulação e na chegada |
 | Entrada | Central de regulação de urgência, CROSS e contato direto |
 | Vagas de UTI, centro cirúrgico e enfermaria | NIR, em sistema próprio; UTI pela ficha de pedido de UTI, com critérios de priorização, selecionada pelo NIR com o intensivista |
@@ -267,7 +276,7 @@ Preenchida para a UE-HCFMRP pela coordenação em 19/11/2026. Outro serviço que
 | Tomografia | 24 horas; avisada na chegada e mantida livre para o paciente |
 | Radiologia intervencionista | Sobreaviso 24 horas, acionada por bip |
 | Sala híbrida | Não há |
-| Registro dos indicadores | Ficha 1 · Sala de trauma, na versão proposta do HC-FMRP, ainda não implantada; ela já prevê o líder, as posições e a pausa de segurança. Faltam o momento em que o líder foi definido, o critério e o nível de acionamento e o horário de chegada do cirurgião: esses campos entram na revisão da ficha (nível 1 da implantação) |
+| Registro dos indicadores | Ficha 1 · Sala de trauma, na versão proposta do HC-FMRP, ainda não implantada; ela já prevê o líder, as posições e a pausa de segurança. Faltam o momento em que o líder foi definido e o critério e o nível de acionamento: esses campos entram na revisão da ficha (nível 1 da implantação). O horário do aviso ao cirurgião vem da central de bips |
 | Tempos-alvo | Não havia; os deste guia são propostas do curso (ver "Fluxo de atendimento e regulação") |
 | Metas dos indicadores | As propostas do curso foram aceitas pela coordenação |
 | Responsáveis pelos indicadores | Por cargo, como na tabela de indicadores |
@@ -301,7 +310,7 @@ A implantação segue o modelo de maturidade do curso CUT: seis níveis, do serv
 | 1. Diagnóstico | Diagnóstico da sala de trauma e responsável nomeado | Coordenação do serviço | Semana 1 | 0 |
 | 2. Apresentação | Esta proposta entregue à diretoria, com o quadro-resumo, os indicadores e este plano | Coordenação do serviço | Semana 2 | 0 → 1 |
 | 3. Validação pelas equipes | Parecer de cada equipe da tabela "Equipes para validação" | Cirurgia de urgência e trauma (conduz) | Semanas 2 a 6 | 1 |
-| 4. Adaptação local | "Adaptação local" aprovada; Ficha 1 · Sala de trauma proposta do HC-FMRP implantada, com os campos acrescentados de líder definido antes da chegada, critério e nível de acionamento e horário de chegada do cirurgião | Coordenação do serviço | Semanas 4 a 8 | 1 |
+| 4. Adaptação local | "Adaptação local" aprovada; Ficha 1 · Sala de trauma proposta do HC-FMRP implantada, com os campos acrescentados de líder definido antes da chegada e critério e nível de acionamento | Coordenação do serviço | Semanas 4 a 8 | 1 |
 | 5. Linha de base | Indicadores medidos com a ficha nova, antes do treinamento | Comissão de qualidade | 3 meses (junto dos passos 3 e 4) | 1 |
 | 6. Treinamento | Aula, simulação no local com a equipe da sala [A44] e material de bolso | Coordenação do serviço e enfermagem | Antes do piloto | 1 |
 | 7. Piloto | Guia em uso, com acompanhamento mensal | Líderes do atendimento | 3 meses | 1 → 2 |
@@ -324,7 +333,7 @@ Em qualquer nível, um indicador de saída abaixo da meta por 3 meses seguidos v
 
 ## Exceções
 
-- **Gestante:** deslocamento uterino manual para a esquerda e avaliação obstétrica precoce (T119).
+- **Gestante e criança:** avaliação primária pela recomendação 13; depois dela, T119 e T121.
 - **Anticoagulado ou antiagregado:** reversão precoce, conforme o fármaco (T007 e T114).
 - **Recusa de hemocomponente** por adulto capaz: registrar a recusa e seguir com as alternativas disponíveis (T087).
 - **TCE grave associado:** meta de PAS mais alta, conforme a diretriz do TCE (T040).
@@ -349,6 +358,8 @@ Em qualquer nível, um indicador de saída abaixo da meta por 3 meses seguidos v
    Filtro de desenho (segunda passada), acrescentado ao fim da linha:
    `AND ("randomized controlled trial"[pt] OR "meta-analysis"[pt] OR "systematic review"[pt] OR "practice guideline"[pt] OR guideline[ti])`
 
+   Buscas complementares de 03/12/2026, para as seções novas (criança e gestante, 132 registros; liderança, 88 registros): linhas em `docs/BUSCAS_PUBMED_150_temas.txt`, tema T001.
+
 3. **Diretrizes e consensos de sociedades** (WSES, Panamerican Trauma Society, AAST, ACS-COT, EAST, SBAIT e as das especialidades envolvidas), localizados pela segunda passada e nas páginas das sociedades, publicados nos últimos 10 anos. A qualidade metodológica de cada diretriz foi considerada pelos domínios do AGREE II (ref. 20).
 4. **Livros-texto de referência** (refs. 4 a 6), usados para doutrina, definições e técnica, sempre citados por capítulo.
 5. **Protocolos e fichas do serviço** (refs. 15 a 18), usados para os critérios locais.
@@ -369,7 +380,7 @@ Em qualquer nível, um indicador de saída abaixo da meta por 3 meses seguidos v
 
 **Livros-texto**
 
-4\. AMERICAN COLLEGE OF SURGEONS. Committee on Trauma. **ATLS: Advanced Trauma Life Support**. 11. ed., tradução para o português. Chicago: American College of Surgeons, 2026. Tradução automática. Capítulos citados: 1 (avaliação primária), 3 (controle da hemorragia), 4 (vias aéreas), 5 (respiração e ventilação), 6 (circulação), 8 (exposição) e 10 (trauma musculoesquelético). [D81 a D104]
+4\. AMERICAN COLLEGE OF SURGEONS. Committee on Trauma. **ATLS: Advanced Trauma Life Support**. 11. ed., tradução para o português. Chicago: American College of Surgeons, 2026. Tradução automática. Capítulos citados: 1 (avaliação primária), 2 (equipe de ressuscitação, p. 37-54), 3 (controle da hemorragia), 4 (vias aéreas), 5 (respiração e ventilação), 6 (circulação), 8 (exposição), 10 (trauma musculoesquelético), 11 (trauma pediátrico, p. 189-208) e 13 (trauma na gestante, p. 223-238); páginas do PDF da tradução. [D81 a D139]
 
 5\. FELICIANO, D. V.; MATTOX, K. L.; MOORE, E. E. (ed.). **Trauma**. 9. ed. New York: McGraw-Hill, 2021. Capítulos citados: 13 (avaliação inicial), 15 (choque), 16 (coagulopatia), 39 (pelve), 44 (membro inferior), 45 (vasos periféricos), 48 (trauma pediátrico) e 57 (terapia intensiva). [D1 a D60]
 
@@ -453,6 +464,8 @@ A cirurgia de urgência e trauma conduz a validação. As demais equipes validam
 | Atendimento pré-hospitalar e regulação | Aviso prévio e passagem do caso | R1 | A convidar |
 | Comissão de qualidade e núcleo de segurança do paciente | Indicadores, monitoramento, riscos e notificação | Indicadores de qualidade, Monitoramento e melhoria, Segurança do paciente | A convidar |
 | Núcleo interno de regulação e gestão de leitos | Vaga de UTI, centro cirúrgico e enfermaria; transferências | Fluxo de atendimento e regulação, Matriz de responsabilidades | A convidar |
+| Obstetrícia | Gestante na sala de trauma | R13 (gestante) | A convidar |
+| Pediatria e cirurgia pediátrica | Criança na sala de trauma | R13 (criança) | A convidar |
 | Diretoria clínica e técnica | Aprovação da proposta e dos recursos da implantação | Implantação, Adaptação local | A convidar |
 
 ## Grupo de elaboração e conflitos de interesse
@@ -468,13 +481,15 @@ A cirurgia de urgência e trauma conduz a validação. As demais equipes validam
 - A recomendação 3 (via aérea primeiro na obstrução ou hipóxia grave) não tem trecho do ATLS 11 citável: a tradução disponível é automática e o texto em duas colunas sai embaralhado nesse ponto. A ancoragem fica no consenso de 2025 [G4].
 - O protocolo de imagem do serviço ainda está em validação [P1], e a meta de porta-tomografia está pendente [P14].
 - Critérios de admissão na UTI sem fonte carregada: precisam ser validados com a UTI.
+- A recomendação 13 se apoia no ATLS 11, em tradução automática, sem diretriz específica de criança ou gestante carregada.
+- Sem cardiotocógrafo na UE, a monitorização fetal eletrônica de 6 horas que o ATLS 11 indica não é feita [D133, P27]; a imunoglobulina anti-Rh e o Kleihauer-Betke não ficam disponíveis 24 horas [P28]. Os dois são recursos a resolver na implantação.
 - **Perguntas para pesquisa:** o efeito do briefing com funções definidas sobre o tempo até a intervenção no serviço; a adesão à avaliação terciária e o número de lesões não identificadas antes e depois da diretriz; o desempenho do escore ABC contra o julgamento do líder no acionamento da transfusão maciça.
 
 ## Revisão
 
 - Situação: proposta; entregue à diretoria em [data]; validação pelas equipes: a iniciar; adoção pelo serviço: pendente.
+- Versão 2.5, 03/12/2026: adaptação local da criança e da gestante preenchida pela coordenação; escopo ampliado à criança e à gestante na avaliação primária (recomendação 13, a partir do ATLS 11) e à liderança da equipe (estilo diretivo ou que delega); indicador de chegada do cirurgião trocado pelo aviso antes da chegada (decisão de 30/11/2026); indicador de imunoglobulina anti-Rh; obstetrícia e pediatria entre as equipes de validação.
 - Versão 2.4, 19/11/2026: execução passo a passo da implantação estendida do nível 0 ao nível 5, com a manutenção do nível 5.
 - Versão 2.3, 19/11/2026: conferida contra o ATLS 11 (xABCDE no lugar de CAB, torniquete, cristaloide, ácido tranexâmico, índice de choque, cinta e intraósseo); critérios de acionamento da equipe de trauma em níveis, a partir dos padrões de 2022 do ACS, com dois indicadores novos; Ficha 1 tratada como proposta ainda não implantada; transfusão maciça sem citar outros serviços.
-- Versão 2.1, 19/11/2026: ampliada para guia de atendimento (fluxo e regulação, matriz de responsabilidades, indicadores com ficha técnica, monitoramento, segurança do paciente e implantação por níveis de maturidade, do 0 ao P90).
-- Versão 2.0, 19/11/2026: reescrita no padrão de diretriz clínica (recomendações graduadas, fluxograma, adaptação local, indicadores e governança). A versão anterior fica arquivada pela coordenação do curso.
+- Versões 2.0 e 2.1, 19/11/2026: reescrita no padrão de diretriz clínica e ampliação para guia de atendimento; a versão anterior fica arquivada pela coordenação do curso.
 - Próxima revisão: novembro de 2028, ou antes se for publicada nova versão de uma das diretrizes de origem ou se o protocolo de imagem do serviço for aprovado.

@@ -1,9 +1,10 @@
 # T001 — Checklist da sala de trauma
 
-Para uso à beira do leito. Derivado das recomendações fortes do guia de atendimento do tema (R1 a R12, marcadas em cada item). Cada item se responde com sim ou não; os itens que começam com "Se" respondem-se "não se aplica" quando a situação não existir. A letra x marca a hemorragia exsanguinante, que vem antes da via aérea (xABCDE).
+Para uso à beira do leito. Derivado das recomendações fortes do guia de atendimento do tema (R1 a R13, marcadas em cada item). Cada item se responde com sim ou não; os itens que começam com "Se" respondem-se "não se aplica" quando a situação não existir. A letra x marca a hemorragia exsanguinante, que vem antes da via aérea (xABCDE).
 
 **Antes da chegada**
-- [ ] Acionar a equipe no nível certo pelos critérios escritos; no acionamento máximo, chamar o cirurgião do trauma (R1) [G13, G14]
+- [ ] Acionar a equipe no nível certo pelos critérios escritos; no acionamento máximo, avisar o cirurgião do trauma antes da chegada (R1) [G13, P23]
+- [ ] Se gestante, em qualquer idade gestacional: avisar a obstetrícia junto com a equipe de trauma (R13; decisão da coordenação) [P26]
 - [ ] Definir o líder e distribuir as posições A, B e C (R1) [A21, P18]
 - [ ] Combinar o plano B em voz alta [D71]
 - [ ] Aquecer a sala [A36]
@@ -39,6 +40,16 @@ Para uso à beira do leito. Derivado das recomendações fortes do guia de atend
 - [ ] E — Medir e registrar a temperatura (R9) [A36]
 - [ ] E — Cobrir e aquecer o paciente ao fim do exame (R9) [D19]
 - [ ] Reavaliar A, B e C depois de cada intervenção [D5]
+
+**Se criança ou gestante** (R13)
+- [ ] Se criança: obter o peso pelos pais ou pela fita de reanimação [D112]
+- [ ] Se criança pequena: pôr coxim sob o tronco, com a coluna protegida [D106]
+- [ ] Se criança com menos de 30 kg: usar bolsa-máscara pediátrica [D117]
+- [ ] Se criança em choque: dar 20 mL/kg de cristaloide e, sem resposta, 10 mL/kg de hemácias ou sangue total [D113, D114]
+- [ ] Se gestante de 18 semanas ou mais: deslocar o útero para a esquerda [D123, D124]
+- [ ] Se gestante: passar o acesso acima do diafragma [D128]
+- [ ] Se gestante em choque: ativar a transfusão maciça cedo, sem vasopressor como primeira linha [D129, D130]
+- [ ] Se gestante Rh negativo: prescrever imunoglobulina anti-Rh em até 72 horas [D134]
 
 **Antes de sair da sala**
 - [ ] Se trauma fechado com hipotensão e FAST negativo: repetir o FAST em 15 a 30 minutos ou aspirar o peritônio [D63]

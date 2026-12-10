@@ -20,6 +20,11 @@ Como usar:
 | — | Não reproduzir a tabela de códigos AIS. Texto integral de livro ou artigo não vai para o GitHub. |
 | 19/11/2026 | Códigos de tema seguem a renumeração de 19/11/2026 (`renumeracao_temas_2026-11-19.csv`). Código antigo é erro a corrigir. |
 | 19/11/2026 | Programa: 150 temas em 32 módulos; 39 nucleares, com aula em 2027 e 2028 (trocas T029/T017, T007/T041, T069/T010, T050/T030 aprovadas). |
+| 03/12/2026 | O programa de Cirurgia do Trauma do HC-FMRP tem 2 anos (R4 e R5). O perfil R+ do CUT corresponde ao R4 e ao R5. |
+| 03/12/2026 | Prevenção do trauma fica fora do curso. |
+| 03/12/2026 | Reorganização pelas matrizes (`docs/reorganizacao_matrizes_2026-12-03.md`): entram no núcleo T111 (aula 12) e T080 (aula 39); T014 e T094 passam a complementares; T089 vira trauma pélvico e perineal (módulo de extremidade, pelve e vascular); 19 títulos com escopo ampliado; T021, T022, T027, T043, T076, T079, T119 e T121 passam a complementares. Total: 39 nucleares, 50 complementares, 61 eletivos. |
+| 03/12/2026 | Seção acrescida a um nuclear tem objetivo de aprendizagem próprio e ao menos uma questão por teste. |
+| 03/12/2026 | Referência curricular: matriz CNRM de Cirurgia Geral (Res. 48/2018), matriz CNRM de Cirurgia do Trauma (Res. 11/2022), edital do título de Cirurgia Geral do CBC e edital da área de atuação em Cirurgia do Trauma (CBC, SBAIT, AMB). Cruzamento no doc "CUT · Cruzamento com as matrizes de residência". |
 
 ## Fontes
 
@@ -40,6 +45,7 @@ Como usar:
 | 16/11/2026 | Antes da aula: toda a teoria de base. Aula: não repete a teoria; aprofunda em caso com pontos de decisão, técnica do procedimento central, anatomia cirúrgica e complicações. Depois da aula: consolida e leva ao plantão. |
 | — | Prazos: produção pronta 6 semanas antes da aula; revisão concluída 3 semanas antes; pré-teste 1 abre 15 dias antes. |
 | 24/11/2026 | Encontro de 60 minutos: aula do residente 20, caso 15, votação 10, síntese do R+ 5, fechamento do preceptor 5. |
+| 03/12/2026 | Ao produzir cada tema, conferir contra o texto se ele cobre os itens das matrizes atribuídos a ele no cruzamento. |
 | — | Podcast: voz sintética local, declarada no áudio e na página; nunca imitar voz de pessoa real. |
 
 ## Guia de atendimento (peça protocolo)
@@ -59,6 +65,7 @@ Como usar:
 | 24/11/2026 | A correta não se destaca: quem marcar sempre a alternativa mais longa não pode acertar mais que 30% do banco; correta até 15% maior que a média das erradas; termo absoluto (sempre, nunca, apenas, só) não aparece só nas erradas. O importador avisa. |
 | 19/11/2026 | Letra certa sorteada em cada teste, as cinco letras em quantidades iguais, sem sequência repetida entre perfis. |
 | 19/11/2026 | Cada explicação de alternativa errada nomeia o erro e diz o que a fonte afirma. |
+| 03/12/2026 | Perfis ligados à matriz: R1, R2 e R3 aos itens de Cirurgia Geral do mesmo ano (Res. CNRM 48/2018); R+ aos itens da matriz de Cirurgia do Trauma (Res. CNRM 11/2022). |
 
 ## Plataforma
 
@@ -76,5 +83,8 @@ Como usar:
 |---|---|---|
 | T001 | 19/11/2026 | Acionamento máximo pelos 8 critérios do ACS; parcial pelos critérios publicados (G15 a G18). Equipe do máximo: centro cirúrgico, tomografia, anestesia, cirurgia do trauma, ortopedia, neurocirurgia e medicina de emergência; parcial: medicina de emergência, trauma e quem mais for necessário. |
 | T001 | 19/11/2026 | Ficha 1 mantida como "ficha proposta HC-FMRP". Afirmações G16 a G18 sem trecho literal. |
+| T001 | 30/11/2026 | Horário de chegada do cirurgião do trauma à sala: hoje não é anotado; considerar igual ao horário de entrada do paciente na sala (resposta 12.24). O indicador "cirurgião à beira do leito em até 15 minutos no acionamento máximo" sai do guia e é substituído por "cirurgião avisado antes da chegada do paciente", com o horário do aviso tirado da central de bips. |
+| T001 | 03/12/2026 | Criança atendida em sala própria da pediatria, com o pediatra junto e UTI pediátrica de retaguarda; transfusão maciça pelo protocolo do adulto, por peso. Obstetrícia presencial, avisada junto com a equipe de trauma em toda gestante (o ATLS 11 sugere a partir de 20 semanas). Gestante monitorizada na sala de urgência, sem cardiotocógrafo: frequência cardíaca fetal por ultrassom ou Doppler. Anti-Rh e Kleihauer-Betke sem disponibilidade 24 horas; anti-Rh prescrita pela ginecologia e obstetrícia. O negativo disponível. Cesárea ressuscitativa por cirurgião do trauma e obstetra juntos, com a caixa de toracotomia de reanimação, ou no centro cirúrgico se houver tempo. |
 | T002 | 19/11/2026 | Rocurônio 1,2 mg/kg ou mais e videolaringoscópio como primeira escolha. No máximo 3 tentativas por operador. Cricotireoidostomia cirúrgica não abaixo de 12 anos (resgate por agulha), com base no Mattox. |
 | T002 | 19/11/2026 | Na via aérea difícil prevista, a primeira tentativa é do R3; o anestesista é avisado logo após a primeira falha. Sem detector colorimétrico na sala: até o capnógrafo chegar, ultrassom somado à ausculta. |
+| T002 | 03/12/2026 | Gestante: mesmo fluxo de via aérea do adulto (quem intuba e quando chamar o anestesista); o guia só aponta as diferenças da gestação (ATLS 11, cap. 13). Criança: mesmo fluxo do adulto, com o pediatra no lugar do emergencista. |

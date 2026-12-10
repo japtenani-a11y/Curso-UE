@@ -28,3 +28,14 @@ Respostas de 19/11/2026 (acionamento da equipe de trauma):
 12.23 Sim, os critérios propostos servem.
 12.24 Não há registro do horário de chegada do cirurgião; ele chega sempre junto com a equipe de trauma.
 Outras decisões: sem questões novas de acionamento nas ondas; G16 a G18 ficam sem trecho literal; P18 a P21 são da Ficha 1 proposta do HC-FMRP.
+
+Respostas de 03/12/2026 (criança e gestante, recomendação 13):
+
+13.1 A criança é atendida em local próprio na pediatria, com o pediatra junto; UTI pediátrica de retaguarda.
+13.2 Sim, há o material pediátrico.
+13.3 Não há protocolo pediátrico: usa o protocolo de transfusão maciça do adulto, por peso.
+13.4 Sim (obstetrícia presencial); aviso em toda gestação, em qualquer idade gestacional.
+13.5 A gestante fica na sala de urgência; não há cardiotocógrafo.
+13.6 Não estão disponíveis 24 horas; a ginecologia e obstetrícia prescreve.
+13.7 Sim, há O negativo para liberação de emergência.
+13.8 Cirurgião do trauma e obstetra em conjunto, com a caixa de toracotomia de reanimação; se houver tempo, no centro cirúrgico.
